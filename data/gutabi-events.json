@@ -1,17 +1,35 @@
 {
   "status": "ok",
-  "generatedAt": "2026-10-31T17:27:12.652Z",
-  "month": "2026-11",
+  "generatedAt": "2026-12-01T03:23:29.674Z",
+  "month": "2026-12",
   "source": "ぐうたび北海道",
   "sourceUrl": "https://www.gutabi.jp/event/area?w%5Bsp_i__a%5D%5B%5D=5&w%5Bsp_i__a%5D%5B%5D=9&button=",
   "items": [
     {
-      "title": "第14幕 とまこまいコスプレフェスタ",
-      "link": "https://www.gutabi.jp/event/detail/3023",
-      "startDate": "2026-11-07",
-      "endDate": "2026-11-08",
-      "location": "苫小牧市",
-      "dateLabel": "11月7日~11月8日",
+      "title": "2027 千歳・支笏湖氷濤まつり 〜氷の美術館〜",
+      "link": "https://www.gutabi.jp/event/detail/1744",
+      "startDate": "2027-01-23",
+      "endDate": "2027-02-23",
+      "location": "千歳市",
+      "dateLabel": "1月23日~2月23日",
+      "source": "ぐうたび北海道"
+    },
+    {
+      "title": "日高国際スキー場 味の市フェスティバル/ありがとうフェスティバル",
+      "link": "https://www.gutabi.jp/event/detail/3373",
+      "startDate": "2027-01-23",
+      "endDate": "2027-02-28",
+      "location": "日高町",
+      "dateLabel": "1月23日~2月28日",
+      "source": "ぐうたび北海道"
+    },
+    {
+      "title": "第20回あつま国際雪上3本引き大会",
+      "link": "https://www.gutabi.jp/event/detail/2529",
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "location": "厚真町",
+      "dateLabel": "1月24日",
       "source": "ぐうたび北海道"
     }
   ]
