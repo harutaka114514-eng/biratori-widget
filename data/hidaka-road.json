@@ -1,28 +1,38 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-05T08:05:00+09:00",
+  "sourceAt": "2026-12-05T13:15:00+09:00",
   "items": [
     {
       "direction": "上り",
-      "section": "厚真IC →沼ノ端東IC",
-      "restriction": "80キロ規制／凍結"
+      "section": "新冠IC入口(沼ノ端西IC方面)",
+      "restriction": "50キロ規制／凍結"
+    },
+    {
+      "direction": "上り",
+      "section": "新冠IC →沼ノ端西IC",
+      "restriction": "50キロ規制／凍結"
     },
     {
       "direction": "上り",
       "section": "沼ノ端西IC →苫小牧東IC",
-      "restriction": "50キロ規制／凍結"
+      "restriction": "80キロ規制／凍結"
     },
     {
       "direction": "下り",
       "section": "苫小牧東IC →沼ノ端西IC",
+      "restriction": "80キロ規制／凍結"
+    },
+    {
+      "direction": "下り",
+      "section": "沼ノ端西IC →新冠IC",
       "restriction": "50キロ規制／凍結"
     },
     {
       "direction": "下り",
-      "section": "沼ノ端東IC →厚真IC",
-      "restriction": "80キロ規制／凍結"
+      "section": "新冠IC出口",
+      "restriction": "50キロ規制／凍結"
     }
   ],
-  "checkedAt": "2026-12-04T23:17:56.137914+00:00",
+  "checkedAt": "2026-12-05T04:28:53.877453+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list"
 }
