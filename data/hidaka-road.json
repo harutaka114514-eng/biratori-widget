@@ -1,7 +1,18 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-06T11:25:00+09:00",
-  "items": [],
-  "checkedAt": "2026-12-06T02:38:30.705858+00:00",
+  "sourceAt": "2026-12-06T19:35:00+09:00",
+  "items": [
+    {
+      "direction": "上り",
+      "section": "厚真IC →沼ノ端東IC",
+      "restriction": "80キロ規制／気象"
+    },
+    {
+      "direction": "下り",
+      "section": "沼ノ端東IC →厚真IC",
+      "restriction": "80キロ規制／気象"
+    }
+  ],
+  "checkedAt": "2026-12-06T10:52:02.462366+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list"
 }
