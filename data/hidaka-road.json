@@ -1,15 +1,15 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-08T17:05:00+09:00",
+  "sourceAt": "2026-12-09T05:25:00+09:00",
   "items": [
     {
       "direction": "上り",
-      "section": "新冠IC →沼ノ端西IC",
+      "section": "新冠IC入口(沼ノ端西IC方面)",
       "restriction": "50キロ規制／気象"
     },
     {
       "direction": "上り",
-      "section": "新冠IC入口(沼ノ端西IC方面)",
+      "section": "新冠IC →沼ノ端西IC",
       "restriction": "50キロ規制／気象"
     },
     {
@@ -33,6 +33,6 @@
       "restriction": "50キロ規制／気象"
     }
   ],
-  "checkedAt": "2026-12-08T08:24:33.060077+00:00",
+  "checkedAt": "2026-12-08T20:41:40.477036+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list"
 }
