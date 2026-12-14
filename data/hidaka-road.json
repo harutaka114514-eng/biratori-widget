@@ -1,7 +1,18 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-13T22:25:00+09:00",
-  "items": [],
-  "checkedAt": "2026-12-13T13:46:28.339507+00:00",
+  "sourceAt": "2026-12-14T13:25:00+09:00",
+  "items": [
+    {
+      "direction": "上り",
+      "section": "鵡川IC →厚真IC",
+      "restriction": "[!] 通行止／工事"
+    },
+    {
+      "direction": "下り",
+      "section": "厚真IC →鵡川IC",
+      "restriction": "[!] 通行止／工事"
+    }
+  ],
+  "checkedAt": "2026-12-14T04:39:04.631671+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list"
 }
