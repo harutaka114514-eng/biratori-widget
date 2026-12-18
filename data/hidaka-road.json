@@ -1,7 +1,28 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-18T06:45:00+09:00",
-  "items": [],
-  "checkedAt": "2026-12-17T21:58:22.670125+00:00",
+  "sourceAt": "2026-12-18T09:55:00+09:00",
+  "items": [
+    {
+      "direction": "上り",
+      "section": "苫東中央IC →沼ノ端東IC",
+      "restriction": "80キロ規制／凍結"
+    },
+    {
+      "direction": "上り",
+      "section": "沼ノ端西IC →苫小牧東IC",
+      "restriction": "80キロ規制／凍結"
+    },
+    {
+      "direction": "下り",
+      "section": "苫小牧東IC →沼ノ端西IC",
+      "restriction": "80キロ規制／凍結"
+    },
+    {
+      "direction": "下り",
+      "section": "沼ノ端東IC →苫東中央IC",
+      "restriction": "80キロ規制／凍結"
+    }
+  ],
+  "checkedAt": "2026-12-18T01:16:52.688878+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list"
 }
