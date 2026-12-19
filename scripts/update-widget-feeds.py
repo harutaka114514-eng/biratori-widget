@@ -367,6 +367,15 @@ def local_hits(page, now):
         elif isinstance(node, dict):
             if 'videoRenderer' in node:
                 yield node['videoRenderer']
+            elif 'lockupViewModel' in node:
+                model = node['lockupViewModel']
+                meta = model.get('metadata',{}).get('lockupMetadataViewModel',{})
+                title = meta.get('title',{}).get('content','')
+                text = json.dumps(meta.get('metadata',{}),ensure_ascii=False)
+                age = re.search(r'\d+ (?:second|minute|hour|day)s? ago',text)
+                if age:
+                    yield {'videoId':model.get('contentId',''), 'title':{'runs':[{'text':title}]},
+                           'publishedTimeText':{'simpleText':age[0]}}
             else:
                 for part in node.values():
                     yield from walk(part)
@@ -386,14 +395,21 @@ def local_hits(page, now):
 
 def local_videos(previous, checked_at, fetch):
     now = datetime.fromisoformat(checked_at)
+    if fetch is fetch_bytes:
+        fetch = fetch_bytes_once
     found = {}
-    for query in ['平取町 OR 二風谷 OR びらとり','北海道 日高町 OR 門別 OR 新冠','むかわ町 OR 鵡川 OR 厚真町','新ひだか町 OR 静内']:
+    for query in ['平取町','北海道 日高町','新冠町','むかわ町','新ひだか町','静内','門別競馬','厚真町']:
         try:
             page = fetch(LOCAL_SEARCH+urllib.parse.quote(query)).decode()
+            print('Local query',query, page.count('"videoRenderer"'),page.count('"lockupViewModel"'),
+                  re.findall(r'"publishedTimeText":.{0,55}',page)[:1],
+                  re.findall(r'.{0,15} ago',page)[:2])
             for item in local_hits(page, now):
                 found[item['id']] = item
         except (OSError, ValueError, http.client.HTTPException) as error:
             print('Local search:', type(error).__name__, str(error)[:80])
+        if len(found)>=18:
+            break
     old = {v['id']:v for v in previous.get('items',[]) if v['expiresAt']>now.timestamp()*1000}
     def verify(item):
         try:
