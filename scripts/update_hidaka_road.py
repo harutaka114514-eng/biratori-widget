@@ -33,10 +33,19 @@ def parse(html):
             route = " ".join(cells[:section_cells])
             positions = [ICS.index(n) for n in ICS if n in route]
             if not positions: raise ValueError("unknown section")
-            if max(positions) < 1: continue
+            if max(positions) < 1 or set(positions) == {0, 1}: continue
             items.append({"direction":direction,"section":route,"restriction":"／".join(cells[section_cells:])})
         if not found and "現在、通行止め・規制情報はありません。" not in block.get_text(): raise ValueError("unrecognized restrictions")
     return {"status":"ok","sourceAt":issued.isoformat(),"items":items}
+
+def last_restriction_date(previous, result):
+    last = previous.get("lastRestrictionDate")
+    for snapshot in (previous, result):
+        if snapshot.get("status") == "ok" and snapshot.get("items"):
+            day = datetime.fromisoformat(snapshot["sourceAt"]).date().isoformat()
+            last = max(last or day, day)
+    return last
+
 if __name__ == "__main__":
     try:
         request = urllib.request.Request(URL, headers={"User-Agent":"Mozilla/5.0"})
@@ -46,4 +55,7 @@ if __name__ == "__main__":
         result = {"status":"unknown","items":[],"error":str(error)}
     result.update(checkedAt=datetime.now(timezone.utc).isoformat(), source=URL)
     Path("data").mkdir(exist_ok=True)
-    Path("data/hidaka-road.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    path = Path("data/hidaka-road.json")
+    previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    result["lastRestrictionDate"] = last_restriction_date(previous, result)
+    path.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
