@@ -633,12 +633,17 @@ body :is(.news-tabs,#news-fullscreen-tabs) button[data-type="meshi"]:not(.active
       <div class="widget">
         <div class="video-tabs">
           <button id="btn-v1" class="active" onclick="switchVideo('tvgbZZYS4Nk', 'btn-v1')">HTB</button>
-          <button id="btn-stv" onclick="switchVideo('Wvqa1Csp5Vk', 'btn-stv')">STV</button>
+          <button id="btn-farm" onclick="switchVideo('', 'btn-farm')">🐴 ヴェルサイユ牧場</button>
           <button id="btn-custom-video" onclick="switchVideo('Y1uNv-JTJKg', 'btn-custom-video')">どさんこワイド179</button>
 
         </div>
+        <div id="farm-info" hidden style="margin-bottom:8px;font-size:13px">
+          <span id="farm-label"></span>
+          <select id="farm-streams" aria-label="牧場の配信を選択" style="max-width:100%" onchange="liveVideoSources['btn-farm']=this.value;switchVideo('', 'btn-farm')"></select>
+          <a href="https://www.youtube.com/@yogiboversaillesresortfarm/streams" target="_blank" rel="noopener noreferrer">配信一覧 ↗</a>
+        </div>
         <div class="video-container">
-          <iframe id="main-video" title="北海道のニュース動画" src="https://www.youtube.com/embed/tvgbZZYS4Nk?autoplay=1&amp;mute=1&amp;enablejsapi=1" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe id="main-video" title="北海道のライブ映像・動画" src="https://www.youtube.com/embed/tvgbZZYS4Nk?autoplay=1&amp;mute=1&amp;enablejsapi=1" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
         <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:13px"><a id="video-watch-link" href="https://www.youtube.com/watch?v=tvgbZZYS4Nk" target="_blank" rel="noopener noreferrer">YouTubeで開く ↗</a><button id="video-retry" type="button" class="refresh-btn" onclick="switchVideo('',currentVideoButton);loadWidgetFeedData(true).catch(()=>{});">再読み込み</button><span id="video-status" role="status"></span></div>
       </div>
@@ -803,7 +808,7 @@ function openWidgetSettings() {
   const input=(label,id,value)=>`<label for="${id}">${esc(label)}</label><input id="${id}" value="${esc(value)}">`;
   let fields='<fieldset><legend>動画</legend><p class="help">YouTubeの動画URLまたは動画IDを入力します。</p>';
   fields+=input('HTB','setting-video-1',effectiveVideoId('btn-v1'));
-  fields+=input('STV','setting-video-2',effectiveVideoId('btn-stv'))+'</fieldset>';
+  fields+='</fieldset>';
   fields+='<fieldset><legend>ごみ収集</legend><p class="help">初期値は元のページの「月木／水」です。収集表の自動読取りは行いません。地区・祝日・年末年始の例外はPDFを確認して設定してください。</p>';
   for(const [key,label,fallback] of [['burn','燃えるごみ',[1,4]],['recycle','資源ごみ',[3]]]) {
     fields+=`<div style="font-size:13px;margin-top:8px">${label}</div>`;
@@ -825,7 +830,7 @@ function saveWidgetSettings(event) {
   event.preventDefault();
   const value=id=>document.getElementById(id).value.trim(),httpURL=text=>{try{return ['https:','http:'].includes(new URL(text).protocol);}catch(e){return false;}};
   try {
-    const videos={'btn-v1':widgetVideoId(value('setting-video-1')),'btn-stv':widgetVideoId(value('setting-video-2'))};
+    const videos={'btn-v1':widgetVideoId(value('setting-video-1'))};
     if(Object.values(videos).some(id=>!id))throw Error('動画URLまたは動画IDを確認してください。');
     for(const [button,id] of Object.entries(videos))if(id===liveVideoSources[button])delete videos[button];
     const pdf=value('setting-garbage-pdf');if(!httpURL(pdf))throw Error('収集表PDFのURLを確認してください。');
@@ -1958,8 +1963,8 @@ function clock(){
 }
 
 // BEGIN_LIVE_VIDEO_PLAYER
-const liveVideoSources={'btn-v1':'tvgbZZYS4Nk','btn-stv':'Wvqa1Csp5Vk','btn-custom-video':'Y1uNv-JTJKg'};
-const legacyVideoDefaults={'btn-v1':'tvgbZZYS4Nk','btn-stv':'3xfwDdlulDY','btn-custom-video':'Y1uNv-JTJKg'};
+const liveVideoSources={'btn-v1':'tvgbZZYS4Nk','btn-farm':'','btn-custom-video':'Y1uNv-JTJKg'};
+const legacyVideoDefaults={'btn-v1':'tvgbZZYS4Nk','btn-custom-video':'Y1uNv-JTJKg'};
 let currentVideoButton='btn-v1',currentVideoId='',youtubePlayer=null,videoLoadTimer=null,youtubeApiRequested=false;
 function effectiveVideoId(button,fallback='') {
   const custom=widgetSettings.videos?.[button];
@@ -1968,11 +1973,25 @@ function effectiveVideoId(button,fallback='') {
 function videoStatus(message) {document.getElementById('video-status').textContent=message;}
 function updateLiveVideoSources(records) {
   if(!records||typeof records!=='object')return;
+  const farm=records['btn-farm'];
+  const streams=Array.isArray(farm?.streams)?farm.streams.filter(item=>/^[\w-]{11}$/.test(item?.id)):[];
+  if(streams.length){
+    const select=document.getElementById('farm-streams');
+    const selected=streams.find(item=>item.id===liveVideoSources['btn-farm'])||streams[0];
+    liveVideoSources['btn-farm']=selected.id;
+    select.replaceChildren(...streams.map((item,i)=>new Option(item.title||'配信 '+(i+1),item.id)));
+    select.value=selected.id;
+    select.hidden=streams.length===1;
+    const checked=Number.isFinite(Date.parse(farm.generatedAt))?new Date(farm.generatedAt).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+' 確認 · ':'';
+    const label=farm.status!=='ok'?'前回取得分':selected.live?'取得時にライブ配信中':'最新アーカイブ';
+    document.getElementById('farm-label').textContent=checked+label+(select.hidden&&selected.title?' · '+selected.title:'');
+  }
   for(const button of Object.keys(liveVideoSources)){
+    if(button==='btn-farm')continue;
     const record=records[button];
     if(record?.status==='ok'&&/^[\w-]{11}$/.test(record.videoId)&&Number.isFinite(Date.parse(record.generatedAt)))liveVideoSources[button]=record.videoId;
   }
-  if(currentVideoId&&effectiveVideoId(currentVideoButton)!==currentVideoId)switchVideo('',currentVideoButton);
+  if((currentVideoId||currentVideoButton==='btn-farm')&&effectiveVideoId(currentVideoButton)!==currentVideoId)switchVideo('',currentVideoButton);
 }
 function onYouTubeIframeAPIReady() {
   if(youtubePlayer||!window.YT?.Player)return;
@@ -1985,6 +2004,23 @@ function onYouTubeIframeAPIReady() {
 }
 function switchVideo(id, btnId) {
   id=effectiveVideoId(btnId,id);
+  const farm=btnId==='btn-farm';
+  document.getElementById('farm-info').hidden=!farm;
+  const player=document.getElementById('main-video');
+  player.parentElement.hidden=farm&&!id;
+  document.querySelectorAll('.video-tabs button').forEach(b => b.classList.remove('active'));
+  document.getElementById(btnId).classList.add('active');
+  if(farm&&!id){
+    currentVideoButton=btnId;currentVideoId='';
+    clearTimeout(videoLoadTimer);
+    youtubePlayer?.pauseVideo?.();
+    document.getElementById('farm-streams').hidden=true;
+    document.getElementById('farm-label').textContent='配信情報が未取得です。';
+    document.getElementById('video-watch-link').href='https://www.youtube.com/@yogiboversaillesresortfarm/streams';
+    videoStatus('YouTubeの配信一覧からご覧ください。');
+    loadWidgetFeedData().catch(()=>{});
+    return;
+  }
   if(!/^[\w-]{11}$/.test(id))return;
   currentVideoButton=btnId;currentVideoId=id;
   const frame=document.getElementById('main-video');
@@ -1997,8 +2033,6 @@ function switchVideo(id, btnId) {
     source.search=new URLSearchParams({autoplay:'1',mute:'1',enablejsapi:'1',playsinline:'1',origin:location.origin}).toString();
     frame.src=source.href;
   }
-  document.querySelectorAll('.video-tabs button').forEach(b => b.classList.remove('active'));
-  document.getElementById(btnId).classList.add('active');
   if(window.YT?.Player)onYouTubeIframeAPIReady();
   else if(!youtubeApiRequested){
     youtubeApiRequested=true;const script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';script.async=true;
@@ -2006,6 +2040,9 @@ function switchVideo(id, btnId) {
   }
 }
 // END_LIVE_VIDEO_PLAYER
+setInterval(()=>{
+  if(currentVideoButton==='btn-farm'&&!document.hidden)loadWidgetFeedData().catch(()=>{});
+},300000);
 
 setInterval(clock, 1000); clock();
 
