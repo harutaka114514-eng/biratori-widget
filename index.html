@@ -47,6 +47,7 @@ h1 { margin: 5px 0 10px; font-size: 20px; font-weight: 600; text-align: center; 
 .main-layout { display: grid; grid-template-columns: 1fr 500px; gap: 15px; }
 .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; background: #000; }
 .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+#farm-info:not([hidden]) ~ div #video-watch-link {display:inline-block;background:#b91c1c;color:white;padding:10px 16px;border-radius:9px;font-weight:bold;text-decoration:none}
 .video-tabs { display: flex; gap: 5px; margin-bottom: 10px; flex-wrap: wrap; }
 .video-tabs button { flex: 1; min-width: 70px; padding: 8px 5px; border-radius: 8px; border: none; cursor: pointer; font-weight: bold; font-size: 11px; background: #eee; color: #666; }
 .video-tabs button.active { background: #ff0000; color: #fff; }
@@ -1970,7 +1971,7 @@ function effectiveVideoId(button,fallback='') {
   const custom=widgetSettings.videos?.[button];
   return custom&&custom!==legacyVideoDefaults[button]?custom:liveVideoSources[button]||fallback;
 }
-function videoStatus(message) {document.getElementById('video-status').textContent=message;}
+function videoStatus(message) {if(currentVideoButton==='btn-farm'&&currentVideoId)message='';document.getElementById('video-status').textContent=message;}
 function updateLiveVideoSources(records) {
   if(!records||typeof records!=='object')return;
   const farm=records['btn-farm'];
@@ -1996,7 +1997,7 @@ function updateLiveVideoSources(records) {
 function onYouTubeIframeAPIReady() {
   if(youtubePlayer||!window.YT?.Player)return;
   youtubePlayer=new window.YT.Player('main-video',{events:{
-    onReady(event){clearTimeout(videoLoadTimer);videoStatus('');event.target.mute();event.target.playVideo();},
+    onReady(event){if(currentVideoButton==='btn-farm'){event.target.pauseVideo();return;}clearTimeout(videoLoadTimer);videoStatus('');event.target.mute();event.target.playVideo();},
     onStateChange(event){if(event.data===1){clearTimeout(videoLoadTimer);videoStatus('');}else if(event.data===0)videoStatus('配信が終了しました。再読み込み、またはYouTubeでご確認ください。');},
     onAutoplayBlocked(){clearTimeout(videoLoadTimer);videoStatus('再生ボタンを押してご覧ください。');},
     onError(event){clearTimeout(videoLoadTimer);videoStatus([100,101,150].includes(event.data)?'この動画は再生できません。YouTubeでご確認ください。':'動画を読み込めません。再読み込み、またはYouTubeでご確認ください。');loadWidgetFeedData(true).catch(()=>{});}
@@ -2007,13 +2008,21 @@ function switchVideo(id, btnId) {
   const farm=btnId==='btn-farm';
   document.getElementById('farm-info').hidden=!farm;
   const player=document.getElementById('main-video');
-  player.parentElement.hidden=farm&&!id;
+  player.parentElement.hidden=farm;
+  const link=document.getElementById('video-watch-link');
+  link.textContent='YouTubeで開く ↗';
   document.querySelectorAll('.video-tabs button').forEach(b => b.classList.remove('active'));
   document.getElementById(btnId).classList.add('active');
-  if(farm&&!id){
-    currentVideoButton=btnId;currentVideoId='';
+  if(farm){
+    currentVideoButton=btnId;currentVideoId=id;
     clearTimeout(videoLoadTimer);
     youtubePlayer?.pauseVideo?.();
+    if(/^[\w-]{11}$/.test(id)){
+      link.href='https://www.youtube.com/watch?v='+id;
+      link.textContent='▶ YouTubeで牧場の配信を見る ↗';
+      videoStatus('');
+      return;
+    }
     document.getElementById('farm-streams').hidden=true;
     document.getElementById('farm-label').textContent='配信情報が未取得です。';
     document.getElementById('video-watch-link').href='https://www.youtube.com/@yogiboversaillesresortfarm/streams';

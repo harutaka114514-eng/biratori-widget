@@ -18,9 +18,14 @@ test('Farm replaces saved STV and follows new streams',()=>{
   f.run("switchVideo('', 'btn-farm')");
   assert.match(f.nodes.get('video-watch-link').href,/resortfarm\/streams/);
   f.run("updateLiveVideoSources({'btn-farm':{status:'ok',streams:[{id:'NEW12345678',live:true}]}})");
-  assert.match(f.nodes.get('main-video').src,/NEW12345678/);
+  assert.equal(f.nodes.get('main-video').src,'');
+  assert.equal(f.nodes.get('main-video').parentElement.hidden,true);
+  assert.equal(f.nodes.get('video-watch-link').href,'https://www.youtube.com/watch?v=NEW12345678');
   f.run("updateLiveVideoSources({'btn-farm':{status:'ok',streams:[{id:'ARC12345678',live:false}]}})");
-  assert.match(f.nodes.get('main-video').src,/ARC12345678/);
+  assert.equal(f.nodes.get('video-watch-link').href,'https://www.youtube.com/watch?v=ARC12345678');
+  assert.equal(f.scripts.length,0);
+  f.run("switchVideo('', 'btn-v1')");
+  assert.equal(f.nodes.get('main-video').parentElement.hidden,false);
   assert.match(f.nodes.get('farm-label').textContent,/アーカイブ/);
 });
 test('Video embeds set origin, preserve direct viewing, and explain a blocked player',()=>{
