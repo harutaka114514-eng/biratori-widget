@@ -200,13 +200,22 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(record['latest'], previous['latest'])
         self.assertEqual(record['generatedAt'], previous['generatedAt'])
 
+    def test_local_search_cards(self):
+        now = feeds.datetime.fromisoformat(NOW)
+        model = {'contentId':'abcdefghijk','metadata':{'lockupMetadataViewModel':{
+            'title':{'content':'二風谷の冬'}, 'metadata':{'label':'2 hours ago'}}}}
+        page = 'var ytInitialData = '+feeds.json.dumps({'contents':[{'lockupViewModel':model}]})
+        hit, = feeds.local_hits(page, now)
+        self.assertEqual(hit['expiresAt'], int(now.timestamp()+604800-10800)*1000)
+        self.assertFalse(list(feeds.local_hits(page.replace('2 hours','1 week'), now)))
+
     def test_local_video_age_and_embed(self):
         def fetch(url):
             if 'oembed' in url:
                 return b'{"html":"/embed/abcdefghijk"}'
             rows = [{'videoRenderer': {'videoId': ident, 'title': {'runs':[{'text': title}]},
                      'publishedTimeText': {'simpleText': age}}}
-                    for ident,title,age in [('abcdefghijk','平取町','2 days ago'),('abcdefghijl','平取町','7 days ago'),
+                    for ident,title,age in [('abcdefghijk','平取町','Streamed 2d ago'),('abcdefghijl','平取町','7d ago'),
                                             ('abcdefghijm','札幌','1 hour ago'),('abcdefghijn','新冠','1 day ago')]]
             return ('var ytInitialData = '+feeds.json.dumps({'contents':rows})).encode()
         record = feeds.collect_live_video('btn-local', {}, NOW, fetch)

@@ -372,7 +372,7 @@ def local_hits(page, now):
                 meta = model.get('metadata',{}).get('lockupMetadataViewModel',{})
                 title = meta.get('title',{}).get('content','')
                 text = json.dumps(meta.get('metadata',{}),ensure_ascii=False)
-                age = re.search(r'\d+ (?:second|minute|hour|day)s? ago',text)
+                age = re.search(r'\d+(?: (?:second|minute|hour|day)s?|[smhd]) ago',text)
                 if age:
                     yield {'videoId':model.get('contentId',''), 'title':{'runs':[{'text':title}]},
                            'publishedTimeText':{'simpleText':age[0]}}
@@ -383,12 +383,12 @@ def local_hits(page, now):
         ident = video.get('videoId','')
         title = ''.join(r.get('text','') for r in video.get('title',{}).get('runs',[]))
         age = video.get('publishedTimeText',{}).get('simpleText','')
-        match = re.fullmatch(r'(\d+) (second|minute|hour|day)s? ago', age)
+        match = re.fullmatch(r'(?:Streamed |Premiered )?(\d+)(?: (second|minute|hour|day)s?|([smhd])) ago', age)
         if not match or not re.fullmatch(r'[a-zA-Z0-9_-]{11}',ident):
             continue
-        if not any(p in title for p in LOCAL_PLACES) or re.search('和歌山|埼玉県|高麗川|紀伊|日高市|伊達紋別|小平取', title):
+        if not any(p in title for p in LOCAL_PLACES) or re.search('和歌山|埼玉県|高麗川|紀伊|日高市|小平取|豊岡市|兵庫県|富川市|韓国|福島県|岡山県|高知県', title):
             continue
-        seconds = (int(match[1])+1)*dict(second=1,minute=60,hour=3600,day=86400)[match[2]]
+        seconds = (int(match[1])+1)*{'s':1,'m':60,'h':3600,'d':86400}[(match[2] or match[3])[0]]
         if seconds <= 604800:
             yield dict(id=ident, title=title, expiresAt=int(now.timestamp()+604800-seconds)*1000)
 
@@ -401,9 +401,6 @@ def local_videos(previous, checked_at, fetch):
     for query in ['平取町','北海道 日高町','新冠町','むかわ町','新ひだか町','静内','門別競馬','厚真町']:
         try:
             page = fetch(LOCAL_SEARCH+urllib.parse.quote(query)).decode()
-            print('Local query',query, page.count('"videoRenderer"'),page.count('"lockupViewModel"'),
-                  re.findall(r'"publishedTimeText":.{0,55}',page)[:1],
-                  re.findall(r'.{0,15} ago',page)[:2])
             for item in local_hits(page, now):
                 found[item['id']] = item
         except (OSError, ValueError, http.client.HTTPException) as error:
