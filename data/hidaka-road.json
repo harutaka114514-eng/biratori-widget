@@ -1,7 +1,13 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-19T06:45:00+09:00",
-  "items": [],
-  "checkedAt": "2026-12-18T22:05:55.846048+00:00",
+  "sourceAt": "2026-12-19T09:55:00+09:00",
+  "items": [
+    {
+      "direction": "下り",
+      "section": "苫小牧東IC →沼ノ端西IC",
+      "restriction": "その他規制／凍結"
+    }
+  ],
+  "checkedAt": "2026-12-19T01:12:49.640884+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list"
 }
