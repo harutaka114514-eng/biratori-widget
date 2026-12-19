@@ -32,7 +32,7 @@ VALORANT_FEED_ROUTES = ('https://valorantnews.jp/feed/', 'https://valorantnews.j
 NEWS_BACKUP_HOSTS = {'biratori-shokokai.com', 'hi-mag.jp', 'meshitabi-hokkaido.com'}
 LIVE_VIDEO_SOURCES = {
     'btn-v1': 'https://www.htb.co.jp/',
-    'btn-farm': 'https://www.youtube.com/@yogiboversaillesresortfarm/streams',
+    'btn-local': 'https://www.youtube.com/results',
     'btn-custom-video': 'https://www.stv.jp/tv/dosanko_eve/index.html',
 }
 GOOGLE_NEWS_LOCK = threading.Lock()
@@ -350,36 +350,75 @@ def youtube_video_id(document):
     return matches[0]
 
 
-def farm_streams(page):
+LOCAL_PLACES = ('平取町','びらとり','平取','二風谷','日高町','門別','富川','むかわ町','鵡川','穂別','新冠','新ひだか町','静内','厚真町','沙流川')
+LOCAL_SEARCH = 'https://www.youtube.com/results?hl=en&gl=JP&sp=EgQIAxAB&search_query='
+
+
+def local_hits(page, now):
+    # Use the oldest possible time in each rounded age bucket.
     marker = re.search(r'ytInitialData\s*=\s*', page)
     if not marker:
-        raise ValueError('missing_channel_data')
+        raise ValueError('missing_search_data')
     data, _ = json.JSONDecoder().raw_decode(page[marker.end():])
-    tabs = data.get('contents', {}).get('twoColumnBrowseResultsRenderer', {}).get('tabs', [])
-    live, archived = [], []
-    for tab in tabs:
-        grid = tab.get('tabRenderer', {}).get('content', {}).get('richGridRenderer', {})
-        for row in grid.get('contents', []):
-            content = row.get('richItemRenderer', {}).get('content', {})
-            video = content.get('videoRenderer', {})
-            model = content.get('lockupViewModel', {})
-            ident = video.get('videoId') or model.get('contentId', '')
-            if not re.fullmatch(r'[A-Za-z0-9_-]{11}', ident):
-                continue
-            flags = json.dumps([video.get('badges'), video.get('thumbnailOverlays'), model.get('contentImage')])
-            if video.get('upcomingEventData') or 'UPCOMING' in flags:
-                continue
-            title = ''.join(run.get('text', '') for run in video.get('title', {}).get('runs', []))
-            meta = model.get('metadata', {}).get('lockupMetadataViewModel', {})
-            title = title or meta.get('title', {}).get('content', '')
-            active = 'LIVE_NOW' in flags or '"LIVE"' in flags or 'STYLE_LIVE' in flags
-            (live if active else archived).append({'id': ident, 'title': title, 'live': active})
-    if not live and not archived:
-        raise ValueError('missing_farm_streams')
-    return live or archived[:1]
+    def walk(node):
+        if isinstance(node, list):
+            for part in node:
+                yield from walk(part)
+        elif isinstance(node, dict):
+            if 'videoRenderer' in node:
+                yield node['videoRenderer']
+            else:
+                for part in node.values():
+                    yield from walk(part)
+    for video in walk(data.get('contents')):
+        ident = video.get('videoId','')
+        title = ''.join(r.get('text','') for r in video.get('title',{}).get('runs',[]))
+        age = video.get('publishedTimeText',{}).get('simpleText','')
+        match = re.fullmatch(r'(\d+) (second|minute|hour|day)s? ago', age)
+        if not match or not re.fullmatch(r'[a-zA-Z0-9_-]{11}',ident):
+            continue
+        if not any(p in title for p in LOCAL_PLACES) or re.search('和歌山|埼玉県|高麗川|紀伊|日高市|伊達紋別|小平取', title):
+            continue
+        seconds = (int(match[1])+1)*dict(second=1,minute=60,hour=3600,day=86400)[match[2]]
+        if seconds <= 604800:
+            yield dict(id=ident, title=title, expiresAt=int(now.timestamp()+604800-seconds)*1000)
+
+
+def local_videos(previous, checked_at, fetch):
+    now = datetime.fromisoformat(checked_at)
+    found = {}
+    for query in ['平取町 OR 二風谷 OR びらとり','北海道 日高町 OR 門別 OR 新冠','むかわ町 OR 鵡川 OR 厚真町','新ひだか町 OR 静内']:
+        try:
+            page = fetch(LOCAL_SEARCH+urllib.parse.quote(query)).decode()
+            for item in local_hits(page, now):
+                found[item['id']] = item
+        except (OSError, ValueError, http.client.HTTPException) as error:
+            print('Local search:', type(error).__name__, str(error)[:80])
+    old = {v['id']:v for v in previous.get('items',[]) if v['expiresAt']>now.timestamp()*1000}
+    def verify(item):
+        try:
+            url = 'https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D'+item['id']
+            info = json.loads(fetch(url))
+            if '/embed/'+item['id'] in info.get('html',''):
+                return item
+            old.pop(item['id'],None)
+        except urllib.error.HTTPError as error:
+            if error.code in (401,403,404):
+                old.pop(item['id'],None)
+            print('Local embed:', error.code)
+        except (OSError, ValueError, http.client.HTTPException):
+            pass
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        for item in pool.map(verify, list(found.values())[:18]):
+            if item:
+                old[item['id']] = item
+    print('Local videos: candidates',len(found),'available',len(old))
+    return {'checkedAt':checked_at,'items':list(old.values())}
 
 
 def collect_live_video(key, previous, checked_at, fetch=fetch_bytes):
+    if key == 'btn-local':
+        return local_videos(previous, checked_at, fetch)
     source = LIVE_VIDEO_SOURCES[key]
     try:
         page = fetch(source).decode('utf-8', errors='replace')
@@ -393,10 +432,6 @@ def collect_live_video(key, previous, checked_at, fetch=fetch_bytes):
             if not match:
                 raise ValueError('live_video_missing')
             video_id = match[1]
-        elif key == 'btn-farm':
-            streams = farm_streams(page)
-            return {'status': 'ok', 'videoId': streams[0]['id'], 'streams': streams,
-                    'generatedAt': checked_at, 'checkedAt': checked_at, 'sourceUrl': source}
         else:
             live_section = re.search(r'<h3\b[^>]*>[\s\S]*?【LIVE】どさんこワイド179[\s\S]*?</h3>([\s\S]{0,2000})', page)
             if not live_section:

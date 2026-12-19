@@ -200,21 +200,17 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(record['latest'], previous['latest'])
         self.assertEqual(record['generatedAt'], previous['generatedAt'])
 
-    def test_farm_streams(self):
-        def collect(styles):
-            rows = [{'richItemRenderer': {'content': {'videoRenderer': {
-                'videoId': str(i).zfill(11), 'thumbnailOverlays': [{'style': style}]
-            }}}} for i, style in enumerate(styles)]
-            tab = {'tabRenderer': {'content': {'richGridRenderer': {'contents': rows}}}}
-            data = {'contents': {'twoColumnBrowseResultsRenderer': {'tabs': [tab]}}}
-            return feeds.farm_streams('var ytInitialData = ' + feeds.json.dumps(data) + ';')
-        self.assertEqual(len(collect(['DEFAULT', 'LIVE', 'LIVE'])), 2)
-        self.assertEqual(collect(['UPCOMING', 'DEFAULT', 'DEFAULT'])[0]['id'], '00000000001')
-        previous = {'videoId': 'OLD12345678', 'generatedAt': '2026-10-20T00:00:00Z'}
-        result = feeds.collect_live_video('btn-farm', previous, NOW, lambda _: b'<a href="https://youtube.com/watch?v=OTHER123456">old clip</a>')
-        self.assertEqual(result['status'], 'error')
-        self.assertEqual(result['videoId'], previous['videoId'])
-        self.assertEqual(result['generatedAt'], previous['generatedAt'])
+    def test_local_video_age_and_embed(self):
+        def fetch(url):
+            if 'oembed' in url:
+                return b'{"html":"/embed/abcdefghijk"}'
+            rows = [{'videoRenderer': {'videoId': ident, 'title': {'runs':[{'text': title}]},
+                     'publishedTimeText': {'simpleText': age}}}
+                    for ident,title,age in [('abcdefghijk','平取町','2 days ago'),('abcdefghijl','平取町','7 days ago'),
+                                            ('abcdefghijm','札幌','1 hour ago'),('abcdefghijn','新冠','1 day ago')]]
+            return ('var ytInitialData = '+feeds.json.dumps({'contents':rows})).encode()
+        record = feeds.collect_live_video('btn-local', {}, NOW, fetch)
+        self.assertEqual([i['id'] for i in record['items']], ['abcdefghijk'])
 
     def test_htb_live_label_and_dosanko_live_section(self):
         page = '<img src="https://img.youtube.com/vi/OTHER123456/mqdefault.jpg" alt="番組紹介"><img src="https://img.youtube.com/vi/tvgbZZYS4Nk/mqdefault.jpg" alt="北海道ニュース24〜HTBニュースLIVE">'
