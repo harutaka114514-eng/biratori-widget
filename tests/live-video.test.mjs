@@ -7,26 +7,30 @@ const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const source=html.split('// BEGIN_LIVE_VIDEO_PLAYER')[1].split('// END_LIVE_VIDEO_PLAYER')[0];
 function fixture(settings={}){
   const nodes=new Map();
-  for(const id of ['main-video','video-watch-link','video-status','btn-v1','btn-farm','farm-label','farm-streams','farm-info','btn-custom-video'])nodes.set(id,{parentElement:{},replaceChildren(){},src:'',href:'',textContent:'',classList:{add(){},remove(){}}});
+  for(const id of ['main-video','video-watch-link','video-status','btn-v1','btn-local','local-title','local-info','btn-custom-video'])nodes.set(id,{parentElement:{},replaceChildren(){},src:'',href:'',textContent:'',classList:{add(){},remove(){}}});
   const timers=[],scripts=[];
   const context=vm.createContext({widgetSettings:settings,Option:class{},Date,URL,URLSearchParams,location:{origin:'https://harutaka114514-eng.github.io'},window:{},setTimeout:fn=>(timers.push(fn),timers.length),clearTimeout(){},loadWidgetFeedData:async()=>({}),document:{getElementById:id=>nodes.get(id),querySelectorAll:()=>[],createElement:()=>({}),head:{append:script=>scripts.push(script)}}});
   vm.runInContext(source,context);
   return {context,nodes,timers,scripts,run:code=>vm.runInContext(code,context)};
 }
-test('Farm replaces saved STV and follows new streams',()=>{
-  const f=fixture({videos:{'btn-stv':'3xfwDdlulDY'}});
-  f.run("switchVideo('', 'btn-farm')");
-  assert.match(f.nodes.get('video-watch-link').href,/resortfarm\/streams/);
-  f.run("updateLiveVideoSources({'btn-farm':{status:'ok',streams:[{id:'NEW12345678',live:true}]}})");
-  assert.equal(f.nodes.get('main-video').src,'');
+test('Local videos stay stable, skip expired and blocked embeds, and stop after exhausting options',()=>{
+  const f=fixture();let events;
+  f.context.window.YT={Player:class{constructor(id,options){events=options.events;}mute(){}loadVideoById(id){this.id=id;}}};
+  const input="updateLiveVideoSources({'btn-local':{items:['AAA12345678','BBB12345678','OLD12345678'].map((id,i)=>({id,title:id,expiresAt:Date.now()+(i===2?-1:90000)}))}})";
+  f.run(input);
+  f.run("switchVideo('', 'btn-local')");
+  const first=f.run('currentVideoId');
+  assert.match(first,/^(AAA|BBB)/);
+  assert.match(f.nodes.get('main-video').src,new RegExp('/embed/'+first));
+  f.run(input);
+  assert.equal(f.run('currentVideoId'),first);
+  events.onError({data:150});
+  assert.notEqual(f.run('currentVideoId'),first);
+  assert.match(f.run('youtubePlayer.id'),/^(AAA|BBB)/);
+  events.onError({data:101});
   assert.equal(f.nodes.get('main-video').parentElement.hidden,true);
-  assert.equal(f.nodes.get('video-watch-link').href,'https://www.youtube.com/watch?v=NEW12345678');
-  f.run("updateLiveVideoSources({'btn-farm':{status:'ok',streams:[{id:'ARC12345678',live:false}]}})");
-  assert.equal(f.nodes.get('video-watch-link').href,'https://www.youtube.com/watch?v=ARC12345678');
-  assert.equal(f.scripts.length,0);
   f.run("switchVideo('', 'btn-v1')");
   assert.equal(f.nodes.get('main-video').parentElement.hidden,false);
-  assert.match(f.nodes.get('farm-label').textContent,/アーカイブ/);
 });
 test('Video embeds set origin, preserve direct viewing, and explain a blocked player',()=>{
   const f=fixture();f.run("switchVideo('', 'btn-v1')");
@@ -49,4 +53,18 @@ test('Murash tab does not display an unrelated RSS loading status',()=>{
   const fn=html.slice(html.indexOf('function renderNewsStatus('),html.indexOf('function isDomingoFeed('));
   vm.runInNewContext(fn+"renderNewsStatus('murash');",{document:{getElementById:()=>status}});
   assert.equal(status.textContent,'');
+});
+test('Local pick changes at Japan midnight and stays fixed on reload',()=>{
+  const saved=new Map();
+  const data="updateLiveVideoSources({'btn-local':{items:['AAA12345678','BBB12345678'].map(id=>({id,title:id,expiresAt:Date.now()+90000}))}})";
+  function pick(instant){
+    const f=fixture();
+    f.context.localStorage={getItem:k=>saved.get(k),setItem:(k,v)=>saved.set(k,v)};
+    f.context.Date=class extends Date {static now(){return Date.parse(instant);}};
+    f.run(data);
+    return f.run("liveVideoSources['btn-local']");
+  }
+  const first=pick('2026-12-19T14:59:30Z');
+  assert.equal(pick('2026-12-19T14:59:59Z'),first);
+  assert.notEqual(pick('2026-12-19T15:00:00Z'),first);
 });
