@@ -200,16 +200,18 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(record['latest'], previous['latest'])
         self.assertEqual(record['generatedAt'], previous['generatedAt'])
 
-    def test_live_video_uses_official_listing_without_youtube_watch_request(self):
-        def fetch(url):
-            self.assertEqual(url, feeds.LIVE_VIDEO_SOURCES['btn-stv'])
-            return b'<a href="https://youtube.com/live/Wvqa1Csp5Vk">STV</a>'
-        result = feeds.collect_live_video('btn-stv', {}, NOW, fetch)
-        self.assertEqual(result['status'], 'ok')
-        self.assertEqual(result['videoId'], 'Wvqa1Csp5Vk')
-        self.assertEqual(result['verification'], 'official_live_listing')
+    def test_farm_streams(self):
+        def collect(styles):
+            rows = [{'richItemRenderer': {'content': {'videoRenderer': {
+                'videoId': str(i).zfill(11), 'thumbnailOverlays': [{'style': style}]
+            }}}} for i, style in enumerate(styles)]
+            tab = {'tabRenderer': {'content': {'richGridRenderer': {'contents': rows}}}}
+            data = {'contents': {'twoColumnBrowseResultsRenderer': {'tabs': [tab]}}}
+            return feeds.farm_streams('var ytInitialData = ' + feeds.json.dumps(data) + ';')
+        self.assertEqual(len(collect(['DEFAULT', 'LIVE', 'LIVE'])), 2)
+        self.assertEqual(collect(['UPCOMING', 'DEFAULT', 'DEFAULT'])[0]['id'], '00000000001')
         previous = {'videoId': 'OLD12345678', 'generatedAt': '2026-10-20T00:00:00Z'}
-        result = feeds.collect_live_video('btn-stv', previous, NOW, lambda _: b'<a href="https://youtube.com/watch?v=OTHER123456">old clip</a>')
+        result = feeds.collect_live_video('btn-farm', previous, NOW, lambda _: b'<a href="https://youtube.com/watch?v=OTHER123456">old clip</a>')
         self.assertEqual(result['status'], 'error')
         self.assertEqual(result['videoId'], previous['videoId'])
         self.assertEqual(result['generatedAt'], previous['generatedAt'])

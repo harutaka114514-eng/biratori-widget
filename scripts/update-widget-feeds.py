@@ -32,7 +32,7 @@ VALORANT_FEED_ROUTES = ('https://valorantnews.jp/feed/', 'https://valorantnews.j
 NEWS_BACKUP_HOSTS = {'biratori-shokokai.com', 'hi-mag.jp', 'meshitabi-hokkaido.com'}
 LIVE_VIDEO_SOURCES = {
     'btn-v1': 'https://www.htb.co.jp/',
-    'btn-stv': 'https://www.stv.jp/news/index.html',
+    'btn-farm': 'https://www.youtube.com/@yogiboversaillesresortfarm/streams',
     'btn-custom-video': 'https://www.stv.jp/tv/dosanko_eve/index.html',
 }
 GOOGLE_NEWS_LOCK = threading.Lock()
@@ -129,7 +129,7 @@ def configured_feeds(document):
 
 
 def fetch_bytes_once(url):
-    encoded = urllib.parse.quote(url, safe=':/?&=%')
+    encoded = urllib.parse.quote(url, safe=':/?&=%@')
     request = urllib.request.Request(encoded, headers={'User-Agent': 'BiratoriWidget/1.0 (public RSS reader)', 'Accept': 'application/rss+xml, application/xml, text/html;q=0.8, */*;q=0.5'})
     timeout = 45 if urllib.parse.urlsplit(url).hostname in ('valorantnews.jp', 'tomakomai.goguynet.jp') else 25
     with urllib.request.urlopen(request, timeout=timeout) as response:
@@ -350,6 +350,35 @@ def youtube_video_id(document):
     return matches[0]
 
 
+def farm_streams(page):
+    marker = re.search(r'ytInitialData\s*=\s*', page)
+    if not marker:
+        raise ValueError('missing_channel_data')
+    data, _ = json.JSONDecoder().raw_decode(page[marker.end():])
+    tabs = data.get('contents', {}).get('twoColumnBrowseResultsRenderer', {}).get('tabs', [])
+    live, archived = [], []
+    for tab in tabs:
+        grid = tab.get('tabRenderer', {}).get('content', {}).get('richGridRenderer', {})
+        for row in grid.get('contents', []):
+            content = row.get('richItemRenderer', {}).get('content', {})
+            video = content.get('videoRenderer', {})
+            model = content.get('lockupViewModel', {})
+            ident = video.get('videoId') or model.get('contentId', '')
+            if not re.fullmatch(r'[A-Za-z0-9_-]{11}', ident):
+                continue
+            flags = json.dumps([video.get('badges'), video.get('thumbnailOverlays'), model.get('contentImage')])
+            if video.get('upcomingEventData') or 'UPCOMING' in flags:
+                continue
+            title = ''.join(run.get('text', '') for run in video.get('title', {}).get('runs', []))
+            meta = model.get('metadata', {}).get('lockupMetadataViewModel', {})
+            title = title or meta.get('title', {}).get('content', '')
+            active = 'LIVE_NOW' in flags or '"LIVE"' in flags or 'STYLE_LIVE' in flags
+            (live if active else archived).append({'id': ident, 'title': title, 'live': active})
+    if not live and not archived:
+        raise ValueError('missing_farm_streams')
+    return live or archived[:1]
+
+
 def collect_live_video(key, previous, checked_at, fetch=fetch_bytes):
     source = LIVE_VIDEO_SOURCES[key]
     try:
@@ -364,11 +393,10 @@ def collect_live_video(key, previous, checked_at, fetch=fetch_bytes):
             if not match:
                 raise ValueError('live_video_missing')
             video_id = match[1]
-        elif key == 'btn-stv':
-            match = re.search(r'https://(?:www\.)?youtube\.com/live/([\w-]{11})(?=[?&"\'\s<]|$)', html.unescape(page))
-            if not match:
-                raise ValueError('live_video_missing')
-            video_id = match[1]
+        elif key == 'btn-farm':
+            streams = farm_streams(page)
+            return {'status': 'ok', 'videoId': streams[0]['id'], 'streams': streams,
+                    'generatedAt': checked_at, 'checkedAt': checked_at, 'sourceUrl': source}
         else:
             live_section = re.search(r'<h3\b[^>]*>[\s\S]*?【LIVE】どさんこワイド179[\s\S]*?</h3>([\s\S]{0,2000})', page)
             if not live_section:
