@@ -354,6 +354,10 @@ LOCAL_PLACES = ('平取町','びらとり','平取','二風谷','日高町','門
 LOCAL_SEARCH = 'https://www.youtube.com/results?hl=en&gl=JP&sp=EgQIAxAB&search_query='
 
 
+def council_video(title):
+    return re.search('議会|本会議|一般質問|予算特別委員会|決算特別委員会', ''.join(title.split()))
+
+
 def local_hits(page, now):
     # Use the oldest possible time in each rounded age bucket.
     marker = re.search(r'ytInitialData\s*=\s*', page)
@@ -386,6 +390,8 @@ def local_hits(page, now):
         match = re.fullmatch(r'(?:Streamed |Premiered )?(\d+)(?: (second|minute|hour|day)s?|([smhd])) ago', age)
         if not match or not re.fullmatch(r'[a-zA-Z0-9_-]{11}',ident):
             continue
+        if council_video(title):
+            continue
         if not any(p in title for p in LOCAL_PLACES) or re.search('和歌山|埼玉県|高麗川|紀伊|日高市|小平取|豊岡市|兵庫県|富川市|韓国|福島県|岡山県|高知県', title):
             continue
         seconds = (int(match[1])+1)*{'s':1,'m':60,'h':3600,'d':86400}[(match[2] or match[3])[0]]
@@ -407,7 +413,7 @@ def local_videos(previous, checked_at, fetch):
             print('Local search:', type(error).__name__, str(error)[:80])
         if len(found)>=18:
             break
-    old = {v['id']:v for v in previous.get('items',[]) if v['expiresAt']>now.timestamp()*1000}
+    old = {v['id']:v for v in previous.get('items',[]) if v['expiresAt']>now.timestamp()*1000 and not council_video(v['title'])}
     def verify(item):
         try:
             url = 'https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D'+item['id']

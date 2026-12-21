@@ -638,7 +638,8 @@ body :is(.news-tabs,#news-fullscreen-tabs) button[data-type="meshi"]:not(.active
 
         </div>
         <div id="local-info" hidden style="margin:8px 0;font-size:14px;line-height:1.6">
-          <strong>今週の平取周辺から · 日替わり</strong><br>
+          <strong>今週の平取周辺から · 日替わり</strong>
+          <button id="local-next" type="button" class="refresh-btn" hidden onclick="nextLocal()">🎲 別の動画を見る</button><br>
           <span id="local-title"></span>
         </div>
         <div class="video-container">
@@ -1972,23 +1973,33 @@ function effectiveVideoId(button,fallback='') {
 function videoStatus(message) {document.getElementById('video-status').textContent=message;}
 let localItems=[],localDay='',localPick='';
 const failedLocal=new Set();
-function chooseLocal(){
+const viewedLocal=new Set();
+function nextLocal(){
+  chooseLocal(true);
+  switchVideo('', 'btn-local');
+}
+function chooseLocal(advance=false){
   const now=Date.now();
   const day=new Date(now+9*3600000).toISOString().slice(0,10);
   if(day!==localDay){
     failedLocal.clear();
+    viewedLocal.clear();
     localDay=day;
     try{localPick=localStorage.getItem('biratori-daily-video')||localPick;}catch{}
   }
   const choices=localItems.filter(v=>v.expiresAt>now&&!failedLocal.has(v.id));
-  let pick=choices.find(v=>localPick===day+v.id);
+  document.getElementById('local-next').hidden=choices.length<2;
+  let pick=!advance&&choices.find(v=>localPick===day+v.id);
   if(!pick&&choices.length){
     const fresh=choices.filter(v=>!localPick.endsWith(v.id));
-    const pool=fresh.length?fresh:choices;
+    const unseen=fresh.filter(v=>!viewedLocal.has(v.id));
+    if(!unseen.length)viewedLocal.clear();
+    const pool=unseen.length?unseen:(fresh.length?fresh:choices);
     pick=pool[Math.floor(Math.random()*pool.length)];
     localPick=day+pick.id;
     try{localStorage.setItem('biratori-daily-video',localPick);}catch{}
   }
+  if(pick)viewedLocal.add(pick.id);
   liveVideoSources['btn-local']=pick?.id||'';
   document.getElementById('local-title').textContent=pick?.title||
     (failedLocal.size?'再生できる候補がありません。':'直近7日間の対象動画がありません。');
@@ -1997,7 +2008,7 @@ function updateLiveVideoSources(records) {
   if(!records||typeof records!=='object')return;
   const items=records['btn-local']?.items;
   if(Array.isArray(items)){
-    localItems=items.filter(v=>/^[\w-]{11}$/.test(v?.id)&&Number.isFinite(v.expiresAt));
+    localItems=items.filter(v=>/^[\w-]{11}$/.test(v?.id)&&Number.isFinite(v.expiresAt)&&!/議会|本会議|一般質問|予算特別委員会|決算特別委員会/.test(v.title.replace(/\s/g,'')));
     chooseLocal();
   }
   for(const button of Object.keys(liveVideoSources)){

@@ -212,10 +212,10 @@ class FeedTests(unittest.TestCase):
     def test_local_video_age_and_embed(self):
         def fetch(url):
             if 'oembed' in url:
-                return b'{"html":"/embed/abcdefghijk"}'
+                return b'{"html":"/embed/abcdefghijk /embed/abcdefghijo"}'
             rows = [{'videoRenderer': {'videoId': ident, 'title': {'runs':[{'text': title}]},
                      'publishedTimeText': {'simpleText': age}}}
-                    for ident,title,age in [('abcdefghijk','平取町','Streamed 2d ago'),('abcdefghijl','平取町','7d ago'),
+                    for ident,title,age in [('abcdefghijk','平取町','Streamed 2d ago'),('abcdefghijo','平取町議会','1d ago'),('abcdefghijl','平取町','7d ago'),
                                             ('abcdefghijm','札幌','1 hour ago'),('abcdefghijn','新冠','1 day ago')]]
             return ('var ytInitialData = '+feeds.json.dumps({'contents':rows})).encode()
         record = feeds.collect_live_video('btn-local', {}, NOW, fetch)

@@ -7,7 +7,7 @@ const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const source=html.split('// BEGIN_LIVE_VIDEO_PLAYER')[1].split('// END_LIVE_VIDEO_PLAYER')[0];
 function fixture(settings={}){
   const nodes=new Map();
-  for(const id of ['main-video','video-watch-link','video-status','btn-v1','btn-local','local-title','local-info','btn-custom-video'])nodes.set(id,{parentElement:{},replaceChildren(){},src:'',href:'',textContent:'',classList:{add(){},remove(){}}});
+  for(const id of ['main-video','video-watch-link','video-status','btn-v1','btn-local','local-title','local-next','local-info','btn-custom-video'])nodes.set(id,{parentElement:{},replaceChildren(){},src:'',href:'',textContent:'',classList:{add(){},remove(){}}});
   const timers=[],scripts=[];
   const context=vm.createContext({widgetSettings:settings,Option:class{},Date,URL,URLSearchParams,location:{origin:'https://harutaka114514-eng.github.io'},window:{},setTimeout:fn=>(timers.push(fn),timers.length),clearTimeout(){},loadWidgetFeedData:async()=>({}),document:{getElementById:id=>nodes.get(id),querySelectorAll:()=>[],createElement:()=>({}),head:{append:script=>scripts.push(script)}}});
   vm.runInContext(source,context);
@@ -67,4 +67,14 @@ test('Local pick changes at Japan midnight and stays fixed on reload',()=>{
   const first=pick('2026-12-19T14:59:30Z');
   assert.equal(pick('2026-12-19T14:59:59Z'),first);
   assert.notEqual(pick('2026-12-19T15:00:00Z'),first);
+});
+
+test('Replace a saved council video and cycle through unseen local clips',()=>{
+  const f=fixture();
+  f.context.localStorage={getItem:()=>new Date(Date.now()+9*3600000).toISOString().slice(0,10)+'AAA12345678',setItem(){}};
+  f.run("updateLiveVideoSources({'btn-local':{items:['平取町議 会定例会','二風谷','鵡川','静内'].map((title,i)=>({title,id:'ABCDEF'[i].repeat(3)+'12345678',expiresAt:Date.now()+90000}))}})");
+  f.run("switchVideo('', 'btn-local')");
+  const picks=new Set([f.run('currentVideoId'),f.run('nextLocal();currentVideoId'),f.run('nextLocal();currentVideoId')]);
+  assert.equal(picks.size,3);
+  assert.ok(!picks.has('AAA12345678'));
 });
