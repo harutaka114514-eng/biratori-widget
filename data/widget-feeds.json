@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T21:19:43.153419+00:00",
+  "generatedAt": "2026-12-21T21:23:14.084472+00:00",
   "feeds": {
     "https://travel.watch.impress.co.jp/data/rss/1.0/trw/feed.rdf": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "ピングー＆ピンガのポーチ入り文房具セット付録、リンネル2月号増刊発売。愛らしい2匹のシール/マステ/メモ帳ほか",
@@ -102,7 +102,7 @@
     "https://hokkaido-hidaka-kankonavi.com/feed/": {
       "status": "error",
       "generatedAt": "2026-12-14T21:10:20.601290+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "error": "HTTP 503",
       "items": [
         {
@@ -199,8 +199,8 @@
     },
     "https://news.google.com/rss/search?q=平取町&hl=ja&gl=JP&ceid=JP:ja": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "＜議会だより＞安平町、平取町、様似町 - 北海道新聞デジタル",
@@ -806,8 +806,8 @@
     },
     "https://news.google.com/rss/search?q=新千歳空港&hl=ja&gl=JP&ceid=JP:ja": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "【モバイルバッテリーの発火に注意！】新千歳空港に到着した国際線の機内でモバイルバッテリーから出火→乗員乗客にけがなし〈北海道千歳市〉 - Yahoo!ニュース",
@@ -1110,15 +1110,15 @@
           "categories": []
         },
         {
-          "title": "「白い恋人50周年アニバーサリーイベント」が新千歳空港で開催！ (2026年12月21日掲載) - ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yRVNfNUpJVDhIdmdidUxPUkRjMXZ1U2NpcWdWN19pUVNxbURmNUxGdGp4cFRoYVFmZDZHNnF2bHlzNjRYNTRxUU1YSDJ1Nl9YNnA5NnhXOXo2VEF5Mm9Kdi1n?oc=5",
-          "pubDate": "2026-12-21T02:10:00+00:00",
-          "categories": []
-        },
-        {
           "title": "プレスリリース：新千歳空港へ「落とし物クラウドfind」を提供開始！（PR TIMES） - 毎日新聞",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fajZIUVVFaFB2TTVpOTh0Q29mSHM5Tm4xZlU3VHJVWHBIcEY0YXdWVzFMaG1pbkUwMWN1V1BPZzI5YWpoa19hcFRSYTBfZzBPRDhVYy1XemFLYmVyblhhN09lOTlUYkht?oc=5",
           "pubDate": "2026-12-15T06:23:31+00:00",
+          "categories": []
+        },
+        {
+          "title": "「白い恋人50周年アニバーサリーイベント」が新千歳空港で開催！ (2026年12月21日掲載) - ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yRVNfNUpJVDhIdmdidUxPUkRjMXZ1U2NpcWdWN19pUVNxbURmNUxGdGp4cFRoYVFmZDZHNnF2bHlzNjRYNTRxUU1YSDJ1Nl9YNnA5NnhXOXo2VEF5Mm9Kdi1n?oc=5",
+          "pubDate": "2026-12-21T02:10:00+00:00",
           "categories": []
         },
         {
@@ -1140,15 +1140,15 @@
           "categories": []
         },
         {
-          "title": "「並ぶ手間が省ける」羽田空港でJRの「新千歳空港から札幌駅までのきっぷ」が購入可能に 利用は16日から - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMzRMeTFpQ1U4bzB3Z2Zzdm9JRXFOZXdHVGlBMmxBTHFWQ1RTcTExb00tZVlQMklmUDdoazlYaVZ3b0lORVA5ZEM2NW1FZ3BkUGZzSlVUaGdlSlBIVlJaTGpRV3RZTFJYVGVnSlpoeEhHc1VnVnhwYUsxMHpDaHVLUk1UOVl5a0hXLVl4dHp3?oc=5",
-          "pubDate": "2026-12-15T06:32:47+00:00",
-          "categories": []
-        },
-        {
           "title": "＜LOST10＞第9話で登場する新千歳空港ロケの舞台裏が公開 新井順子P「壮大で圧巻な映像を撮影できました」 - Yahoo!ニュース",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MeHpqWTdMMU5iSGRKTWY2UWl0UzBPaDk2WmR6SmdRZHBlM0Q0VFVmSC00blNZTDdxQ0wtWWdjSWh3R2FBWTJxaHVwMXJFZlM5bVdWOFlIVExjRTJISTkzNnJQS25UdjB2WUQ0VjdKYmZyY0p5cFluMDVoWXI4aEk?oc=5",
           "pubDate": "2026-12-11T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "「並ぶ手間が省ける」羽田空港でJRの「新千歳空港から札幌駅までのきっぷ」が購入可能に 利用は16日から - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMzRMeTFpQ1U4bzB3Z2Zzdm9JRXFOZXdHVGlBMmxBTHFWQ1RTcTExb00tZVlQMklmUDdoazlYaVZ3b0lORVA5ZEM2NW1FZ3BkUGZzSlVUaGdlSlBIVlJaTGpRV3RZTFJYVGVnSlpoeEhHc1VnVnhwYUsxMHpDaHVLUk1UOVl5a0hXLVl4dHp3?oc=5",
+          "pubDate": "2026-12-15T06:32:47+00:00",
           "categories": []
         },
         {
@@ -1365,8 +1365,8 @@
     },
     "https://sapporo.keizai.biz/rss.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "大丸札幌店でルタオのクリスマスケーキ販売イベント 3日間、小型8種",
@@ -1462,8 +1462,8 @@
     },
     "https://tomakomai.goguynet.jp/feed/": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "【苫小牧市】矢代町の国道36号沿いに新たな眼科が誕生へ！「わだ眼科 苫小牧」が2027年5月開院予定！スタッフ募集も！",
@@ -1577,9 +1577,10 @@
       ]
     },
     "https://hre-net.com/feed/": {
-      "status": "ok",
+      "status": "error",
       "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
+      "error": "timeout",
       "items": [
         {
           "title": "東急不動産とダイビルがススキノでホテル共同事業",
@@ -1658,8 +1659,8 @@
     },
     "https://biratori-shokokai.com/feed": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "ニシパの恋人ランチ2026冬スタート",
@@ -1745,8 +1746,8 @@
     },
     "https://www.hi-mag.jp/feed/": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "思い出は日高に⑭ 町の映画館",
@@ -1868,8 +1869,8 @@
     },
     "https://hokkaidolikers.com/feed/": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "まっさらな雪に、最初の軌跡を描く。スキーを原点とするデサントが、ニセコHANAZONOを選んだ理由",
@@ -2006,8 +2007,8 @@
     },
     "https://meshitabi-hokkaido.com/feed/": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "美唄のソウルフード「角屋のやきそば」を堪能『彩食俱楽部 かどや』/美唄市",
@@ -2213,8 +2214,8 @@
     },
     "https://gourmet.watch.impress.co.jp/data/rss/1.0/grw/feed.rdf": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "ファミマ、テレ東「40までにしたい10のこと」に登場する「濃厚ショコラロール」を限定パッケージで発売",
@@ -2400,8 +2401,8 @@
     },
     "https://hokkaido-nl.jp/index.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "寒風にサケ８０尾並ぶ～ウポポイでサッチェプづくり～【白老町】",
@@ -2467,8 +2468,8 @@
     },
     "https://www.hokkaido-np.co.jp/output/7/free/index.ad.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "レバノン爆発で9人逮捕 元軍司令官ら、捜査前進",
@@ -2890,8 +2891,8 @@
     },
     "https://kyoko-np.net/index.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "唾液から「固唾」の析出に成功 製薬応用も 千葉電波大",
@@ -3053,8 +3054,8 @@
     },
     "https://valorantnews.jp/feed": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "「Team Heretics」にchloric / Jamelinho / hiroが加入、2027シーズンへ向けたロスターが完成",
@@ -3156,8 +3157,8 @@
     },
     "https://www.valorant4jp.com/rss.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "Weibo GamingにBABYBAYが正式加入、アメリカから中国リーグへ参戦",
@@ -3363,8 +3364,8 @@
     },
     "https://news.google.com/rss/search?q=%E6%A0%AA%E4%B8%BB%E5%84%AA%E5%BE%85&hl=ja&gl=JP&ceid=JP:ja": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "野村不動産HD、株主優待を新設し、配当＋優待利回り＝7％超に！ 3月末に500株保有でホテル優待券7500円分、飲食店優待券3000円分などがもらえることに！ - ダイヤモンド・オンライン",
@@ -3559,9 +3560,9 @@
           "categories": []
         },
         {
-          "title": "ｒｏｂｏｈｏが急伸、株主優待制度の導入、２６年１２月期の期末配当も増額(ウエルスアドバイザー) - Yahoo!ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBYVVBsQW01aXZvWlFHUmpFcGRMZ0lOaHFDSFRMU2ZOSXVFZnBQQkJOZXE5NG5udFg4dGliWU5TXzZuR2F3NkYzc2h2NXlCVktqS1RiOExKMDZ3VTdJbVROMm91RXpsOHJTZkRRZWo2QzM1UXQ5ZTdSV1JiWC1ueEhPelhrcWM?oc=5",
-          "pubDate": "2026-12-21T00:29:13+00:00",
+          "title": "今週の【株主優待】発表の銘柄一覧 (12月14日～18日)(株探ニュース) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1lpMTMyMlhaWTdmb1JWbG45XzVwS1RiVEU5OXVMM0dFWmRXZF9ORG9DQVJWc25QTlc0Rl9NOGIzTTJjNl9ZYTBndndoM0taaTQwX0JSMWg1M2tNMjNfS0xyTEo0ZkFYRkxwVTVpRTdCbm5pQ05DUUxhUE5qaE9kVC1RUjhrUWM?oc=5",
+          "pubDate": "2026-12-19T10:00:37+00:00",
           "categories": []
         },
         {
@@ -3571,9 +3572,9 @@
           "categories": []
         },
         {
-          "title": "今週の【株主優待】発表の銘柄一覧 (12月14日～18日)(株探ニュース) - Yahoo!ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1lpMTMyMlhaWTdmb1JWbG45XzVwS1RiVEU5OXVMM0dFWmRXZF9ORG9DQVJWc25QTlc0Rl9NOGIzTTJjNl9ZYTBndndoM0taaTQwX0JSMWg1M2tNMjNfS0xyTEo0ZkFYRkxwVTVpRTdCbm5pQ05DUUxhUE5qaE9kVC1RUjhrUWM?oc=5",
-          "pubDate": "2026-12-19T10:00:37+00:00",
+          "title": "ｒｏｂｏｈｏが急伸、株主優待制度の導入、２６年１２月期の期末配当も増額(ウエルスアドバイザー) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBYVVBsQW01aXZvWlFHUmpFcGRMZ0lOaHFDSFRMU2ZOSXVFZnBQQkJOZXE5NG5udFg4dGliWU5TXzZuR2F3NkYzc2h2NXlCVktqS1RiOExKMDZ3VTdJbVROMm91RXpsOHJTZkRRZWo2QzM1UXQ5ZTdSV1JiWC1ueEhPelhrcWM?oc=5",
+          "pubDate": "2026-12-21T00:29:13+00:00",
           "categories": []
         },
         {
@@ -3643,15 +3644,15 @@
           "categories": []
         },
         {
-          "title": "［動画］メモリ株レポート：マイクロンの業績は高水準だが、四半期ごとの伸びが鈍化。マイクロン、キオクシアの目標株価を引き下げる。 - トウシル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NTU1lMmZZeW05S0xHSVJRbUxYeDl2UDFsdXJxQXNrRnA0cDMzeUd6aTVvR2RDWnI3TzNIckl0LUtQU1NGSXFBbk5lUE9iVnUzbm1MUjhGXzdDUQ?oc=5",
-          "pubDate": "2026-12-21T07:55:00+00:00",
-          "categories": []
-        },
-        {
           "title": "Hondaの株主になる魅力 | 個人投資家の皆様へ | 投資家情報 | Honda公式サイト - Honda Global",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42U1FvaVNZR3QxWUNvV1FlbGRrQ1o3cU5IZ1ptR1B0WW01UzZZV0taMnhyS25aZWVNYlRlZ0ZoZ2NmNmNDZFRybktKMzhlbGdURjhDNFpPSUNCb2VVNE9pWlB1SjFOdE12eWZkNW1jS3dzeC1HOVBmZWJycw?oc=5",
           "pubDate": "2026-12-10T03:27:52+00:00",
+          "categories": []
+        },
+        {
+          "title": "［動画］メモリ株レポート：マイクロンの業績は高水準だが、四半期ごとの伸びが鈍化。マイクロン、キオクシアの目標株価を引き下げる。 - トウシル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NTU1lMmZZeW05S0xHSVJRbUxYeDl2UDFsdXJxQXNrRnA0cDMzeUd6aTVvR2RDWnI3TzNIckl0LUtQU1NGSXFBbk5lUE9iVnUzbm1MUjhGXzdDUQ?oc=5",
+          "pubDate": "2026-12-21T07:55:00+00:00",
           "categories": []
         },
         {
@@ -3958,8 +3959,8 @@
     },
     "https://news.google.com/rss/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%20%E9%81%93%E3%81%AE%E9%A7%85&hl=ja&gl=JP&ceid=JP:ja": {
       "status": "ok",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "title": "12月18日に発生した北海道・三陸沖後発地震注意情報について - 北の道の駅",
@@ -3980,12 +3981,6 @@
           "categories": []
         },
         {
-          "title": "美幌峠の道の駅 料理人は元消防士 ナガイモ料理のレシピ考案、食でオホーツクの魅力発信へ - ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qaV90ZjExaF9uR2FlSGhhZFNWZEx6QUY2QUthdXFsNFI2bjJSQlB0Szl1Ry1xd21EeVBpSDhYQ0R3Ym1oTndGRTF4QTctNlNaOGF4SXlIMGZRUUJ5WUZaREdEeDNnbFJNNlRhRE1sdDFOOXZkRDdrMDJLVS3SAYIBQVVfeXFMUE5vODJkSEZpTTE1ZUZ1QThROEtSenpNOHhEZXJJa1oxQzJiUWRTRkRPR3pfZ3FjelBNQmxUMjZNZ0psNnQxOTJaR2dyYlRqNy16TGpNSTNuUGVsWEJwX1J5MnNNTGZOMEthMG9PNjhWbDg5R2xMVjE4Nnp0Uk1od00zdw?oc=5",
-          "pubDate": "2026-12-21T07:05:00+00:00",
-          "categories": []
-        },
-        {
           "title": "道の駅間バス「みちバス」の運行が始まりました - 音更町",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJS3BabEh1NXlvWXBYakV5UkNEdVZnUWpqSmg5VU5hUFdGMEd0cTVWbzVHRlFjd2JPSWhZRmVlTE9uQWFDdzR6eVpjT0pib19mdUc4VkcxUGpQUnVMZHZuU2E3VGx1SzA?oc=5",
           "pubDate": "2026-09-25T02:45:24+00:00",
@@ -3995,18 +3990,6 @@
           "title": "シーニックバイウェイ北海道×「ファイターズコラボ道の駅」今年も実施 - 北海道日本ハムファイターズ",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tLVl6RHVWSUZBekNQVlRQS1h0V1p1Y29Ja3REd1RrbnlYUTZLVndHYkFac2ZFUHI1OUxtdTdkM25aNkJPQVE3R05BQlZ4a21oS1V2Ym9yTVozRHR2WUFpV3Y2eHdCejg?oc=5",
           "pubDate": "2026-04-16T05:01:06+00:00",
-          "categories": []
-        },
-        {
-          "title": "まち活性化 道の駅「学割」案も 士別翔雲高生が成果発表会 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lb0pBckZDQlJ6YW9na2E1RVJCRG93eVZzNk5zY0JQSlBXcGx2MHFSc2Jidlo2YW1PSlV5R194b1J6UmduVFNCVm96SVNSZURmazQ3ZTVlaUFOUQ?oc=5",
-          "pubDate": "2026-12-21T20:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "「冬のウトナイからの贈りもの」開催 - 北の道の駅",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RRl85TmtCRExEcUVMS1UtcE9zTlY3RHJPOEJqM1RmV1FGOXpqOXlKMkN4Q3ZBTUc2OHF4a2pfcWxHSUl2VTBRMkF5YWdqazNGVWtPLWVtbHNzWHlKVVFSYldhZXhYd21aV0JwZkVjU2I?oc=5",
-          "pubDate": "2026-12-20T15:02:15+00:00",
           "categories": []
         },
         {
@@ -4028,9 +4011,15 @@
           "categories": []
         },
         {
-          "title": "深川市長選再選の田中氏に抱負聞く 「中心部にマルシェ、道の駅から人の流れを」 - ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNTVCQXlBbjZSRDJrNnZxR2RjTk8xN2RMa0txTFRYNWZlXzZRb19wZk03LTNQY2ZWX0lmTjFBNTBnamxmZUpIMXFyVlF6NDlpQzNQVW5BUnZpRGJEb2R3LWo5YXZkVFBqcTJXd09VN2NxQmRPb1BHMEZXaUlGSFZfc0wyS1NFZWJZTzFMRGU2enNtZ05TcDZmMXd2TWpCQ3pqbW9pSmJnbkVnaWtKSTYwUXZ6YjZUdWFNQ3BhZmZ2WTZ0dkJjU3F4MnB3cDJUMzZncEHSAYIBQVVfeXFMTXlfVHhMVjFENTVDbGFEbG9WUTAtZXVtaVpxOVZrd21QVG5DVjZVOVY2em5tVHVBVFlMRjVaVzlWYVU3T1lHUnFpei1Db3NjNl93LWxsWHhzb190RlVHQnRDR19BS1NlVVBILWxicG1tQWEtbTlPOU5DZWNKU2dVQTc4UQ?oc=5",
-          "pubDate": "2026-12-21T06:25:48+00:00",
+          "title": "「冬のウトナイからの贈りもの」開催 - 北の道の駅",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RRl85TmtCRExEcUVMS1UtcE9zTlY3RHJPOEJqM1RmV1FGOXpqOXlKMkN4Q3ZBTUc2OHF4a2pfcWxHSUl2VTBRMkF5YWdqazNGVWtPLWVtbHNzWHlKVVFSYldhZXhYd21aV0JwZkVjU2I?oc=5",
+          "pubDate": "2026-12-20T15:02:15+00:00",
+          "categories": []
+        },
+        {
+          "title": "まち活性化 道の駅「学割」案も 士別翔雲高生が成果発表会 - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lb0pBckZDQlJ6YW9na2E1RVJCRG93eVZzNk5zY0JQSlBXcGx2MHFSc2Jidlo2YW1PSlV5R194b1J6UmduVFNCVm96SVNSZURmazQ3ZTVlaUFOUQ?oc=5",
+          "pubDate": "2026-12-21T20:00:00+00:00",
           "categories": []
         },
         {
@@ -4163,6 +4152,12 @@
           "title": "道の駅「羊のまち 侍・しべつ」秋まつり開催！！ | 北の道の駅 - 北の道の駅",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPQ00tMVhtT3lwSElkNWtkRFZQekx3cTZjZkpqVExXRXZqMHB4cV9idDFwR3liNmV4MU40aGo4T1ZXS0lMQk14Z2dSM0REeGd3R2xXX0JTMzhQMUV0SGpOZ3lsejNVRWJ6Tm1fZlB0ZjQ?oc=5",
           "pubDate": "2026-10-05T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "美幌峠の道の駅 料理人は元消防士 ナガイモ料理のレシピ考案、食でオホーツクの魅力発信へ - ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qaV90ZjExaF9uR2FlSGhhZFNWZEx6QUY2QUthdXFsNFI2bjJSQlB0Szl1Ry1xd21EeVBpSDhYQ0R3Ym1oTndGRTF4QTctNlNaOGF4SXlIMGZRUUJ5WUZaREdEeDNnbFJNNlRhRE1sdDFOOXZkRDdrMDJLVS3SAYIBQVVfeXFMUE5vODJkSEZpTTE1ZUZ1QThROEtSenpNOHhEZXJJa1oxQzJiUWRTRkRPR3pfZ3FjelBNQmxUMjZNZ0psNnQxOTJaR2dyYlRqNy16TGpNSTNuUGVsWEJwX1J5MnNNTGZOMEthMG9PNjhWbDg5R2xMVjE4Nnp0Uk1od00zdw?oc=5",
+          "pubDate": "2026-12-21T07:05:00+00:00",
           "categories": []
         },
         {
@@ -4478,6 +4473,12 @@
           "categories": []
         },
         {
+          "title": "深川市長選再選の田中氏に抱負聞く 「中心部にマルシェ、道の駅から人の流れを」 - ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNTVCQXlBbjZSRDJrNnZxR2RjTk8xN2RMa0txTFRYNWZlXzZRb19wZk03LTNQY2ZWX0lmTjFBNTBnamxmZUpIMXFyVlF6NDlpQzNQVW5BUnZpRGJEb2R3LWo5YXZkVFBqcTJXd09VN2NxQmRPb1BHMEZXaUlGSFZfc0wyS1NFZWJZTzFMRGU2enNtZ05TcDZmMXd2TWpCQ3pqbW9pSmJnbkVnaWtKSTYwUXZ6YjZUdWFNQ3BhZmZ2WTZ0dkJjU3F4MnB3cDJUMzZncEHSAYIBQVVfeXFMTXlfVHhMVjFENTVDbGFEbG9WUTAtZXVtaVpxOVZrd21QVG5DVjZVOVY2em5tVHVBVFlMRjVaVzlWYVU3T1lHUnFpei1Db3NjNl93LWxsWHhzb190RlVHQnRDR19BS1NlVVBILWxicG1tQWEtbTlPOU5DZWNKU2dVQTc4UQ?oc=5",
+          "pubDate": "2026-12-21T06:25:48+00:00",
+          "categories": []
+        },
+        {
           "title": "第14回 全国「道の駅」シンポジウム in 留萌に参加をしてまいりました！（2026.10.4） - みのりの郷東金",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RTERPQ0c4eUFPTVY5T3ZuR2x0RVRpU3NrWUQ1RGdwUG12LWppMURZU0lvZWpmalF0TVZVVmVnRXVtc0tLNjlvWWswYkpFc2dsLUVlclNYZjgxbWZL?oc=5",
           "pubDate": "2026-10-04T07:00:00+00:00",
@@ -4568,14 +4569,14 @@
     "bear": {
       "status": "ok",
       "latest": "2026-10-29",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00"
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00"
     },
     "okuyami": {
       "status": "ok",
       "latest": "zenkoku-okuyami:99395b2631b4264bd731077f0ab27588bf29e7dfa736b5e162a201100760c06b",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "source": "全国お悔やみ欄（平取町）",
       "sourceUrl": "https://zenkoku-okuyami.com/obituary/hokkaido/biratoricho/"
     }
@@ -4584,23 +4585,23 @@
     "btn-v1": {
       "status": "ok",
       "videoId": "tvgbZZYS4Nk",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "sourceUrl": "https://www.htb.co.jp/",
       "verification": "official_live_listing"
     },
     "btn-local": {
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "items": [
         {
           "id": "FElqjTc19Rw",
           "title": "二風谷FUROSHIKI＜noka＞ノカ シリーズ　ペシㇰシㇰ（pesiksik：水玉文様）",
-          "expiresAt": 1798060783000
+          "expiresAt": 1798060994000
         },
         {
           "id": "SSHNGPMqYMU",
           "title": "「国道237号全線・その3/4」(等速) 日高町－平取町－日高町－新冠町",
-          "expiresAt": 1798147183000
+          "expiresAt": 1798147394000
         },
         {
           "id": "6bXWYOHX-h0",
@@ -4610,7 +4611,7 @@
         {
           "id": "P5AsMXOPX0I",
           "title": "なぜ日高本線は波打ち際を走ったのか？地形だけにして見る「崖と海のすき間」【日高本線・鵡川〜様似】",
-          "expiresAt": 1798060783000
+          "expiresAt": 1798060994000
         },
         {
           "id": "JWN_aryb-gY",
@@ -4620,22 +4621,22 @@
         {
           "id": "Hwj2xh3n1FM",
           "title": "日高•静内が都会すぎてヤバイ！人口1万6000人ほどの町がなぜ？人気店が大集合の理由とは？",
-          "expiresAt": 1798147183000
+          "expiresAt": 1798147394000
         },
         {
           "id": "xUF7gcMszjc",
           "title": "馬産地応援！北海道彌生ホールディングス、静内農業高校に馬の飼育施設を整備",
-          "expiresAt": 1798147183000
+          "expiresAt": 1798147394000
         },
         {
           "id": "gNvzObT1LWI",
           "title": "馬の生産学べる静内農業高校　企業が新たな厩舎を建設寄贈 「将来を担う人材の育成を支援したい」北海道",
-          "expiresAt": 1798147183000
+          "expiresAt": 1798147394000
         },
         {
           "id": "cphCqGyXabo",
           "title": "【門別競馬公式LIVE】12/16（水）「頑張れモンスターズ！全日本２歳優駿」全力応援配信！",
-          "expiresAt": 1797974383000
+          "expiresAt": 1797974594000
         },
         {
           "id": "QNuGTUVwTIc",
@@ -4643,27 +4644,27 @@
           "expiresAt": 1798156996000
         },
         {
-          "id": "jdG_zCXrcfc",
-          "title": "壁の中から彼女が見つかった。「殺人はしていません」と言い続けた男に拘禁刑17年｜日高町事件",
-          "expiresAt": 1797887983000
-        },
-        {
           "id": "3Onlvq8il10",
           "title": "【ウマ娘】デアリングタクトの「日高」の発音は北海道で聞く？道東・道央・函館の答えや日高町で変わるアクセント、えりも勢の証言まで…トレーナーたちの声",
-          "expiresAt": 1797974383000
+          "expiresAt": 1797974594000
         },
         {
           "id": "HOuSzVTM0ms",
           "title": "砂糖の魅力~正しい知識で砂糖をもっとおいしく／ゲスト：渡部大樹（厚真町）＜農業と食がつむぐ未来 2026年12月21日放送分＞",
-          "expiresAt": 1798467583000
+          "expiresAt": 1798467794000
+        },
+        {
+          "id": "jdG_zCXrcfc",
+          "title": "壁の中から彼女が見つかった。「殺人はしていません」と言い続けた男に拘禁刑17年｜日高町事件",
+          "expiresAt": 1797888194000
         }
       ]
     },
     "btn-custom-video": {
       "status": "ok",
       "videoId": "Y1uNv-JTJKg",
-      "generatedAt": "2026-12-21T21:19:43.153419+00:00",
-      "checkedAt": "2026-12-21T21:19:43.153419+00:00",
+      "generatedAt": "2026-12-21T21:23:14.084472+00:00",
+      "checkedAt": "2026-12-21T21:23:14.084472+00:00",
       "sourceUrl": "https://www.stv.jp/tv/dosanko_eve/index.html",
       "verification": "official_live_listing"
     }
