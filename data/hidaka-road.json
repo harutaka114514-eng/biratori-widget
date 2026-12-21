@@ -1,8 +1,29 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-21T14:45:00+09:00",
-  "items": [],
-  "checkedAt": "2026-12-21T06:00:12.387709+00:00",
+  "sourceAt": "2026-12-21T23:35:00+09:00",
+  "items": [
+    {
+      "direction": "上り",
+      "section": "新冠IC入口(沼ノ端西IC方面)",
+      "restriction": "50キロ規制／雪"
+    },
+    {
+      "direction": "上り",
+      "section": "新冠IC →日高富川IC",
+      "restriction": "50キロ規制／雪"
+    },
+    {
+      "direction": "下り",
+      "section": "日高富川IC →新冠IC",
+      "restriction": "50キロ規制／雪"
+    },
+    {
+      "direction": "下り",
+      "section": "新冠IC出口",
+      "restriction": "50キロ規制／雪"
+    }
+  ],
+  "checkedAt": "2026-12-21T14:47:25.173333+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list",
-  "lastRestrictionDate": "2026-12-18"
+  "lastRestrictionDate": "2026-12-21"
 }
