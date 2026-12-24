@@ -1,19 +1,8 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-24T10:35:00+09:00",
-  "items": [
-    {
-      "direction": "上り",
-      "section": "日高厚賀IC →沼ノ端西IC",
-      "restriction": "50キロ規制／凍結"
-    },
-    {
-      "direction": "下り",
-      "section": "沼ノ端西IC →日高厚賀IC",
-      "restriction": "50キロ規制／凍結"
-    }
-  ],
-  "checkedAt": "2026-12-24T01:51:59.533609+00:00",
+  "sourceAt": "2026-12-24T16:55:00+09:00",
+  "items": [],
+  "checkedAt": "2026-12-24T08:08:23.107093+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list",
   "lastRestrictionDate": "2026-12-24"
 }
