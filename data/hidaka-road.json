@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-25T23:55:00+09:00",
+  "sourceAt": "2026-12-26T05:15:00+09:00",
   "items": [
     {
       "direction": "上り",
@@ -9,12 +9,27 @@
     },
     {
       "direction": "上り",
-      "section": "新冠IC →沼ノ端西IC",
+      "section": "新冠IC →沼ノ端東IC",
+      "restriction": "50キロ規制／雪"
+    },
+    {
+      "direction": "上り",
+      "section": "沼ノ端東IC →沼ノ端西IC",
+      "restriction": "[!] 通行止／気象"
+    },
+    {
+      "direction": "上り",
+      "section": "沼ノ端西IC付近",
       "restriction": "50キロ規制／雪"
     },
     {
       "direction": "下り",
-      "section": "沼ノ端西IC →新冠IC",
+      "section": "沼ノ端西IC →沼ノ端東IC",
+      "restriction": "[!] 通行止／気象"
+    },
+    {
+      "direction": "下り",
+      "section": "沼ノ端東IC →新冠IC",
       "restriction": "50キロ規制／雪"
     },
     {
@@ -23,7 +38,7 @@
       "restriction": "50キロ規制／雪"
     }
   ],
-  "checkedAt": "2026-12-25T15:08:19.407015+00:00",
+  "checkedAt": "2026-12-25T20:30:44.442018+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list",
-  "lastRestrictionDate": "2026-12-25"
+  "lastRestrictionDate": "2026-12-26"
 }
