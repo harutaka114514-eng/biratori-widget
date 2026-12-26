@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "sourceAt": "2026-12-26T05:15:00+09:00",
+  "sourceAt": "2026-12-26T09:15:00+09:00",
   "items": [
     {
       "direction": "上り",
@@ -38,7 +38,7 @@
       "restriction": "50キロ規制／雪"
     }
   ],
-  "checkedAt": "2026-12-25T20:30:44.442018+00:00",
+  "checkedAt": "2026-12-26T00:31:39.846704+00:00",
   "source": "https://roadway.yahoo.co.jp/traffic/road/3100090/list",
   "lastRestrictionDate": "2026-12-26"
 }
