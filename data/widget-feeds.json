@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T10:07:30.288362+00:00",
+  "generatedAt": "2026-12-30T19:59:28.042154+00:00",
   "feeds": {
     "https://travel.watch.impress.co.jp/data/rss/1.0/trw/feed.rdf": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
           "title": "【旅レポ】造船で栄える街、広島・呉で「大和ミュージアム」と「呉湾艦船めぐり」を体験する",
@@ -101,8 +101,8 @@
     },
     "https://hokkaido-hidaka-kankonavi.com/feed/": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
           "title": "乗り合い便ナナパカ号運行中！",
@@ -204,15 +204,9 @@
     },
     "https://news.google.com/rss/search?q=平取町&hl=ja&gl=JP&ceid=JP:ja": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
-        {
-          "title": "＜画像4 / 5＞アイヌ工芸の今昔に触れる 平取町二風谷の匠の道へ（前編） - ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42RHNKYVp3TE9BWTFJX0k2SWREdUZBb0tXNndDakdhX3lhN3J2dG5kSVJKM0prX3FNMEY1VmYxb0pvek5ibktZb1oyazNaTWFMdkZYUExwREpKRHVqODN3dGhNVElJNVdLb1E?oc=5",
-          "pubDate": "2026-12-30T00:20:21+00:00",
-          "categories": []
-        },
         {
           "title": "第29回 全道PKグランプリ（平取町） - かわたびほっかいどう",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rOFZwUkliQzR2OGhfNlBKWGoxbE1GMk83MjRRZWFfdEFaeXdjQWd2WWI1ZXdnLUJyTmNJUHpNdWMzTl9SN24tTURZWUJaWWc2QW1qY0loa2dSNU9hZEdSWmVMMkFRN0owcThGWmNYSWtCMVgxcV9FcUxsNA?oc=5",
@@ -220,15 +214,21 @@
           "categories": []
         },
         {
-          "title": "東京から移住、作れるアイヌ民具２００種類 北海道平取町の木彫り作家、後進育成も - 山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bEVPS2dXNW0wM1dmY2ZSSldNNWJmUlVqSFdlYTlabU9SS2RxMHU2VEhMUXNqX09WckZEYnE3SkUyWEZqLTZBSU5qQm1Wb1dtc29adUpCcHpyaFZxYnY4U3NlVzQ1eVU1S2NzYklVTWNaRFV1RnNv?oc=5",
-          "pubDate": "2026-12-28T10:13:05+00:00",
-          "categories": []
-        },
-        {
           "title": "平取町 故福居良さんに特別功労賞 刻んだジャズは今、世界に 妻・康子さん 「信じた道貫いた」 - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WbTBURU0tOGktOFdqNk5HVFpKakJtbXBHRGJNd18tbERVSDlwa2xUYkp0M2NsY1lOSUp1cVlFR1dZZjFENW1TSFFrT0dfbWZkUVZONWhJODRfdw?oc=5",
           "pubDate": "2026-12-28T20:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "＜画像4 / 5＞アイヌ工芸の今昔に触れる 平取町二風谷の匠の道へ（前編） - ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42RHNKYVp3TE9BWTFJX0k2SWREdUZBb0tXNndDakdhX3lhN3J2dG5kSVJKM0prX3FNMEY1VmYxb0pvek5ibktZb1oyazNaTWFMdkZYUExwREpKRHVqODN3dGhNVElJNVdLb1E?oc=5",
+          "pubDate": "2026-12-30T00:20:21+00:00",
+          "categories": []
+        },
+        {
+          "title": "東京から移住、作れるアイヌ民具２００種類 北海道平取町の木彫り作家、後進育成も - 山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bEVPS2dXNW0wM1dmY2ZSSldNNWJmUlVqSFdlYTlabU9SS2RxMHU2VEhMUXNqX09WckZEYnE3SkUyWEZqLTZBSU5qQm1Wb1dtc29adUpCcHpyaFZxYnY4U3NlVzQ1eVU1S2NzYklVTWNaRFV1RnNv?oc=5",
+          "pubDate": "2026-12-28T10:13:05+00:00",
           "categories": []
         },
         {
@@ -250,15 +250,15 @@
           "categories": []
         },
         {
-          "title": "【札幌パークホテル】「平取町 特産品フェア ～アイヌ文様の器で愉しむ 平取の美食～」開催 開催時期：2026年9月1日（火）～9月30日（水） - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GOEVFYUw0WGs4MkIzLW1XWHZLczY5N1ZnWUVDLXhxRVRpVGVwcHU1Mmd3bmpqaXZhR253VEtXUkxpVFdfMF9qT2FpckVJSXNyRlE5Rnl6NW1wZzN0aU9mUHFBRm13SkNfeEtn?oc=5",
-          "pubDate": "2026-08-28T07:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "長ねぎ自社生産へ 丸千代山岡家 平取町と包括連携協定【平取】 - 北海道ニュースリンク",
           "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Va0EwQ0t0azhKZkJkWm15MjlaNVVIR0FwWkg3TjVDNm5scEZsekQ5bEtNcHdsQnlQOC13Rk9zdzVCcGRPWG1oTFYyd0I?oc=5",
           "pubDate": "2026-08-24T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【レベル３大雨警報】北海道・平取町に発表 00:35時点 - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WVjdTd1FIWDBZcFJJM0hnWE5MMUZTandOaHNyMld5bzFKUEJIZ182bm1IZmtpeGQ4WERWUjJ3elFrR1YyRnhvOVNjWWhpS3JpX25SOEJBdw?oc=5",
+          "pubDate": "2026-08-28T07:00:00+00:00",
           "categories": []
         },
         {
@@ -274,9 +274,21 @@
           "categories": []
         },
         {
-          "title": "【レベル３大雨警報】北海道・平取町に発表 00:35時点 - TBS NEWS DIG",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WVjdTd1FIWDBZcFJJM0hnWE5MMUZTandOaHNyMld5bzFKUEJIZ182bm1IZmtpeGQ4WERWUjJ3elFrR1YyRnhvOVNjWWhpS3JpX25SOEJBdw?oc=5",
-          "pubDate": "2026-08-28T07:00:00+00:00",
+          "title": "日本最大のすずらん群生地・北海道平取町と『雪ミク』がコラボ！ 地元飲食店とも連携！ - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NzZfZVJrSGpRMFdJV3BiQzlfUm9zZUM3ZDBUWFMwTm9mTUtGOThvZkhFRkl5dnVETWhUbjdkLTZJc0lMU05Ubmo3b0x2WlQ4bFZWX0dtU1c2bkR5bnE0NTFUaEltQlhWOU1J?oc=5",
+          "pubDate": "2026-04-23T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "アイヌ関連施設や文化伝承の取組に関する視察（札幌市・平取町） - 内閣府ホームページ",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmN0dtWWx6eWluOTZ6TnpUMVFnSnhsMEVhR3EwMWV3M2cyMWZJbVRRdmpNMXFmeU1yaGpRUXI0OGhKbldld2xTY21nb2JGYXJ0ZWdPQlVLTjN2SVdqUXZ3UVlBLXZsNWljZjZQRGw5SjA3QVFj?oc=5",
+          "pubDate": "2026-08-20T05:43:06+00:00",
+          "categories": []
+        },
+        {
+          "title": "TVアニメ『ゴールデンカムイ』× 平取町 周遊型謎解き& カードラリーイベント 開催ッ!! - https://kamuy-anime.com/",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VdVc1VC1uSzJWUVppYXhsOU0xVGJaTlp2aE9Db1FFU3diM1IwLVlYMFR5cmdjSXIwektTbGR2aTdQc1VhSC1nZWRVTF9zLWxXOXd2cFlyV1hTZGs?oc=5",
+          "pubDate": "2026-08-19T07:00:00+00:00",
           "categories": []
         },
         {
@@ -292,27 +304,9 @@
           "categories": []
         },
         {
-          "title": "日本最大のすずらん群生地・北海道平取町と『雪ミク』がコラボ！ 地元飲食店とも連携！ - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NzZfZVJrSGpRMFdJV3BiQzlfUm9zZUM3ZDBUWFMwTm9mTUtGOThvZkhFRkl5dnVETWhUbjdkLTZJc0lMU05Ubmo3b0x2WlQ4bFZWX0dtU1c2bkR5bnE0NTFUaEltQlhWOU1J?oc=5",
-          "pubDate": "2026-04-23T07:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "すずらん観賞会2026×雪ミク （平取町） - かわたびほっかいどう",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53OHItQWtnemRydHAyLVhjX3lMWmFOYVdRcEkya3B3SjFyQmdiR0paZ1BPdzJqVE5URlJIVFR0ZjJWbkhOaHZHNmRMRkNtdGppRnptYzhoV21kQndQc25VR3dNUXNHbVFfYjBkeFZ0OG0wd3pGUGZvaVQ3TQ?oc=5",
           "pubDate": "2026-05-01T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "アイヌ関連施設や文化伝承の取組に関する視察（札幌市・平取町） - 内閣府ホームページ",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmN0dtWWx6eWluOTZ6TnpUMVFnSnhsMEVhR3EwMWV3M2cyMWZJbVRRdmpNMXFmeU1yaGpRUXI0OGhKbldld2xTY21nb2JGYXJ0ZWdPQlVLTjN2SVdqUXZ3UVlBLXZsNWljZjZQRGw5SjA3QVFj?oc=5",
-          "pubDate": "2026-08-20T05:43:06+00:00",
-          "categories": []
-        },
-        {
-          "title": "TVアニメ『ゴールデンカムイ』× 平取町 周遊型謎解き& カードラリーイベント 開催ッ!! - https://kamuy-anime.com/",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VdVc1VC1uSzJWUVppYXhsOU0xVGJaTlp2aE9Db1FFU3diM1IwLVlYMFR5cmdjSXIwektTbGR2aTdQc1VhSC1nZWRVTF9zLWxXOXd2cFlyV1hTZGs?oc=5",
-          "pubDate": "2026-08-19T07:00:00+00:00",
           "categories": []
         },
         {
@@ -352,6 +346,12 @@
           "categories": []
         },
         {
+          "title": "【札幌パークホテル】「平取町 特産品フェア ～アイヌ文様の器で愉しむ 平取の美食～」開催 開催時期：2026年9月1日（火）～9月30日（水） - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GOEVFYUw0WGs4MkIzLW1XWHZLczY5N1ZnWUVDLXhxRVRpVGVwcHU1Mmd3bmpqaXZhR253VEtXUkxpVFdfMF9qT2FpckVJSXNyRlE5Rnl6NW1wZzN0aU9mUHFBRm13SkNfeEtn?oc=5",
+          "pubDate": "2026-08-28T07:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "平取町長がバスガイド 二風谷コタンなど案内 ツアーに札幌などの30人 - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVU5IYnBwYTMyMW5jcGViQzFiSWMzc3FrdHJYU0dtQ1hSOGY4STE1anhpSm54VjJNZVVCblpFWTdYa0VPdUVvMXFFZEVTWW5WT0ZRUTc3M1pxTHppV0xjSUFKd1FmQkdDZGg3Y3BqcktrYno2RkhHaE1hWFJqZkJ3U05WZTFlYVNBX09xZjZpMA?oc=5",
           "pubDate": "2026-12-18T23:48:49+00:00",
@@ -361,12 +361,6 @@
           "title": "【7月14日～15日】｢伝統的工芸品展示会｣を開催します ※終了しました - 北海道のホームページ",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FU09aZVdIeWNqZWxhUllNWjl4QTdDS2wzWGRHY1hsUUF2dUl3MjJXODRCSlloNVhUbHB0eEtYNFNhY0FpSnJYUUlPWXZyaHEwR3lvN2hzblhET0NQYjNF?oc=5",
           "pubDate": "2026-07-21T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "北海道平取町でアイヌ民族の先住権について考える集いがありました - やさしい朝日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpRFBFbVFwSWkyUWRkLVlCOXVzakFlcU5JQUtoT0otRDdHVnhEaDhNWXNnS3NXbEhtT0JEZkluTmlyYzA4MVp6Uk9Gb0FjTEYxQU1STEVIUDA5dWc4X0lmR1FZbWRFejg?oc=5",
-          "pubDate": "2026-12-01T08:00:00+00:00",
           "categories": []
         },
         {
@@ -382,6 +376,12 @@
           "categories": []
         },
         {
+          "title": "北海道平取町でアイヌ民族の先住権について考える集いがありました - やさしい朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpRFBFbVFwSWkyUWRkLVlCOXVzakFlcU5JQUtoT0otRDdHVnhEaDhNWXNnS3NXbEhtT0JEZkluTmlyYzA4MVp6Uk9Gb0FjTEYxQU1STEVIUDA5dWc4X0lmR1FZbWRFejg?oc=5",
+          "pubDate": "2026-12-01T08:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "サケ迎える伝統儀式 平取・二風谷で捕獲体験も - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVl2NlFzTHk0eGJhZm9fcng4NmJENGFLUzZtWE9JVXU4QWJ4OEJMUk9ISXpxai02Q0kwSE13cGVScGRBSURFdmVBek9CMnRoN2VzRk5INko0X1NTV3BaN2Q5NWdtdXU3TkRvczU4MmNXQjJKR2xacTk5N3ZZNWgtUEJTNDJVWlUxOUo2VVpwbw?oc=5",
           "pubDate": "2026-12-19T07:36:22+00:00",
@@ -394,15 +394,15 @@
           "categories": []
         },
         {
-          "title": "【平取】役場庁舎再整備で4案／複合化視野、事業費は最大69億円を試算 - e-kensin.net",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxa0ZSUk5YcDVrNFpiSzM4RWJ0Rm5NeGJyLU5QTk1SREhZSFpjcUdvTTNBRXU4dlp6b21ESmZPMTk2bHpzRjhFZWVILWY?oc=5",
-          "pubDate": "2026-12-20T20:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "北海道エリア キャンペーン・イベント情報｜サントリー - サントリーホールディングス",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ib2ZPcFhlMGpxX20xZWNzZVFlN1RUWjJYRlRwRXNzczJNdXYtU3M0Y1RBQl83MkdWaXBNNklTVllORzM1WVdRdWxOTGwwczBXTXlGOHBRbGxoeVhz?oc=5",
           "pubDate": "2026-10-09T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【平取】役場庁舎再整備で4案／複合化視野、事業費は最大69億円を試算 - e-kensin.net",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxa0ZSUk5YcDVrNFpiSzM4RWJ0Rm5NeGJyLU5QTk1SREhZSFpjcUdvTTNBRXU4dlp6b21ESmZPMTk2bHpzRjhFZWVILWY?oc=5",
+          "pubDate": "2026-12-20T20:00:00+00:00",
           "categories": []
         },
         {
@@ -424,15 +424,15 @@
           "categories": []
         },
         {
-          "title": "「二風谷」二風谷部落誌編纂委員会（北海道平取町） アイヌの聖地、紡いだ記憶 - 毎日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rSVluQ1JsNzJiTGgwYzFQUHR5eVJRVHVwM0k5OEwtNXBYNkF2Sk9HdHJVZk1EbVNUakRONUxVMnA4VGUxVTl0WWxYc3lDRnY3ektzUDVLTUdFZEdlOW9TN1IxV1l2b2tN?oc=5",
-          "pubDate": "2026-12-02T08:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "車いすのパラ選手と一緒に鬼ごっこ考案 平取・二風谷小で交流授業 - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWF8tZnZ6YjFYTmlBaTdCNDBDbWJNd3VPdWp0a2ludWVCS2x3THBrLUNXS3RoNkE1ZDlHbUJSTzVFWVRqckhVRW5SdGRBWUJkRUZGVE5qR0lTMllqU0ZqV1BKXzNPblBxV3dRNkxGdkt5dTRJX0JRU0RJVFpydTZ0VU1iaUtOVVF0cGYtbkdnQQ?oc=5",
           "pubDate": "2026-12-18T08:32:55+00:00",
+          "categories": []
+        },
+        {
+          "title": "「二風谷」二風谷部落誌編纂委員会（北海道平取町） アイヌの聖地、紡いだ記憶 - 毎日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rSVluQ1JsNzJiTGgwYzFQUHR5eVJRVHVwM0k5OEwtNXBYNkF2Sk9HdHJVZk1EbVNUakRONUxVMnA4VGUxVTl0WWxYc3lDRnY3ektzUDVLTUdFZEdlOW9TN1IxV1l2b2tN?oc=5",
+          "pubDate": "2026-12-02T08:00:00+00:00",
           "categories": []
         },
         {
@@ -478,21 +478,27 @@
           "categories": []
         },
         {
-          "title": "平取で児童生徒の平和作品展 メッセージや学習成果展示 11日に上映会や講演も - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96d3lnR3NDUHdDSXZyTHd1TWd2Q3ZDZjNCUjBCTlJnUnJRWHJVd0lFd1lkR2xaU1lGQm8wQk9pbHo3V3lvNE8tZURXVEZWc1gxX2xJMlo4VmpTZw?oc=5",
-          "pubDate": "2026-12-08T08:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "お仕事体験や縁日も 15日に平取で「こども万博mini」 - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OSzdweXBWMnlxbEg1LVlnM0hHbF95blZrUl9GT1ZLQ1JRX2dLZnlxdXVXNkpOYXp3ancwTDN0SDJSdmtCdDZwd25lUWoxYXE0NFp6eHcxdjVpUQ?oc=5",
           "pubDate": "2026-11-10T08:00:00+00:00",
           "categories": []
         },
         {
+          "title": "平取で児童生徒の平和作品展 メッセージや学習成果展示 11日に上映会や講演も - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96d3lnR3NDUHdDSXZyTHd1TWd2Q3ZDZjNCUjBCTlJnUnJRWHJVd0lFd1lkR2xaU1lGQm8wQk9pbHo3V3lvNE8tZURXVEZWc1gxX2xJMlo4VmpTZw?oc=5",
+          "pubDate": "2026-12-08T08:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "「雪ミク」と北海道平取町がコラボ！「すずらん観賞会」を盛り上げる特別企画や地元グルメ連動キャンペーンも - eeo",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XMTVuQ0Qwd0gzXzJUUlI1eHdSNjVZUVYyUFUwNy12TUM0YU5KVEdJd1NmZmJtV2pOOFZTelVpR1NjbWFXeWJIcVpZd2d0UnB1SWdGOQ?oc=5",
           "pubDate": "2026-05-15T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "平取町長がバスガイド 二風谷コタンなど案内 ツアーに札幌などの30人 - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QOEJuU2NrdzVGWHFPMWc0Y3d6RHJqamRDYmExZ01rc2hfNF92emg3Y0pycGpSQ05NNGx6Y1Z3MXNyUzhmTWpfQXljRVl4dUtibzUyRExXTkJyZw?oc=5",
+          "pubDate": "2026-11-27T08:00:00+00:00",
           "categories": []
         },
         {
@@ -532,12 +538,6 @@
           "categories": []
         },
         {
-          "title": "平取商工会が年末恒例「びらとり宝くじ」 特賞は10万円分の買い物券 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1RlpFRENYNWtBLVh2UlBBUDg5OC1KX3dfaWVNcVd2YVJMS3B6dlFId21PZWJ2bVl1Y1BmTURKVlc5N2VUUmRlcklzY3dRUzVGVGpEY0FKaEstdw?oc=5",
-          "pubDate": "2026-12-01T08:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "アイヌ工芸・アットゥシ織り 黄川田担当相が工房を視察 関係団体と意見交換 北海道平取町 - Yahoo!ニュース",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXQ1V1OTc2RDV2YnNVaWdUanNNWkF2WFVUTHE0Z1dydnFDeTBIUmxKR2lXbERRNDVZdURLZmJIWEV1MzB0SG5QNmhGZm4wQmpoZ1h1VG91SVRJYWV1aEZNS2lvZ0k2NG1ZWUNSLS1rbG1CVTlNcEZLakZ0Vm1Vb3M?oc=5",
           "pubDate": "2026-08-06T07:00:00+00:00",
@@ -559,6 +559,12 @@
           "title": "町民マラソン大会（沙流川） - かわたびほっかいどう",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdWlJaW92MWdBdUs3MEZEeHdHNldjbkdqU2d2dmRUVURuNDJsNnZSQ2swQzRCcENfeTZ3QmlrRFFwN0hYbGFfZ2pqbGxuOEFTTWtFcmxDSzdVSTFOc3drc2s0NUVtME1sYkRGa3U5ZTRTd2J3YVBqWU9WVmNCTEVKTlRKQkdEV2NNTW9sTUlYb041WEpJT0pUUGRWa21BbzR5bUIwcFU0SEtsekpMWnhnOVQwZ2FwVzF1SU9iRVhOaWlNODgyOUt4WExfdmw5RnlNVTB3MHlPZUY1UDFNOWF4eUJUeDJJYlhvaVZRdQ?oc=5",
           "pubDate": "2026-07-29T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "平取商工会が年末恒例「びらとり宝くじ」 特賞は10万円分の買い物券 - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1RlpFRENYNWtBLVh2UlBBUDg5OC1KX3dfaWVNcVd2YVJMS3B6dlFId21PZWJ2bVl1Y1BmTURKVlc5N2VUUmRlcklzY3dRUzVGVGpEY0FKaEstdw?oc=5",
+          "pubDate": "2026-12-01T08:00:00+00:00",
           "categories": []
         },
         {
@@ -598,6 +604,12 @@
           "categories": []
         },
         {
+          "title": "こいのぼりで元気お届け 平取町国保病院が15匹掲揚 - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56VmFqSFV1VEZDaTA2alF1aG01Ym1FZ2JoN2Q3aXVvYmszeHVEVjBRME5nZUJ2VHNseWI5RVN6U0s4WVlEblNFY3A3RkxteUpBZTdyc3JsRHlndw?oc=5",
+          "pubDate": "2026-05-07T07:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "アイヌ文化の次世代担い手育成 平取町で20代3人が伝承者講習に励む - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkWjgzc1NqUGhpMEc4cTFmMkdxWVE2UUJtTDFQMjBmdDBGSlQzWWFzWGNGRXJKSmVSSzZYcGZuSElvYjRidkpvM21uOURFdXNlSVpGTWQ0ZFcwdw?oc=5",
           "pubDate": "2026-07-09T07:00:00+00:00",
@@ -610,9 +622,9 @@
           "categories": []
         },
         {
-          "title": "平取町長がバスガイド 二風谷コタンなど案内 ツアーに札幌などの30人 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QOEJuU2NrdzVGWHFPMWc0Y3d6RHJqamRDYmExZ01rc2hfNF92emg3Y0pycGpSQ05NNGx6Y1Z3MXNyUzhmTWpfQXljRVl4dUtibzUyRExXTkJyZw?oc=5",
-          "pubDate": "2026-11-27T08:00:00+00:00",
+          "title": "平取町人事（4月1日） - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BN2wyRW5meXg3NVZsd0RYVkNOX2diSW91eXFjVDNGLXRmRmJFU1F1T2h3dEM5U2w0ZU5NeTRjMVBoNFpaSXdKUVVaUVpKbU9yVklpbFV2eWVUQQ?oc=5",
+          "pubDate": "2026-03-27T07:00:00+00:00",
           "categories": []
         },
         {
@@ -634,9 +646,9 @@
           "categories": []
         },
         {
-          "title": "トラックと軽乗用車が正面衝突 70代の男性が死亡 北海道・平取町 - テレ朝NEWS",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51NU1pZS1aeGhVU0lsOXpWQkd4SWlJT0d5a2pQYnhCMXVCSHVOQXNVUVN4R3hONV9vcF9HR0VPOWhIZXAwLXROV0QxeHJldklMV1dLaUdMSWQxTVViRVBhYkE2ZkkwR0VrZTVJUF8tbUwxUQ?oc=5",
-          "pubDate": "2026-04-27T07:00:00+00:00",
+          "title": "北海道で最大震度2の地震 北海道・千歳市、厚真町、むかわ町、平取町、新冠町、新ひだか町、足寄町、本別町 - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3YUVDWUVNazJMVEkwU0lwSzJ6ZWgtTlJBaHZtWUUzakR1NGVMVDU2emgyZ2pqdVBYMEN2d0ZMUzVzWUVvYzdNRV9jTW5QYTJ4U3oyYmxUUQ?oc=5",
+          "pubDate": "2026-10-21T07:00:00+00:00",
           "categories": []
         },
         {
@@ -646,15 +658,21 @@
           "categories": []
         },
         {
-          "title": "【ヒグマ速報】空き家の敷地内にポツンと\"クマのフン\"…足跡など痕跡一切見つからず…住宅街で草刈り中に発見…付近は小学校や住宅が並ぶエリア…一体どこから？監視カメラ設置へ＜北海道平取町＞ - UHB 北海道文化放送",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YTkh2MUdEblRUZFdUaFYybTJXT1QwYTFjbnZ6NUFKNDJ5aXlmeFlSbkROem9hRDFDa1k0Vzc5dTJSM2dZLTl5dFRXU3ctYTZaRVZmWHg5Zw?oc=5",
-          "pubDate": "2026-07-02T07:00:00+00:00",
+          "title": "トラックと軽乗用車が正面衝突 70代の男性が死亡 北海道・平取町 - テレ朝NEWS",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51NU1pZS1aeGhVU0lsOXpWQkd4SWlJT0d5a2pQYnhCMXVCSHVOQXNVUVN4R3hONV9vcF9HR0VPOWhIZXAwLXROV0QxeHJldklMV1dLaUdMSWQxTVViRVBhYkE2ZkkwR0VrZTVJUF8tbUwxUQ?oc=5",
+          "pubDate": "2026-04-27T07:00:00+00:00",
           "categories": []
         },
         {
-          "title": "平取町人事（4月1日） - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BN2wyRW5meXg3NVZsd0RYVkNOX2diSW91eXFjVDNGLXRmRmJFU1F1T2h3dEM5U2w0ZU5NeTRjMVBoNFpaSXdKUVVaUVpKbU9yVklpbFV2eWVUQQ?oc=5",
-          "pubDate": "2026-03-27T07:00:00+00:00",
+          "title": "平取で福祉イベント キッチンカーや音楽隊でにぎわう - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QdTd6SmVKYXVZMzNlWWdaci0yZDRCSnAtSHE4d0JUZjh4RGZKdkN0UnBTUXpBZ01qb2d5TjEzN3FXZjgwcDN1VXhPdGxtLW02NTBpNk5DVTU3Zw?oc=5",
+          "pubDate": "2026-09-09T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【ヒグマ速報】空き家の敷地内にポツンと\"クマのフン\"…足跡など痕跡一切見つからず…住宅街で草刈り中に発見…付近は小学校や住宅が並ぶエリア…一体どこから？監視カメラ設置へ＜北海道平取町＞ - UHB 北海道文化放送",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YTkh2MUdEblRUZFdUaFYybTJXT1QwYTFjbnZ6NUFKNDJ5aXlmeFlSbkROem9hRDFDa1k0Vzc5dTJSM2dZLTl5dFRXU3ctYTZaRVZmWHg5Zw?oc=5",
+          "pubDate": "2026-07-02T07:00:00+00:00",
           "categories": []
         },
         {
@@ -682,15 +700,15 @@
           "categories": []
         },
         {
-          "title": "ラーメン山岡家、平取で長ネギ自社栽培へ 自治体と初の協定 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nVEFTdE1HLVdlVkFYRUVrSU1fUWNWUWd5SlgzMlMtdXZhZmJvTVpCb2gyeWpaN0t6SXk1RkQzOVBIcGh5Ul82S0ZzTUlHTTd0UVFCRkhxdTFMZw?oc=5",
-          "pubDate": "2026-08-21T07:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "ジビエ活用と地産地消 平取で町づくり住民大会【平取】 - 北海道ニュースリンク",
           "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zZ1doSFZicDZOUzZTTTBTdGhhZlRwUU1icFU5cnl3QUJRN1JORmRlM21qQUhXTk5IdEp5M0xQYlhLT3pEVHFwSU5SX1I?oc=5",
           "pubDate": "2026-11-27T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "ラーメン山岡家、平取で長ネギ自社栽培へ 自治体と初の協定 - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nVEFTdE1HLVdlVkFYRUVrSU1fUWNWUWd5SlgzMlMtdXZhZmJvTVpCb2gyeWpaN0t6SXk1RkQzOVBIcGh5Ul82S0ZzTUlHTTd0UVFCRkhxdTFMZw?oc=5",
+          "pubDate": "2026-08-19T07:00:00+00:00",
           "categories": []
         },
         {
@@ -709,12 +727,6 @@
           "title": "【ヒグマ速報】下校中の小学生が“体長1.5メートルのクマ”と鉢合わせ…その距離30メートル…ハンターが出動…先月も熊出没し警戒続く〈北海道平取町〉 - UHB 北海道文化放送",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OQ3dWWmZBVjFEaEJTWkxiS3U5YmhOb19Dend3eDVQc0ZkSEhfZ3M4Z3dZVnQwUWlHZVBqcHBlQ1BESmsxYUcyN1VtWk1FTnQtanpja2VkTQ?oc=5",
           "pubDate": "2026-08-23T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "萱野茂さんの功績紹介 生誕100年記念、平取・二風谷で特別展 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTX1QyMm9kbEQwRGZZMXVMczIwUmpqX1Bja001VUNLQVl4SWlyMngwQUtnUkoyMnFVOFd5NnczLXJoUDVYYmVlSUlTMlNxNTNaQ2NPdElubV9Idw?oc=5",
-          "pubDate": "2026-09-01T07:00:00+00:00",
           "categories": []
         },
         {
@@ -794,25 +806,13 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ2VPLWhPNUNtN1hfVEJOQUlUU29MY0drT3ltZmVrMmxzSFV6c1JNTWtKUFZ6SXFYZUtkYXpnOExTMjg4X3k1YVVKX1ppdG1jT0Fqd0lObUQyUQ?oc=5",
           "pubDate": "2026-05-21T07:00:00+00:00",
           "categories": []
-        },
-        {
-          "title": "平取で福祉イベント キッチンカーや音楽隊でにぎわう - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QdTd6SmVKYXVZMzNlWWdaci0yZDRCSnAtSHE4d0JUZjh4RGZKdkN0UnBTUXpBZ01qb2d5TjEzN3FXZjgwcDN1VXhPdGxtLW02NTBpNk5DVTU3Zw?oc=5",
-          "pubDate": "2026-09-09T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "東京から移住、作れるアイヌ民具200種類 北海道平取町の木彫り作家、後進育成も - au Webポータル",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mS0lQU1B5OFF2c3ZIWEZLWk5nRldwVEdNUWhGMHNQQW9kM09od1hNdHczRmlpQzRVaWdIWjhfNVBscjdSbktwZE9meF9ULXF5UkRidGdIN0xwUEx6eHZXdXRQcVY0OWFabS0xWjBB?oc=5",
-          "pubDate": "2026-09-27T07:00:00+00:00",
-          "categories": []
         }
       ]
     },
     "https://news.google.com/rss/search?q=新千歳空港&hl=ja&gl=JP&ceid=JP:ja": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
           "title": "年始は大雪・大荒れの北海道 札幌・新千歳空港でも影響が出る恐れ(気象予報士 今井 希依 2026年12月30日) - tenki.jp",
@@ -821,15 +821,9 @@
           "categories": []
         },
         {
-          "title": "年始は大雪・大荒れの北海道 札幌・新千歳空港でも影響が出る恐れ (日本気象協会tenki.jp) - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2tEZzBSb19KcTk1d0szbG1hM25Bb1k1UHh0V3FfSEFWdjZoRjY2S1R5UmhmVS0teEYyZU5EdURTQ0c5MW5UWkNsSnRNaXZ1NmVwcVpaSjZkeFZqYkVUajRkclVmVkZSLVZNZ1lZVFBudjVZWVlqeWd1MlpjWC1zR3ZuUU1tWjA1bmRlR2l3?oc=5",
-          "pubDate": "2026-12-30T04:49:31+00:00",
-          "categories": []
-        },
-        {
-          "title": "年始は大雪・大荒れの北海道 札幌・新千歳空港でも影響が出る恐れ（日本気象協会tenki.jp） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQWFBMldseHFGVG9sTlh6SnJMM0k5b2Fqc2g2SG1uZE1fbVVWZXhkRXpub29Tc2ZvREFTN2J3ZktGc2JwTXVKTzA1R0REc2dVeWhFdWZDRlZ5cVpkcVJoMnhvQThBdE9tM0NTYjdydDRUdC1oUldQd3dwd2ZwSUxPQ0VqT0tqbnRD?oc=5",
-          "pubDate": "2026-12-30T04:49:31+00:00",
+          "title": "大雪 新千歳で3900人一夜明かす - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rVElPSXJPZ0hTdlY5bzJYbHNtYU1LYmFmaDQ2TFZvSkc5bWNIdG0wZk4tbE9DMGdsOC05S2FaNDNVaW5sZkVaU3oycGN2UjEy?oc=5",
+          "pubDate": "2026-12-27T10:09:00+00:00",
           "categories": []
         },
         {
@@ -839,39 +833,33 @@
           "categories": []
         },
         {
-          "title": "ＪＲ苫小牧駅－新千歳空港急行バス 市の実証運行5日から - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DQjVNNjZUbUpQR1NJaVlrVlhMbTc2dl9rSllPbHdidUpXN0xTSUU1ZzRXS2hTYjlkeU9UYlR4TWFFMmFicXZVaTFDcEs0ZlpzaFlkTDhlak1mUQ?oc=5",
-          "pubDate": "2026-12-29T20:00:00+00:00",
+          "title": "【検証】雪で混乱 新千歳空港 教訓は生かされたのか - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95ajdwbC1pR2NJT3VrakNEWEt6a2FVQ0VwMDg4UXVEVGQ4R3VCMHgtbm5XdG1oZF83OTdSeVBDQUpwbzRUWms5TG1jbkNYR0diYXpaY3hUVzZxV2VDN0dZ?oc=5",
+          "pubDate": "2026-12-28T14:11:00+00:00",
           "categories": []
         },
         {
-          "title": "【空のスペシャリスト】管制塔のない空港を無線で支える「対空センター」とは？14空港を24時間体制で担当する新千歳対空センター - LIMO | くらしとお金の経済メディア",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IREhDZmJ1YURCdGVMLVk2d3NaTE0ydkw3NGVMdHVQWW5xN09hTWlHQmVmcUVXdTNIWkxWekhuTUJBdmhsYXB4STRlOXE?oc=5",
-          "pubDate": "2026-12-27T22:43:00+00:00",
+          "title": "暴風雪、新千歳に想定以上の滞留者 HAP、JRに非常時の体制強化求める - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dXhTT3NhaDl0YU9aQkhJU1dsZXJWaktoakJ3dFp6T2h4a3lwcWlCajFUQ2JabXpHVnktOUVPYUUzcEdoeFY0d2ItUUZEWkg1U3QyQTZsRFRrdw?oc=5",
+          "pubDate": "2026-12-27T13:58:55+00:00",
           "categories": []
         },
         {
-          "title": "北海道・新千歳空港 数多くの乗客が空港で一夜明かす 雪伴う悪天候で26日156便欠航… 「日本一寒い町」陸別町でマイナス32.1℃観測 - TBS NEWS DIG",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02YklRdC1vRlkyZ3JsX3hZNF93UUIzcVJ1em8ycmt6MHlPNE5JNE5ia3lkUGVEM0pyazlVRFlrai14STc2Vjd4UUVtRXl4WlhqMW54SWl5VQ?oc=5",
-          "pubDate": "2026-12-27T03:15:42+00:00",
+          "title": "新千歳空港、雪で3900人滞留 26日はJR北海道要請で到着便受入4時間停止 - Aviation Wire",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lU1Y0WE5paF9UWXg2bUN0RnNwZVNfUGtabXB2QW1OTy1YNTlWVHFRcldiZ1RrTmJpYm0xNkgzVlRqa1FST0ZrSDA5bXNWdkhNN3EzZjln?oc=5",
+          "pubDate": "2026-12-27T12:46:00+00:00",
           "categories": []
         },
         {
-          "title": "大雪影響で…新千歳空港で\"シートを敷いて\"一夜明かす観光客 JR北海道は２１７本運休 北海道 - HTB 北海道テレビ",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Vzg1ZGpOTmNEVkt3MnhFYXlqRnRHS3cwQzQ0TG0wa3ZOcHNTRWI5cGR1WjZSeHNobEhEaUNpOGJ6Rnh6NnBLdTAxWkdaZmdGUUwtMG91YTRxUQ?oc=5",
-          "pubDate": "2026-12-27T03:32:00+00:00",
+          "title": "【大雪の影響】新千歳空港で3900人が一夜「空港に着いたらJRもバスも止まって」北海道エアポートは非常用の寝具や水を配布 - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ldUdqYWNKNXlZSDlGRWdUWDdTRGRTT1B5UFFVWmI0d1V1TVdDMFBVU0tPaWRIc19VdW03QU8wMmN2bmx3azAyR1V1dDhhNUV4OW9rQ0xERQ?oc=5",
+          "pubDate": "2026-12-27T10:45:00+00:00",
           "categories": []
         },
         {
-          "title": "【陸別で氷点下32.1度－12月では過去最低】道内各地で厳しい冷え込み－陸別町では氷点下32.1度「めちゃくちゃ寒くて耳がピリピリ」…新千歳空港は大雪の影響で混雑続く＿JR も相次ぎ運休〈北海道〉 - UHB 北海道文化放送",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KRDBhbm9jaDdFLXdRVVhKY2U0MUdkdFI2bkdPX2FHV015a2toZWNCQTA2ZnZWRmRYUXZZMzBIX011cDlFYllrbWstMl85T09RU2pwZU8tYw?oc=5",
-          "pubDate": "2026-12-27T05:03:18+00:00",
-          "categories": []
-        },
-        {
-          "title": "大雪の影響27日も続く 新千歳空港では乗客が一夜「しょうがない」記録寒波で陸別町－32.1℃、12月に－30℃下回るのは観測史上初 - Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Bb0JsNWYzSjY1ZldOTjNER0p4cmdNTEFxdllrekdKMVM2eXlNM04yTnZrQUd0RURRNVpnR0djRTFjOW9wY2RUejYxSHZFemZSTEZ1TmZDRDRHOGFnTU0yTFdOSnJQc3lBajF5VNIBckFVX3lxTE0tQ3h3c3RlYWV3NDlOMlpNYnlqZHlHQkFxU1cxQUUwbkhnb21KNUxqbjV2akxjbm4zY1lrNlN0Mm5qVkViQ2dybGFQdGFCZV9Nb3FfSFRGUkxVNFBOYXVzeF9kTkZiZDdfTG1yV3V6SldmQQ?oc=5",
-          "pubDate": "2026-12-27T03:42:14+00:00",
+          "title": "新千歳空港で26日に3900人が一夜 大雪の影響、ターミナルビル内を開放し寝具配布 - 産経ニュース",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsRV9nU1lrZFd4aG9HYXZaTW1KbHBMSVFIT3YzNS1QQmJ5bVpIQWdLRlFEbXFhY1p5dC1jUjJSRHhOV2xIRVVCV2lQSkRQUUZENXN5QmpmSlNTN1dqLW5la1F2dm9QVUwzUDNfV0pCNmJhdEJfREE?oc=5",
+          "pubDate": "2026-12-27T09:45:44+00:00",
           "categories": []
         },
         {
@@ -887,21 +875,15 @@
           "categories": []
         },
         {
-          "title": "大雪で…新千歳空港で３９００人が一夜明かす JR北海道は２日間で１８万人の移動に影響（HTB北海道ニュース） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZW9WSmhlblhJOGJRXzlRVk1uT0JfOFNCdzF3U2FlOEVRd2FGbEx3UDhHUFpJNUltbVpYWmNKUi1mZU5ZVm1hRngtRi1qZUQyc3ZVNUpxN3lmVkdKVUpBSnlfS1RLXy1fNUplTzk2bUgtVXk5c2ZZbGFTM2ZaczQ?oc=5",
-          "pubDate": "2026-12-27T09:35:43+00:00",
+          "title": "大雪影響で…新千歳空港で\"シートを敷いて\"一夜明かす観光客 JR北海道は２１７本運休 北海道 - HTB 北海道テレビ",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Vzg1ZGpOTmNEVkt3MnhFYXlqRnRHS3cwQzQ0TG0wa3ZOcHNTRWI5cGR1WjZSeHNobEhEaUNpOGJ6Rnh6NnBLdTAxWkdaZmdGUUwtMG91YTRxUQ?oc=5",
+          "pubDate": "2026-12-27T03:32:00+00:00",
           "categories": []
         },
         {
           "title": "帰省ラッシュを警報級の大雪直撃、新千歳空港で３９００人が一夜過ごす…列車再開で一層混雑か - 読売新聞",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93OGNGTHB4bkpKN3NlVFFZU1pkU2RkWjFYV3NxTzVhTDRsRlRIN3FYX0YyOU5mVHMtcExxV3pEd195Mzh0NkZITkZ6Z2Rxd3Nma04zZHg5d0hWdE90QldJanhSZURtdw?oc=5",
           "pubDate": "2026-12-27T23:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "【検証】雪で混乱 新千歳空港 教訓は生かされたのか - NHKニュース",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95ajdwbC1pR2NJT3VrakNEWEt6a2FVQ0VwMDg4UXVEVGQ4R3VCMHgtbm5XdG1oZF83OTdSeVBDQUpwbzRUWms5TG1jbkNYR0diYXpaY3hUVzZxV2VDN0dZ?oc=5",
-          "pubDate": "2026-12-28T14:11:00+00:00",
           "categories": []
         },
         {
@@ -917,9 +899,9 @@
           "categories": []
         },
         {
-          "title": "大雪影響で…新千歳空港で\"シートを敷いて\"一夜明かす観光客 JR北海道は２１７本運休 北海道 - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVHJ2TDYzNFpQMUFoTTluNGhIaWFKdHBJcU5JWWRZa1ZNeUoxS0pTTm5Dcmhwcjkxc29ZOFNTRGlRbTBVdmNxSlRfOWlmNkxXMW1nTWJ5M2psZ1pSTUlxb3g0cU5ERTU4dkZ0aHJfc1BJM3hLOVhOdjZ6a2RLdTQ?oc=5",
-          "pubDate": "2026-12-27T03:32:43+00:00",
+          "title": "大雪で…新千歳空港で３９００人が一夜明かす JR北海道は２日間で１８万人の移動に影響（HTB北海道ニュース） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZW9WSmhlblhJOGJRXzlRVk1uT0JfOFNCdzF3U2FlOEVRd2FGbEx3UDhHUFpJNUltbVpYWmNKUi1mZU5ZVm1hRngtRi1qZUQyc3ZVNUpxN3lmVkdKVUpBSnlfS1RLXy1fNUplTzk2bUgtVXk5c2ZZbGFTM2ZaczQ?oc=5",
+          "pubDate": "2026-12-27T09:35:43+00:00",
           "categories": []
         },
         {
@@ -938,6 +920,12 @@
           "title": "大雪の影響 新千歳空港アクセスのJR運休相次ぐ 到着便の一時受け入れ停止も… - テレ朝NEWS",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LaGo4VThDT0FvS1BPMlRsOHBfWDltWWZUUC1OaHZoOE5EMWJpUjhMT3BrSzhIOWRaTFg1TEtiUGNIWWl0YWpGX2J3NmFlSlh1bHVQSW9CYnpwbVRFMFRheXhySGhCa2VYSDViOEJGUTAwQQ?oc=5",
           "pubDate": "2026-12-26T21:31:51+00:00",
+          "categories": []
+        },
+        {
+          "title": "大雪影響で…新千歳空港で\"シートを敷いて\"一夜明かす観光客 JR北海道は２１７本運休 北海道 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVHJ2TDYzNFpQMUFoTTluNGhIaWFKdHBJcU5JWWRZa1ZNeUoxS0pTTm5Dcmhwcjkxc29ZOFNTRGlRbTBVdmNxSlRfOWlmNkxXMW1nTWJ5M2psZ1pSTUlxb3g0cU5ERTU4dkZ0aHJfc1BJM3hLOVhOdjZ6a2RLdTQ?oc=5",
+          "pubDate": "2026-12-27T03:32:43+00:00",
           "categories": []
         },
         {
@@ -971,33 +959,9 @@
           "categories": []
         },
         {
-          "title": "大雪の影響27日も続く 新千歳空港では乗客が一夜「しょうがない」記録寒波で陸別町-32.1℃、12月に-30℃下回るのは観測史上初 - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbktmLXRmTFBndk1KcFhJRUhBVXl6QzhoTFpSNmJGUGtuaGpndGE5WENCSGtlWDN2NUY1MFR1NUlWWGZGTll0U2hUVFF2c09fZEFvWGppZklvWDVQczJ4RDVOODN1OVgyRHZpRTcxN25GcjRJUWFYWHppanRUWXc?oc=5",
-          "pubDate": "2026-12-27T03:38:13+00:00",
-          "categories": []
-        },
-        {
-          "title": "大雪 新千歳で3900人一夜明かす - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rVElPSXJPZ0hTdlY5bzJYbHNtYU1LYmFmaDQ2TFZvSkc5bWNIdG0wZk4tbE9DMGdsOC05S2FaNDNVaW5sZkVaU3oycGN2UjEy?oc=5",
-          "pubDate": "2026-12-27T10:09:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "今季最強寒波で交通混乱 大雪で新千歳空港の利用客足止め 冬用タイヤでも車動けず（テレビ朝日系（ANN）） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03bVlOUVp6QVQ2NURQU295UEg3a2xEWnlxUlZxQzI5V1JCU1pjcTVsSnZsendQNW9KRmZtdVN2X1hIcUgyb1dqM1VTX2hkNjdzV3Z6QWkyTHBrVTVVUUc0TEVTNjFydHgtTmpOSUEwYVFYNkZnSVNsQUlERjdjck0?oc=5",
-          "pubDate": "2026-12-27T01:33:20+00:00",
-          "categories": []
-        },
-        {
-          "title": "【速報】札幌－新千歳空港間の連絡バスが始発から運休 高速道路が通行止め 再開は未定 北海道 - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDYkZETnUwbk5pRVZWc2xzNDNoSkNHdUJzSjR3WDhEMjZ0NkhrR090YjNKNTlpdExuSmNkOFQyTmF0VEdQeC1IV0hEeE5NNnlrcTV3UVFuRTVtVUU1cktNUkE3NUF4Uk9UZXVMbXpCazFGLW5kRC1HNG9DU0lUbms?oc=5",
-          "pubDate": "2026-12-26T00:09:01+00:00",
-          "categories": []
-        },
-        {
-          "title": "【大雪影響】欠航が相次いだ新千歳空港 一夜明けても混雑続く - NHKニュース",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FamE4cldrYnNDNzgzT2phVC1WOGdzd3ZrSmc0US1oRFJlWVJrM2JiUjFsWWZ6cGtiZGtOMWFBaG9PSl80Qk02MFhma0xIQVA3d1pING4xckZUbVp4TjJv?oc=5",
-          "pubDate": "2026-12-26T17:30:09+00:00",
+          "title": "年始は大雪・大荒れの北海道 札幌・新千歳空港でも影響が出る恐れ (日本気象協会tenki.jp) - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2tEZzBSb19KcTk1d0szbG1hM25Bb1k1UHh0V3FfSEFWdjZoRjY2S1R5UmhmVS0teEYyZU5EdURTQ0c5MW5UWkNsSnRNaXZ1NmVwcVpaSjZkeFZqYkVUajRkclVmVkZSLVZNZ1lZVFBudjVZWVlqeWd1MlpjWC1zR3ZuUU1tWjA1bmRlR2l3?oc=5",
+          "pubDate": "2026-12-30T04:49:31+00:00",
           "categories": []
         },
         {
@@ -1007,15 +971,33 @@
           "categories": []
         },
         {
+          "title": "今季最強寒波で交通混乱 大雪で新千歳空港の利用客足止め 冬用タイヤでも車動けず（テレビ朝日系（ANN）） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03bVlOUVp6QVQ2NURQU295UEg3a2xEWnlxUlZxQzI5V1JCU1pjcTVsSnZsendQNW9KRmZtdVN2X1hIcUgyb1dqM1VTX2hkNjdzV3Z6QWkyTHBrVTVVUUc0TEVTNjFydHgtTmpOSUEwYVFYNkZnSVNsQUlERjdjck0?oc=5",
+          "pubDate": "2026-12-27T01:33:20+00:00",
+          "categories": []
+        },
+        {
+          "title": "大雪の影響27日も続く 新千歳空港では乗客が一夜「しょうがない」記録寒波で陸別町-32.1℃、12月に-30℃下回るのは観測史上初 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbktmLXRmTFBndk1KcFhJRUhBVXl6QzhoTFpSNmJGUGtuaGpndGE5WENCSGtlWDN2NUY1MFR1NUlWWGZGTll0U2hUVFF2c09fZEFvWGppZklvWDVQczJ4RDVOODN1OVgyRHZpRTcxN25GcjRJUWFYWHppanRUWXc?oc=5",
+          "pubDate": "2026-12-27T03:38:13+00:00",
+          "categories": []
+        },
+        {
+          "title": "【大雪影響】欠航が相次いだ新千歳空港 一夜明けても混雑続く - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FamE4cldrYnNDNzgzT2phVC1WOGdzd3ZrSmc0US1oRFJlWVJrM2JiUjFsWWZ6cGtiZGtOMWFBaG9PSl80Qk02MFhma0xIQVA3d1pING4xckZUbVp4TjJv?oc=5",
+          "pubDate": "2026-12-26T17:30:09+00:00",
+          "categories": []
+        },
+        {
           "title": "運休相次ぎ到着便停止 大雪で北海道の新千歳空港、乗客滞留を懸念 高速も一部通行止め - 産経ニュース",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DazZPOURUQ0tXODNUbHVjeEpPU2xZbGNXbWdNY3pfSDFDWE1CRXJ5MVQ5Ukw4ZGdpX2lxMVdSc1h0dkk1TXVqLUZXQkpxWmxmbURtRE5EN1FwN0xSTEdxQzZoZWV3eTZTcklXdm0yaDhHcEJTS2c?oc=5",
           "pubDate": "2026-12-26T10:31:23+00:00",
           "categories": []
         },
         {
-          "title": "大雪で新千歳空港足止め 到着便４時間受け入れ停止 - 山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rR1ZyWlBSTmtKNU9lNGVXamJUaFd6UGxzLS1kZ3ZCM1NRTDF4YWhmNWJFX1pDMWdVMk9NS2dtUGF2ZmVHdGw1U3ZCUkNsY1ZqckM5RHlfVFdFbTVjQjMzRjUxaG0za3hiM2hQc2VUNTJLVzlpQWJV?oc=5",
-          "pubDate": "2026-12-29T21:59:44+00:00",
+          "title": "【速報】札幌－新千歳空港間の連絡バスが始発から運休 高速道路が通行止め 再開は未定 北海道 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDYkZETnUwbk5pRVZWc2xzNDNoSkNHdUJzSjR3WDhEMjZ0NkhrR090YjNKNTlpdExuSmNkOFQyTmF0VEdQeC1IV0hEeE5NNnlrcTV3UVFuRTVtVUU1cktNUkE3NUF4Uk9UZXVMbXpCazFGLW5kRC1HNG9DU0lUbms?oc=5",
+          "pubDate": "2026-12-26T00:09:01+00:00",
           "categories": []
         },
         {
@@ -1031,27 +1013,9 @@
           "categories": []
         },
         {
-          "title": "暴風雪、新千歳に想定以上の滞留者 HAP、JRに非常時の体制強化求める - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dXhTT3NhaDl0YU9aQkhJU1dsZXJWaktoakJ3dFp6T2h4a3lwcWlCajFUQ2JabXpHVnktOUVPYUUzcEdoeFY0d2ItUUZEWkg1U3QyQTZsRFRrdw?oc=5",
-          "pubDate": "2026-12-27T13:58:55+00:00",
-          "categories": []
-        },
-        {
           "title": "「白い恋人50周年アニバーサリーイベント」が新千歳空港で開催！ - PR TIMES",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wbWxHZnZBbWRoOENFT29Lbm1JWHMyV1JQQ1dPRzlmQlVRT01raXI1NFlDb1NQc0UwVFFVTy12OG5vMDRXSXNDR0djWHVkNU1aOTlCMG5Qb3paN3lJS05OMEJ4ZGp5ZFJNYURv?oc=5",
           "pubDate": "2026-12-21T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "新千歳空港で3900人が一夜 大雪影響で交通機関乱れ - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OdzRGa0NhaDJpbVJFRUQ2dVlMN2FlOXN5Ykg1OVN0RTNDNzNPSFpIVEVybTJwc1VManlXTm9QeGxZZTVSeWMyNG4xSU9tZHdmX21pemRtV0h5S3F4RkhQMGpDVGRDZ0NxaWxQQQ?oc=5",
-          "pubDate": "2026-12-27T10:43:12+00:00",
-          "categories": []
-        },
-        {
-          "title": "【新千歳空港で絶対買いたいお土産】年末年始のギフトに「SNOWS」のチョコレートという選択（＠BAILA） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tellWTVhpU1VQaVlHYVpCRldNS2ItVEEwZ0pZbHBuLXRPODZCOEo5N2hRNUxYQTRPUU1SUlNDVVJyS3RleDRzUHg4VVZQR2M5MWtzb0ZqOFJiZ2toS2dZbG1PSnJNby16cXcwU2dqdWQyREh4cl82b2dkN21qNm8?oc=5",
-          "pubDate": "2026-12-28T11:50:28+00:00",
           "categories": []
         },
         {
@@ -1061,15 +1025,9 @@
           "categories": []
         },
         {
-          "title": "雪道でも自動運転バスは走れるの!? 北海道・新千歳空港周辺で1月14日から無料試乗、気になる安全対策とは？ - DXマガジン",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNcFBRTFBuQ2JiT3l1WmtoSERVRUVOcmdmeWloUmpXT09qZWtGdVBaUjRva0ZoTUZNbEhBUnhybDM5WUNzcDF0N05n?oc=5",
-          "pubDate": "2026-12-30T04:10:19+00:00",
-          "categories": []
-        },
-        {
-          "title": "北海道で暴風雪、札幌駅と新千歳空港を結ぶ快速エアポートなどＪＲの２１２本運休 - 読売新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pb2huNkhIVnlaN01iRDU2a2FOMTFlUndCWGU3dElhYU5LemhIVldFTkZZdHdJYlJVOEZBa2Fxak95OEM3MGxCNTZKQjF4aTNManRwRjd6amJQQUNvX1R2N1ptdXVtdw?oc=5",
-          "pubDate": "2026-12-26T04:45:00+00:00",
+          "title": "新千歳空港で3900人が一夜 大雪影響で交通機関乱れ - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OdzRGa0NhaDJpbVJFRUQ2dVlMN2FlOXN5Ykg1OVN0RTNDNzNPSFpIVEVybTJwc1VManlXTm9QeGxZZTVSeWMyNG4xSU9tZHdmX21pemRtV0h5S3F4RkhQMGpDVGRDZ0NxaWxQQQ?oc=5",
+          "pubDate": "2026-12-27T10:43:12+00:00",
           "categories": []
         },
         {
@@ -1079,39 +1037,21 @@
           "categories": []
         },
         {
-          "title": "暴風雪でJR運休、2日間で18万人影響 新千歳で3900人が一夜 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rYTV0UFFGUWpVMF9oTEtzS1E3TVNMY2dEU21RMF9KbWlZUGJLRkxhN1FPcGkyOGxCNk10Sm9FcUw3SjYwSTVPcW1hcTdfS1IxMjBQVXZhYnAydw?oc=5",
-          "pubDate": "2026-12-26T23:21:05+00:00",
-          "categories": []
-        },
-        {
           "title": "大雪、帰省ラッシュ直撃 新千歳空港、到着便受け入れを一時停止 - 毎日新聞",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9makYzTEV6Y0hUcndkdEQwaGF0Mk9rOGV4OUR4RUdzSmZXbWRaejd0LThVTEtsQzkxdDVFMHFiRU1Ma3ZfTFZadk1waWhYcWE3UzlBVEY0dDJUQXV5OWdFYnRYd3Y5bjdj?oc=5",
           "pubDate": "2026-12-26T13:52:24+00:00",
           "categories": []
         },
         {
-          "title": "家族との再会に笑顔～新千歳空港で帰省ラッシュピーク～【千歳】 - 北海道ニュースリンク",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tWUhwbXNsMUM3V0l0R2FBX1RHaVVnQ004aE0xU1JBSGhlaTdXNWZZN2pXSXpQdTcyWVQ1X2l4V25kaHZIWEVLRW5CdVk?oc=5",
-          "pubDate": "2026-12-26T07:07:24+00:00",
+          "title": "大雪の影響 新千歳空港アクセスのJR運休相次ぐ 到着便の一時受け入れ停止も…｜Quebee キュエビー - QAB 琉球朝日放送",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12MnF1OXR3b19iVW4tbDlsdDE3ajhVT3VsdDZVYmNCYTNnRUgtYlpReFFjQ2xNTzRZWXJPVTFHUmZqZGlyYmFzckwyUUs4TTlkcmE4YllQWUk?oc=5",
+          "pubDate": "2026-12-26T21:31:51+00:00",
           "categories": []
         },
         {
-          "title": "大雪の影響27日も続く 新千歳空港では乗客が一夜「しょうがない」記録寒波で陸別町－32.1℃、12月に－30℃下回るのは観測史上初 - TBS NEWS DIG",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlWnZQaUtNcDZScUM4eUtIUjRRR3hPZ0t4TU8tSVY1UnB4UnhOV252c2pBeTNZcXBzZ2dzQmZRLVFiemFiR2JIQnptMFpWSjZ0Tm5XVXZWYUVTZw?oc=5",
-          "pubDate": "2026-12-27T03:38:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "【ロイズ】元CAが新千歳空港でリピ買いする隠れた名品「ピスタージュショコラ」｜＠BAILA（バイラ） - BAILA（バイラ）",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41SFpFZjZaZWxjWEFmdlpFNDZYOS0yOE1CZ0lnejUtNnhPdGpDUkMtWnJZT09PbGlJUHVVY2ZQQmZWNllvMUFyaTRjSmF0ZzVUZDNYT1FSU0I?oc=5",
-          "pubDate": "2026-12-27T09:15:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "新千歳空港で3900人が一夜 大雪で交通機関乱れ - 47NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJUTltd2ZvY2txRTA2aFhPcVB1aGxwdTRLRXBCMy0zVG1Ba3RfU1ZvcXpzOHgyYW8wTEdLN2lxYloyVmsyVVRnem4yOA?oc=5",
-          "pubDate": "2026-12-27T09:52:04+00:00",
+          "title": "北海道で暴風雪、札幌駅と新千歳空港を結ぶ快速エアポートなどＪＲの２１２本運休 - 読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pb2huNkhIVnlaN01iRDU2a2FOMTFlUndCWGU3dElhYU5LemhIVldFTkZZdHdJYlJVOEZBa2Fxak95OEM3MGxCNTZKQjF4aTNManRwRjd6amJQQUNvX1R2N1ptdXVtdw?oc=5",
+          "pubDate": "2026-12-26T04:45:00+00:00",
           "categories": []
         },
         {
@@ -1121,27 +1061,9 @@
           "categories": []
         },
         {
-          "title": "【画像まとめ】新千歳空港150便超欠航 約3900人空港で一夜 大雪が帰省直撃 道路ではスリップ続出 - テレ朝NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSWYwNDdremRzMTZQdXk1MnhfQ1pjQ3lPeTBoV3poVG41WmZwODlKQXUxYmFLbHVQYllKMGJNTVhobEhkNDgzTGlpSXkyVFNRNTFZQzNYdEtPNVhhalBOai0zbzRsdm04T3pKSkpjZTdiUExORTFSZUdzZnhqdkxKNmNMRDNwVFlub1pkWlZ4cW9JUEN3WWlRY3hFYnhSQjJUdkR3amVpb09BMVpOODdVUkJHREpGZFRN?oc=5",
-          "pubDate": "2026-12-28T06:21:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "大雪の影響 新千歳空港アクセスのJR運休相次ぐ 到着便の一時受け入れ停止も…（ANNニュース） - www.nagoyatv.com",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5POGVEVjYwN3Q3VDhocEtUdGFmSVlBR1VoY1pGcGRJbDF0WjA1ZXhwOUUzUFN6Z0pCeWpYSGZoVzdabjdLR3pRNzVTa0Q1SkJ4aWJPb2FiWW8zVzBjc2lycXJiY1I?oc=5",
-          "pubDate": "2026-12-26T22:18:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "列車運休で新千歳空港到着便受け入れ停止 - 沖縄タイムス社",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jSlplUWh0U09NbFBWLTFuNHA2UWpXc3d2Z3hYRjJGYm13UE9FWHcyajhYMnhSakhnZ2ZiNUY2RnpCaUlQZGYtRURDcHd1WUx5SWlzR1VLWDV4WFVJYWc?oc=5",
-          "pubDate": "2026-12-26T09:28:27+00:00",
-          "categories": []
-        },
-        {
-          "title": "新千歳空港 大雪でJR運休相次ぐ 到着便の一時受け入れ停止も… – Quebee キュエビー - QAB 琉球朝日放送",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12MnF1OXR3b19iVW4tbDlsdDE3ajhVT3VsdDZVYmNCYTNnRUgtYlpReFFjQ2xNTzRZWXJPVTFHUmZqZGlyYmFzckwyUUs4TTlkcmE4YllQWUk?oc=5",
-          "pubDate": "2026-12-26T21:31:51+00:00",
+          "title": "大雪で新千歳空港足止め 到着便4時間受け入れ停止 (共同通信) - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1RWY0hwdHhOUXdkT08xY2g3c25TZG5pU3hsbVNGalBkV1Ntc2pkX203ZG40ajJHMjRWaEVlQXVheXVrRVctc09XVko1QjBYYTVmZnotRThYbUZteVZSSzFUbjJqX21hejEtNW40ZEFDUWluMHgwd2pOQjJjX1ZjVVNneGxnTXlLT2RpQjRB?oc=5",
+          "pubDate": "2026-12-26T06:20:34+00:00",
           "categories": []
         },
         {
@@ -1151,21 +1073,15 @@
           "categories": []
         },
         {
-          "title": "出雲空港、新千歳空港に大雪 影響で静岡空港から発着するFDAの便が欠航に （静岡朝日テレビ） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YVkM5bGpXSEE2Nk42YjB6aEJfdzRraE1aYl91Vy0tc3VIVkxGMVF2YlpodUI2T1RPdENQTE15STZPdTdWTjBQdWlZR25vZXByWnFLNkpnRlBGYnFCYTBSUGR2TVRraVBJdlk0NGVIQUhuZml1MXlWYXpkZkY0UEE?oc=5",
-          "pubDate": "2026-12-26T05:17:44+00:00",
+          "title": "【画像まとめ】新千歳空港150便超欠航 約3900人空港で一夜 大雪が帰省直撃 道路ではスリップ続出 - テレ朝NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSWYwNDdremRzMTZQdXk1MnhfQ1pjQ3lPeTBoV3poVG41WmZwODlKQXUxYmFLbHVQYllKMGJNTVhobEhkNDgzTGlpSXkyVFNRNTFZQzNYdEtPNVhhalBOai0zbzRsdm04T3pKSkpjZTdiUExORTFSZUdzZnhqdkxKNmNMRDNwVFlub1pkWlZ4cW9JUEN3WWlRY3hFYnhSQjJUdkR3amVpb09BMVpOODdVUkJHREpGZFRN?oc=5",
+          "pubDate": "2026-12-28T06:21:00+00:00",
           "categories": []
         },
         {
-          "title": "新千歳空港150便超欠航 約3900人空港で一夜 大雪が帰省直撃 道路ではスリップ続出 (テレビ朝日系（ANN）) - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRENHdENTeVFSLV9zc3doM0ZIZnJrOUtRU0w5X1lxOVJxOGx3Vzg0V2U4Zkh5ZFhsVlJTeE9rUWpHTkJFT1k3Mm9HbkJxakpIU3doZG9NX2x5NEJKeWZKYllDdWxVSXdxSU91UTYwcFBBajNNeUNQTTR0cEdwTlI0WmEyQ043UDE1bERsOEVn?oc=5",
-          "pubDate": "2026-12-28T06:21:16+00:00",
-          "categories": []
-        },
-        {
-          "title": "大雪で新千歳空港足止め 到着便4時間受け入れ停止 (共同通信) - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1RWY0hwdHhOUXdkT08xY2g3c25TZG5pU3hsbVNGalBkV1Ntc2pkX203ZG40ajJHMjRWaEVlQXVheXVrRVctc09XVko1QjBYYTVmZnotRThYbUZteVZSSzFUbjJqX21hejEtNW40ZEFDUWluMHgwd2pOQjJjX1ZjVVNneGxnTXlLT2RpQjRB?oc=5",
-          "pubDate": "2026-12-26T06:20:34+00:00",
+          "title": "列車運休で新千歳空港到着便受け入れ停止 - 沖縄タイムス社",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jSlplUWh0U09NbFBWLTFuNHA2UWpXc3d2Z3hYRjJGYm13UE9FWHcyajhYMnhSakhnZ2ZiNUY2RnpCaUlQZGYtRURDcHd1WUx5SWlzR1VLWDV4WFVJYWc?oc=5",
+          "pubDate": "2026-12-26T09:28:27+00:00",
           "categories": []
         },
         {
@@ -1175,21 +1091,15 @@
           "categories": []
         },
         {
-          "title": "JRは相次ぎ運休、空港行きバスには約300人の大行列！ 大雪翌朝の新千歳空港アクセスの実態（鉄道乗蔵） - エキスパート - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY3p3cVlhcUZ6cVB4elBrTWFlcVFLZU0xb25zRGxyNTlvaEhoeEtUN2F3Y3k0QjZtenFCcXJrUEtjWl96cFUyVnJleWFDZF9yclJyZ0FRRXlTLWhlUWwwR1praGVwMTZpNUVBOUxxbENEbXQ5NVBqNGJYZGVDVzBaY0FOYW9MVWtZ?oc=5",
-          "pubDate": "2026-12-29T10:01:19+00:00",
+          "title": "JR北海道が新千歳空港へのアクセス列車を増発へ 土休日に 「札幌→空港まで35分」の特別快速も - 乗りものニュース",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5IMk9XdjJ3UVd3Yzl3VlR6bVBmQXlBaHBKRkdQNjJ0T0dZNDFPX0JuU3l3YWhESXh6Q2hXaHBVdnZZdTBlS2p2Vzd3?oc=5",
+          "pubDate": "2026-12-14T08:00:00+00:00",
           "categories": []
         },
         {
-          "title": "新千歳空港温泉で朝まで過ごすには｜深夜入口と朝風呂の受付時間 - deeparrival.com",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMMkp5WDBmbnZrbTc2WlVxX20ydFlVb2w3R05NTEZtbDdQQ1NZY3Buem5qTHVWdXZVYmNITUlkdFNsS1U1RDBQRDhHNU90akRKLU95SzNqRXEwZw?oc=5",
-          "pubDate": "2026-12-30T00:58:30+00:00",
-          "categories": []
-        },
-        {
-          "title": "新千歳空港 3900人が一夜 大雪 JR北は18万人に影響 ／北海道 - 毎日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnQnQ3dkFiLTlwX0VRT0hTVU1MeV9kZVlFQjllQVNVVHV3b3VzeDhnUVhtN01ZeUx0dmZqUjJXbmhzTDlZTlpwd0NncEhnRTFpTWxtbUtLcE1LQTU4d0ZMSDBTWWxSMi16?oc=5",
-          "pubDate": "2026-12-27T20:02:57+00:00",
+          "title": "【新千歳空港で絶対買いたいお土産】年末年始のギフトに「SNOWS」のチョコレートという選択（＠BAILA） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tellWTVhpU1VQaVlHYVpCRldNS2ItVEEwZ0pZbHBuLXRPODZCOEo5N2hRNUxYQTRPUU1SUlNDVVJyS3RleDRzUHg4VVZQR2M5MWtzb0ZqOFJiZ2toS2dZbG1PSnJNby16cXcwU2dqdWQyREh4cl82b2dkN21qNm8?oc=5",
+          "pubDate": "2026-12-28T11:50:28+00:00",
           "categories": []
         },
         {
@@ -1199,9 +1109,9 @@
           "categories": []
         },
         {
-          "title": "年末大雪で帰省混乱 約4千人が空港一夜 3歳死亡で保護者会 “特別豪雪”粥と焼酎（テレビ朝日系（ANN）） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MaFRKRkF5NHhMMk1BUnYxa2g1MmJ2dFBLMGRrY2NxeEJxdkEtcVZSZlBGclRfWXRiN3dBTlFNUVRCbTlzZVRlQlFXLU9WeDhlOFR5MWtJVkFaLTU4WVJGdDQ3TDVEYjFoUWF2dWtBbGRCcGNQVlRlalpVdG0za2c?oc=5",
-          "pubDate": "2026-12-27T14:30:10+00:00",
+          "title": "新千歳空港で3900人が一夜 大雪で交通機関乱れ - 47NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJUTltd2ZvY2txRTA2aFhPcVB1aGxwdTRLRXBCMy0zVG1Ba3RfU1ZvcXpzOHgyYW8wTEdLN2lxYloyVmsyVVRnem4yOA?oc=5",
+          "pubDate": "2026-12-27T09:52:04+00:00",
           "categories": []
         },
         {
@@ -1211,51 +1121,27 @@
           "categories": []
         },
         {
-          "title": "新千歳空港に着陸したソウル発イースター航空の機内 鞄の中のモバイルバッテリーから火 ケガ人はなし - HTB 北海道テレビ",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVTNxQlBzaHdoVjF5TU8xeTFXV3BrM1FoVXlyWUZ3a2pOTElOUUkzMHJPSlFqRjJJRDhZckhtM1gxTWpVa2VSbXNid1V0ODQ2azU2NXNVWjNZUQ?oc=5",
-          "pubDate": "2026-12-20T08:00:00+00:00",
+          "title": "家族との再会に笑顔～新千歳空港で帰省ラッシュピーク～【千歳】 - 北海道ニュースリンク",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tWUhwbXNsMUM3V0l0R2FBX1RHaVVnQ004aE0xU1JBSGhlaTdXNWZZN2pXSXpQdTcyWVQ1X2l4V25kaHZIWEVLRW5CdVk?oc=5",
+          "pubDate": "2026-12-26T07:07:24+00:00",
           "categories": []
         },
         {
-          "title": "【新千歳空港】「ブルーポンド」が北海道本舗総合土産店内に常設展開！限定商品も登場で“北海道土産の新定番”へ - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xcXNBNUFRWGFCQW1McEJBV3oxNGJhN00tdmtsektxWk1WS0xJdWdGUGlndTJoREJyZXBTNWVkdllXUjhhdHNod29JVEJkV2t4YVNDbnp5by13QUZ4Wjdlc1VoV2lRakxKZUlz?oc=5",
-          "pubDate": "2026-12-08T08:00:00+00:00",
+          "title": "新千歳空港 3900人が一夜 大雪 JR北は18万人に影響 ／北海道 - 毎日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnQnQ3dkFiLTlwX0VRT0hTVU1MeV9kZVlFQjllQVNVVHV3b3VzeDhnUVhtN01ZeUx0dmZqUjJXbmhzTDlZTlpwd0NncEhnRTFpTWxtbUtLcE1LQTU4d0ZMSDBTWWxSMi16?oc=5",
+          "pubDate": "2026-12-27T20:02:57+00:00",
           "categories": []
         },
         {
-          "title": "新千歳空港から北海道・日高エリアへ！ 完全予約制の乗合便「ナナパカ号」が期間限定で運行中 - Newscast.jp",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXVmVva0JlNF9Kd0I4LTdoNGhYdTFJRWRELUhZRWhibFJmVUJDX2loRl9iY1o4ZlRJeldUdTM4bWZXaWFjbzJoLXdDcF9Ga1U?oc=5",
-          "pubDate": "2026-12-25T02:00:00+00:00",
+          "title": "列車運休で新千歳空港到着便受け入れ停止 - 山陰中央新報デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mTmpXZU9KMHZrRk0tMDNxS3lEdUpfRjB1MUQ0NzB1bjQzbVVlVmpUWl9iVWNWRGQ0bFpobnY2RGpHVTJtMzBnOXozSEEySmtzbEpDWE9XSDNYY3c?oc=5",
+          "pubDate": "2026-12-26T09:28:27+00:00",
           "categories": []
         },
         {
-          "title": "【気象予報士解説】\"空港パンク\" 年末の帰省ラッシュ直撃 新千歳空港で欠航相次ぐ 年末年始の北海道の大雪の見通しは？ - TBS NEWS DIG",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5haWQtT0RpbkE0WVdsanVsWEZYZDdiNEdCMmx6c0VSRzB6TV95eDI1b2dFOEcxQTgtTVZFRmcxWXZSTzhER2pSREQ3UDc2WXE1LWUxa3djVQ?oc=5",
-          "pubDate": "2026-12-26T13:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "大雪時の新千歳空港滞留、札幌市も解消へ協力 代替輸送や雪捨て場確保 - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zWGNPZG1XZFJ5b3E0MU0wbktpMnc0RlRibEc5X0hSUTgxcHZVUnRxSU9FbnJOZjV5S3dYSXJaekVEcGR4WHBzRTBxSWxpYVU2VkszYkticUhtMk1SMDF0SjJzTHlKUWVsUl8wUA?oc=5",
-          "pubDate": "2026-12-10T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "新千歳空港で「白い恋人」50周年イベント フォトスポットや抽選会も（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiZ05JRUNYSkVKN2RUR2JIaFZYTlZYZlJQRWptZnhScXFfenplRDdVN1NjRXpyWmV3bkVYM3lvWVpuX2pidUdBUk0zdHhiVTN4UW53aDJvTWZIamdDN0dsSm1DQTFDb19uc3EydlBnTndITnhTLVUyZlNGRVhvU2M?oc=5",
-          "pubDate": "2026-12-25T09:30:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "JR北海道が新千歳空港へのアクセス列車を増発へ 土休日に 「札幌→空港まで35分」の特別快速も - 乗りものニュース",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5IMk9XdjJ3UVd3Yzl3VlR6bVBmQXlBaHBKRkdQNjJ0T0dZNDFPX0JuU3l3YWhESXh6Q2hXaHBVdnZZdTBlS2p2Vzd3?oc=5",
-          "pubDate": "2026-12-14T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "札幌市内は吹雪や大雪に きのう（26日）新千歳空港発着で80便以上、札幌丘珠空港発着は全便が欠航 JRは特急など約500本運休 札幌駅には人があふれる（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wLW1mRDh4ekhpdThTeXFlR05SM0hicjlxa1U1d0FxZE1hUUVqUm9UM3A3eko3c01zQ2FmYzVvSEtZR0k4alRzV0xNSGJfaExVbnhYN3BYc0hDRWYySUtqZVlJMWdwVXh1czRUbDBSeVFwa0Y0Y1Z1VUR1RjlzZjA?oc=5",
-          "pubDate": "2026-12-26T17:13:04+00:00",
+          "title": "大雪の影響27日も続く 新千歳空港では乗客が一夜「しょうがない」記録寒波で陸別町－32.1℃、12月に－30℃下回るのは観測史上初 - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlWnZQaUtNcDZScUM4eUtIUjRRR3hPZ0t4TU8tSVY1UnB4UnhOV252c2pBeTNZcXBzZ2dzQmZRLVFiemFiR2JIQnptMFpWSjZ0Tm5XVXZWYUVTZw?oc=5",
+          "pubDate": "2026-12-27T03:38:00+00:00",
           "categories": []
         },
         {
@@ -1265,21 +1151,9 @@
           "categories": []
         },
         {
-          "title": "新千歳空港150便超欠航 約3900人空港で一夜 大雪が帰省直撃 道路ではスリップ続出（テレビ朝日系（ANN）） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNTJvcUFxbWpLN3VEbUk2bkkzLTFma2JBdWJKNFFHeXVyM0xjT0dnamhNcGdTcmRueEJGRkJCUm5SR3Bpd0RLWEJKVnFjbXRWY0RUeVM3SWdKV0o4NzcyWGd1blNvaGlreGxtdUttSVloUzMwYlJHMV82eVhWTW1mTVJ0a3Z2aVRK?oc=5",
-          "pubDate": "2026-12-28T06:21:16+00:00",
-          "categories": []
-        },
-        {
-          "title": "列車運休で新千歳空港到着便受け入れ停止｜全国のニュース｜Web東奥 - 東奥日報社",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JVlF3eVFHRnBmc2x2dVJIX0Q3akg5VHctQTY2ZW9uTjZCSzB5ZHJLSjZpN2ljRHBjMHVWeVRPNkhaRnZtX0hPczBsRVZ3eThPN2dSV2JCZG8?oc=5",
+          "title": "列車運休で新千歳空港到着便受け入れ停止 - 京都新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xM1JXc0plUHRXUktuNXhXYWJjNzBKTGJUdm1FR09NaFhmVERJTW8yVlhQR1JOeXp0aXNncW9UWk5hLUotcTJYaDhRekprQzNDY0lZc3hsOUQ?oc=5",
           "pubDate": "2026-12-26T09:28:27+00:00",
-          "categories": []
-        },
-        {
-          "title": "今季最強寒波で帰省ラッシュに甚大影響 空港で混乱、“動けない車”続出（テレビ朝日系（ANN）） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRm55Tm16Ym1xdmVvcWhsTVlKUXJQblhkbk05OWpFQjMxZGFXa1V5OFdudHdBSWhyaVY0T2tLaW9CMGoydnNDLVVPWEc4N1ViTUY4R25paVRYMjB4RGpmZzhXWi1pMTNlbzd1cnpDSzR6OTlaWkxxNzNLRjMzaVk?oc=5",
-          "pubDate": "2026-12-26T15:54:16+00:00",
           "categories": []
         },
         {
@@ -1289,63 +1163,27 @@
           "categories": []
         },
         {
-          "title": "駐機中作業を可視化 新千歳空港にＡＩシステム - 十勝毎日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jSi1jLVdGdlJkVnQtcHpwOEUyelJ5SV83Z3JuQjVOMWEwWl9ueldFRW02ZFFuY0FYSlpMa3hqOFpLU2dRVWVoWVNtbEF5V2lMVkJLcFNuNHEzcUczMXJ2MFNjR2M?oc=5",
-          "pubDate": "2026-12-27T08:00:00+00:00",
+          "title": "新千歳空港150便超欠航 約3900人空港で一夜 大雪が帰省直撃 道路ではスリップ続出 (テレビ朝日系（ANN）) - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRENHdENTeVFSLV9zc3doM0ZIZnJrOUtRU0w5X1lxOVJxOGx3Vzg0V2U4Zkh5ZFhsVlJTeE9rUWpHTkJFT1k3Mm9HbkJxakpIU3doZG9NX2x5NEJKeWZKYllDdWxVSXdxSU91UTYwcFBBajNNeUNQTTR0cEdwTlI0WmEyQ043UDE1bERsOEVn?oc=5",
+          "pubDate": "2026-12-28T06:21:16+00:00",
           "categories": []
         },
         {
-          "title": "札幌市内は吹雪や大雪に きのう（26日）新千歳空港発着で80便以上、札幌丘珠空港発着は全便が欠航 JRは特急など約500本運休 札幌駅には人があふれる - TBS NEWS DIG",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLNlVvUTY0Zmd3MWxiWS1XWmFZLXE0eEZNbXNzbldZVHA4ZmdxdVoxWjRWS0lOQUFOWlFKWTFEUkJaUVB0YldzSlE2eU53VWF6alI5blRPaw?oc=5",
-          "pubDate": "2026-12-26T17:16:20+00:00",
+          "title": "大雪時の新千歳空港滞留、札幌市も解消へ協力 代替輸送や雪捨て場確保 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zWGNPZG1XZFJ5b3E0MU0wbktpMnc0RlRibEc5X0hSUTgxcHZVUnRxSU9FbnJOZjV5S3dYSXJaekVEcGR4WHBzRTBxSWxpYVU2VkszYkticUhtMk1SMDF0SjJzTHlKUWVsUl8wUA?oc=5",
+          "pubDate": "2026-12-10T08:00:00+00:00",
           "categories": []
         },
         {
-          "title": "列車運休で新千歳空港到着便受け入れ停止 - 京都新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xM1JXc0plUHRXUktuNXhXYWJjNzBKTGJUdm1FR09NaFhmVERJTW8yVlhQR1JOeXp0aXNncW9UWk5hLUotcTJYaDhRekprQzNDY0lZc3hsOUQ?oc=5",
-          "pubDate": "2026-12-26T09:28:27+00:00",
+          "title": "【ロイズ】元CAが新千歳空港でリピ買いする隠れた名品「ピスタージュショコラ」｜＠BAILA（バイラ） - BAILA（バイラ）",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41SFpFZjZaZWxjWEFmdlpFNDZYOS0yOE1CZ0lnejUtNnhPdGpDUkMtWnJZT09PbGlJUHVVY2ZQQmZWNllvMUFyaTRjSmF0ZzVUZDNYT1FSU0I?oc=5",
+          "pubDate": "2026-12-27T09:15:00+00:00",
           "categories": []
         },
         {
-          "title": "新千歳空港で到着機の受け入れ一部制限 大雪受けJRから要請 交通機関運休相次ぐ 北海道 (STVニュース北海道) - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObENZelE4ay1pcUJDZGtDY2xycmwwc2ptdHlvZVNkNF9GYTVQTTUtZEFueGhQWkJlQm13dThBc0lERU9NRHVDX0VrSFdNNlJvTWdpelB0TkZkbDlQdFM1Q2t4VzRreGRfOGxuc3lla1hpSFVTdVpzcTdfYWNRYnNiQjZ3UTdZZlU2Qm9MdFNR?oc=5",
-          "pubDate": "2026-12-26T09:34:02+00:00",
-          "categories": []
-        },
-        {
-          "title": "大雪、帰省ラッシュ直撃 新千歳空港、到着便受け入れを一時停止 (毎日新聞) - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVmVkVU14dDF0WHRCcUNMY05DMDEzS0RiTkowX3VYY29JVWI3SktQODdYVFBMVDhWWkVqYkFEeXZieHVlWDA0aWVWQi1NOFdWRUl3YkZ1T2o3ZUdWOG02cEVQVWZJTlNhejdfdzVlTnpNcWZfM1hrRUNCLVg4QXk3NUJHZFFFLUFCSEtPVmx3?oc=5",
-          "pubDate": "2026-12-26T13:52:45+00:00",
-          "categories": []
-        },
-        {
-          "title": "大雪で新千歳空港足止め、到着便4時間受け入れ停止 JR運休相次ぎ滞留対策 - サンスポ",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaVFktbzduWm9lVFEzQkNadjh1QWtXWWtZcXF6b2wtOHFwTUdyalVnblE3ekxJOVJSNHp6bXJNa2JzZ1RvSWlYMXpFdTAyN2pkejAwOWFSQVlHZzhNMnlUUEc5X1E2eHZGRTBSazA2S1Rqc0VSNVE?oc=5",
-          "pubDate": "2026-12-26T10:35:16+00:00",
-          "categories": []
-        },
-        {
-          "title": "“帰省ラッシュ”の北海道 大雪で空の便や鉄道も乱れ…新千歳空港で国内線75便欠航 JRは特急含む488本運休＿観光客や帰省客で駅・空港が混雑〈北海道〉 - UHB 北海道文化放送",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zU3VfRGZ0X3JZUXoxaC03OGE1SzFEZ2Vyb0dkajlXa0V5S3F3X1B1bW1nR0ZVTnluVm50enNxV1ZleU1fUFlTSTdYTFBZMEJwc3ZXR2I5VQ?oc=5",
-          "pubDate": "2026-12-26T09:48:33+00:00",
-          "categories": []
-        },
-        {
-          "title": "出雲空港、新千歳空港に大雪 影響で静岡空港から発着するFDAの便が欠航に (静岡朝日テレビ) - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaXowbndicWE5YkJGVzY4Ql92Q3BUVFVuQzNZQjhkYVdQTHBySFJuTzVHWTV5QW9JZ1lxRzI3UTNMLS1CUUtZRDFtZGRpRXl6LURQcFl4OHhxNEpfRTMwdTVETzdTQno3MEM4UnFLSDFvMG0xbnpEWWpBc205M0I3NXI1S0NqdFZfU1F6Yzhn?oc=5",
-          "pubDate": "2026-12-26T05:17:44+00:00",
-          "categories": []
-        },
-        {
-          "title": "新千歳空港で３９００人が一夜 - 中国新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWckdrN0VOdjlQV0JxR01jdnFscVR2Z2ZxSXZzSURrb3pGeG5hb3NRbzRhNkRYWVNhTmZFLUNIVWlyMjE5SktsTTJFTERFZkpyR1ZQRlZfTTVSQQ?oc=5",
-          "pubDate": "2026-12-27T09:52:04+00:00",
-          "categories": []
-        },
-        {
-          "title": "【速報】札幌－新千歳空港間の連絡バスが始発から運休 高速道路が通行止め 再開は未定 北海道 - 日テレNEWS NNN",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDM5ODBvdkNfbE9DTW9sek11T1hBbFNPNm52NVh5Q0RnZm9FU2JHREVrSkd5SUR3OXhKYURiRnB6UC1mWWtkQTR4VHVsUnp3eVhqVDRJenRZY0JROWFMd1ZqdWNlQmVnTUQ3cHhuTXRwSUFHMjR2NG1zR0ktN1Z5V2hheGZ0em8?oc=5",
-          "pubDate": "2026-12-26T00:09:01+00:00",
+          "title": "新千歳空港150便超欠航 約3900人空港で一夜 大雪が帰省直撃 道路ではスリップ続出（テレビ朝日系（ANN）） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNTJvcUFxbWpLN3VEbUk2bkkzLTFma2JBdWJKNFFHeXVyM0xjT0dnamhNcGdTcmRueEJGRkJCUm5SR3Bpd0RLWEJKVnFjbXRWY0RUeVM3SWdKV0o4NzcyWGd1blNvaGlreGxtdUttSVloUzMwYlJHMV82eVhWTW1mTVJ0a3Z2aVRK?oc=5",
+          "pubDate": "2026-12-28T06:21:16+00:00",
           "categories": []
         },
         {
@@ -1355,45 +1193,9 @@
           "categories": []
         },
         {
-          "title": "【2026年最新】新千歳空港で買うべき人気スイーツ店７選 空港限定や行列必至の名店も - domingo.ne.jp",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15RV94X0tLb3NzT2p2UEE3WnIwc18tRlBRT2tjeGtkN3h4OWhiNVpPa0UxVjZYaWZIUVJYQWpFOHJXN1M4emk5R1RUdw?oc=5",
-          "pubDate": "2026-12-13T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "新千歳空港の駐車場、1月3日までは多客期の料金。丸4日停めるとA・B駐車場は「1万8000円」、C駐車場は割引後9000円 - LIMO | くらしとお金の経済メディア",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44T0N5VGtNeU9GY3ZYN1k3YVRTOHFjbzJHM0tyVnE2UWp0dWNDOTdzNUxjSlNZUUdkc1FSY3RqUnZBdDBzNlBmNjA0YnE?oc=5",
-          "pubDate": "2026-12-26T11:03:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "12月26日の大雪で新千歳空港は162便が欠航。航空券の払い戻しを受けるために必要な手続きは？ホテル代や空港までの交通費はどうなる？カードの保険で補償される？ - LIMO | くらしとお金の経済メディア",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FbkFVN2pyMGZJWnZNOWZ5RjVROGlpUHpDUGtQbmF5VEFLdklzWDAxNjM5NjdsZ0RCSjJUQktTenZZQmJNSmRKbmc1Vng?oc=5",
-          "pubDate": "2026-12-28T22:48:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "帰省ラッシュ直撃の大雪 新千歳空港で3900人が一夜明かす (2026年12月28日掲載) - ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlelJRTGkyMUhrNUNBSVdCZVhZUVhpajhLRmFiUmh3Mjk5N1YwLTJkRG45eExWdnBkaFdlYUR3V0c5TTNCQTdZWlBlMlFBdHU5T1FidlBNc3VETnNDS2c?oc=5",
-          "pubDate": "2026-12-27T23:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "「並ぶ手間が省ける」羽田空港でJRの「新千歳空港から札幌駅までのきっぷ」が購入可能に 利用は16日から - HTB 北海道テレビ",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wZUJVTnBndjIyWUJDYXRQdnhRem03MmRQeVpkMmphdjN1UERCZ2I3amowMldwYk5vUk9jbFFiaGlOaHdLeDEteEpabmIwU0FTRldxVjU0YVdzdw?oc=5",
-          "pubDate": "2026-12-15T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "大雪の新千歳空港 3900人が一夜 162便欠航でビル開放 (2026年12月27日掲載) - ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93UE15czhvQmxDTHlsdmZlRzlyTHF1eW5ab1J6aTZiY3l1TmtqOWpxdzFvOEM0SFlZSzBYNlhvQlFNa0tlR0Z4QjBTbmF0YlFhTlQwVWdMLU1rZnlrU2c?oc=5",
-          "pubDate": "2026-12-27T09:52:04+00:00",
-          "categories": []
-        },
-        {
-          "title": "【道内で今季一番厳しい冷え込み】陸別町で氷点下32.1℃「耳がピリピリする」12月の過去最低を更新―新千歳空港の大雪による混雑解消…JRは小樽－長万部間除き運行再開〈北海道〉 - UHB 北海道文化放送",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kb1hoZGNhWGU1VmxfYkx2YV9MY1RBa3F5eG9GalRxNWlLVlUzazc1T1JDZTE4MXVvTjZsd0hwWXRYME0tSHU5M0FkcEc3LXI1LWlSdnptNA?oc=5",
-          "pubDate": "2026-12-27T09:38:41+00:00",
+          "title": "大雪、帰省ラッシュ直撃 新千歳空港、到着便受け入れを一時停止 (毎日新聞) - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVmVkVU14dDF0WHRCcUNMY05DMDEzS0RiTkowX3VYY29JVWI3SktQODdYVFBMVDhWWkVqYkFEeXZieHVlWDA0aWVWQi1NOFdWRUl3YkZ1T2o3ZUdWOG02cEVQVWZJTlNhejdfdzVlTnpNcWZfM1hrRUNCLVg4QXk3NUJHZFFFLUFCSEtPVmx3?oc=5",
+          "pubDate": "2026-12-26T13:52:45+00:00",
           "categories": []
         },
         {
@@ -1403,9 +1205,99 @@
           "categories": []
         },
         {
-          "title": "北海道：暴風雪が帰省ラッシュを直撃…新千歳空港の到着便制限、ＪＲ運休で滞留防止策：地域ニュース - 読売新聞",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SdmUwa29acFY2VWxuV05NUEVfWDBXZWdjV1FKSXFTcWdfdHNmdGc3UU9meGNZMUpVLVlxQWQ0QmxtOWN0cGx1SzZhY0ZFZzRGRHdMZmNNNUZuVnZzYTJmbFFkT3MzOGxTUXpjWkQ3RDJ5UllM?oc=5",
-          "pubDate": "2026-12-26T20:00:00+00:00",
+          "title": "大雪で新千歳空港足止め、到着便4時間受け入れ停止 JR運休相次ぎ滞留対策 - サンスポ",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaVFktbzduWm9lVFEzQkNadjh1QWtXWWtZcXF6b2wtOHFwTUdyalVnblE3ekxJOVJSNHp6bXJNa2JzZ1RvSWlYMXpFdTAyN2pkejAwOWFSQVlHZzhNMnlUUEc5X1E2eHZGRTBSazA2S1Rqc0VSNVE?oc=5",
+          "pubDate": "2026-12-26T10:35:16+00:00",
+          "categories": []
+        },
+        {
+          "title": "【気象予報士解説】\"空港パンク\" 年末の帰省ラッシュ直撃 新千歳空港で欠航相次ぐ 年末年始の北海道の大雪の見通しは？ - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5haWQtT0RpbkE0WVdsanVsWEZYZDdiNEdCMmx6c0VSRzB6TV95eDI1b2dFOEcxQTgtTVZFRmcxWXZSTzhER2pSREQ3UDc2WXE1LWUxa3djVQ?oc=5",
+          "pubDate": "2026-12-26T13:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港で３９００人が一夜 - 中国新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWckdrN0VOdjlQV0JxR01jdnFscVR2Z2ZxSXZzSURrb3pGeG5hb3NRbzRhNkRYWVNhTmZFLUNIVWlyMjE5SktsTTJFTERFZkpyR1ZQRlZfTTVSQQ?oc=5",
+          "pubDate": "2026-12-27T09:52:04+00:00",
+          "categories": []
+        },
+        {
+          "title": "年末大雪で帰省混乱 約4千人が空港一夜 3歳死亡で保護者会 “特別豪雪”粥と焼酎（テレビ朝日系（ANN）） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MaFRKRkF5NHhMMk1BUnYxa2g1MmJ2dFBLMGRrY2NxeEJxdkEtcVZSZlBGclRfWXRiN3dBTlFNUVRCbTlzZVRlQlFXLU9WeDhlOFR5MWtJVkFaLTU4WVJGdDQ3TDVEYjFoUWF2dWtBbGRCcGNQVlRlalpVdG0za2c?oc=5",
+          "pubDate": "2026-12-27T14:30:10+00:00",
+          "categories": []
+        },
+        {
+          "title": "札幌市内は吹雪や大雪に きのう（26日）新千歳空港発着で80便以上、札幌丘珠空港発着は全便が欠航 JRは特急など約500本運休 札幌駅には人があふれる（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wLW1mRDh4ekhpdThTeXFlR05SM0hicjlxa1U1d0FxZE1hUUVqUm9UM3A3eko3c01zQ2FmYzVvSEtZR0k4alRzV0xNSGJfaExVbnhYN3BYc0hDRWYySUtqZVlJMWdwVXh1czRUbDBSeVFwa0Y0Y1Z1VUR1RjlzZjA?oc=5",
+          "pubDate": "2026-12-26T17:13:04+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港から北海道・日高エリアへ！ 完全予約制の乗合便「ナナパカ号」が期間限定で運行中 - Newscast.jp",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXVmVva0JlNF9Kd0I4LTdoNGhYdTFJRWRELUhZRWhibFJmVUJDX2loRl9iY1o4ZlRJeldUdTM4bWZXaWFjbzJoLXdDcF9Ga1U?oc=5",
+          "pubDate": "2026-12-25T02:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港の駐車場、1月3日までは多客期の料金。丸4日停めるとA・B駐車場は「1万8000円」、C駐車場は割引後9000円 - LIMO | くらしとお金の経済メディア",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44T0N5VGtNeU9GY3ZYN1k3YVRTOHFjbzJHM0tyVnE2UWp0dWNDOTdzNUxjSlNZUUdkc1FSY3RqUnZBdDBzNlBmNjA0YnE?oc=5",
+          "pubDate": "2026-12-26T11:03:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "駐機中作業を可視化 新千歳空港にＡＩシステム - 十勝毎日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jSi1jLVdGdlJkVnQtcHpwOEUyelJ5SV83Z3JuQjVOMWEwWl9ueldFRW02ZFFuY0FYSlpMa3hqOFpLU2dRVWVoWVNtbEF5V2lMVkJLcFNuNHEzcUczMXJ2MFNjR2M?oc=5",
+          "pubDate": "2026-12-27T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港に着陸したソウル発イースター航空の機内 鞄の中のモバイルバッテリーから火 ケガ人はなし - HTB 北海道テレビ",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVTNxQlBzaHdoVjF5TU8xeTFXV3BrM1FoVXlyWUZ3a2pOTElOUUkzMHJPSlFqRjJJRDhZckhtM1gxTWpVa2VSbXNid1V0ODQ2azU2NXNVWjNZUQ?oc=5",
+          "pubDate": "2026-12-20T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港で到着機の受け入れ一部制限 大雪受けJRから要請 交通機関運休相次ぐ 北海道 (STVニュース北海道) - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObENZelE4ay1pcUJDZGtDY2xycmwwc2ptdHlvZVNkNF9GYTVQTTUtZEFueGhQWkJlQm13dThBc0lERU9NRHVDX0VrSFdNNlJvTWdpelB0TkZkbDlQdFM1Q2t4VzRreGRfOGxuc3lla1hpSFVTdVpzcTdfYWNRYnNiQjZ3UTdZZlU2Qm9MdFNR?oc=5",
+          "pubDate": "2026-12-26T09:34:02+00:00",
+          "categories": []
+        },
+        {
+          "title": "今季最強寒波で帰省ラッシュに甚大影響 空港で混乱、“動けない車”続出（テレビ朝日系（ANN）） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRm55Tm16Ym1xdmVvcWhsTVlKUXJQblhkbk05OWpFQjMxZGFXa1V5OFdudHdBSWhyaVY0T2tLaW9CMGoydnNDLVVPWEc4N1ViTUY4R25paVRYMjB4RGpmZzhXWi1pMTNlbzd1cnpDSzR6OTlaWkxxNzNLRjMzaVk?oc=5",
+          "pubDate": "2026-12-26T15:54:16+00:00",
+          "categories": []
+        },
+        {
+          "title": "ＪＲ苫小牧駅－新千歳空港急行バス 市の実証運行5日から - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DQjVNNjZUbUpQR1NJaVlrVlhMbTc2dl9rSllPbHdidUpXN0xTSUU1ZzRXS2hTYjlkeU9UYlR4TWFFMmFicXZVaTFDcEs0ZlpzaFlkTDhlak1mUQ?oc=5",
+          "pubDate": "2026-12-29T20:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港で「白い恋人」50周年イベント フォトスポットや抽選会も（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiZ05JRUNYSkVKN2RUR2JIaFZYTlZYZlJQRWptZnhScXFfenplRDdVN1NjRXpyWmV3bkVYM3lvWVpuX2pidUdBUk0zdHhiVTN4UW53aDJvTWZIamdDN0dsSm1DQTFDb19uc3EydlBnTndITnhTLVUyZlNGRVhvU2M?oc=5",
+          "pubDate": "2026-12-25T09:30:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "チェックインシステムのトラブルで新千歳空港でも欠航や遅れ、日本航空の羽田行きなど12便が欠航し、全日空にも影響…午後3時半すぎに復旧、10日は通常通りの運航になる見通し - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYVBMaHo3a2pNREZtNEpZNERqemRQWHV6T05KNFl2RzM2dUJETUxCcnUweVpMZE12YXdWVUNuREo5ZG9OLVZZUzFiOXVQeHQ1T1RPeGwxcGgweDNHUEFJYmt1amRiY29MV1ZaZy1PMFhvTWtoNzEydWhfaUlDQlU?oc=5",
+          "pubDate": "2026-12-10T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "札幌市内は吹雪や大雪に きのう（26日）新千歳空港発着で80便以上、札幌丘珠空港発着は全便が欠航 JRは特急など約500本運休 札幌駅には人があふれる - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLNlVvUTY0Zmd3MWxiWS1XWmFZLXE0eEZNbXNzbldZVHA4ZmdxdVoxWjRWS0lOQUFOWlFKWTFEUkJaUVB0YldzSlE2eU53VWF6alI5blRPaw?oc=5",
+          "pubDate": "2026-12-26T17:16:20+00:00",
+          "categories": []
+        },
+        {
+          "title": "出雲空港、新千歳空港に大雪 影響で静岡空港から発着するFDAの便が欠航に (静岡朝日テレビ) - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaXowbndicWE5YkJGVzY4Ql92Q3BUVFVuQzNZQjhkYVdQTHBySFJuTzVHWTV5QW9JZ1lxRzI3UTNMLS1CUUtZRDFtZGRpRXl6LURQcFl4OHhxNEpfRTMwdTVETzdTQno3MEM4UnFLSDFvMG0xbnpEWWpBc205M0I3NXI1S0NqdFZfU1F6Yzhn?oc=5",
+          "pubDate": "2026-12-26T05:17:44+00:00",
           "categories": []
         },
         {
@@ -1413,13 +1305,121 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGSUZtdTNpU2laTFp5c3dCalNzLWpyV09vaHRBUzVwQURDS085Zlo0NjdBNjlWSFpjejBPM0FZRE91T3pyV2J1TUhxY2s4ZHo0SUozeDRqWVA0UGpOSjRj?oc=5",
           "pubDate": "2026-12-27T02:55:00+00:00",
           "categories": []
+        },
+        {
+          "title": "12月26日の大雪で新千歳空港は162便が欠航。航空券の払い戻しを受けるために必要な手続きは？ホテル代や空港までの交通費はどうなる？カードの保険で補償される？ - LIMO | くらしとお金の経済メディア",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FbkFVN2pyMGZJWnZNOWZ5RjVROGlpUHpDUGtQbmF5VEFLdklzWDAxNjM5NjdsZ0RCSjJUQktTenZZQmJNSmRKbmc1Vng?oc=5",
+          "pubDate": "2026-12-28T22:48:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "プロレス TAKE OFF！ from 新千歳空港 - 新日本プロレス",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xdzRRS3kya05lNWdMbmVHdjlVdldyNUFSTFZVcWpJNXV6U1c5ZTlBSTNFNzZQMFF6WjNGcE1veUJ4dXRlMGc2YTFfQ2hlcG5JMHc?oc=5",
+          "pubDate": "2026-09-18T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【2026年最新】新千歳空港で買うべき人気スイーツ店７選 空港限定や行列必至の名店も - domingo.ne.jp",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15RV94X0tLb3NzT2p2UEE3WnIwc18tRlBRT2tjeGtkN3h4OWhiNVpPa0UxVjZYaWZIUVJYQWpFOHJXN1M4emk5R1RUdw?oc=5",
+          "pubDate": "2026-12-13T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "帰省ラッシュ直撃の大雪 新千歳空港で3900人が一夜明かす (2026年12月28日掲載) - ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlelJRTGkyMUhrNUNBSVdCZVhZUVhpajhLRmFiUmh3Mjk5N1YwLTJkRG45eExWdnBkaFdlYUR3V0c5TTNCQTdZWlBlMlFBdHU5T1FidlBNc3VETnNDS2c?oc=5",
+          "pubDate": "2026-12-27T23:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港温泉で朝まで過ごすには｜深夜入口と朝風呂の受付時間 - deeparrival.com",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMMkp5WDBmbnZrbTc2WlVxX20ydFlVb2w3R05NTEZtbDdQQ1NZY3Buem5qTHVWdXZVYmNITUlkdFNsS1U1RDBQRDhHNU90akRKLU95SzNqRXEwZw?oc=5",
+          "pubDate": "2026-12-30T00:58:30+00:00",
+          "categories": []
+        },
+        {
+          "title": "北海道：暴風雪が帰省ラッシュを直撃…新千歳空港の到着便制限、ＪＲ運休で滞留防止策：地域ニュース - 読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SdmUwa29acFY2VWxuV05NUEVfWDBXZWdjV1FKSXFTcWdfdHNmdGc3UU9meGNZMUpVLVlxQWQ0QmxtOWN0cGx1SzZhY0ZFZzRGRHdMZmNNNUZuVnZzYTJmbFFkT3MzOGxTUXpjWkQ3RDJ5UllM?oc=5",
+          "pubDate": "2026-12-26T20:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "「並ぶ手間が省ける」羽田空港でJRの「新千歳空港から札幌駅までのきっぷ」が購入可能に 利用は16日から - HTB 北海道テレビ",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wZUJVTnBndjIyWUJDYXRQdnhRem03MmRQeVpkMmphdjN1UERCZ2I3amowMldwYk5vUk9jbFFiaGlOaHdLeDEteEpabmIwU0FTRldxVjU0YVdzdw?oc=5",
+          "pubDate": "2026-12-15T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【速報】札幌－新千歳空港間の連絡バスが始発から運休 高速道路が通行止め 再開は未定 北海道 - 日テレNEWS NNN",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDM5ODBvdkNfbE9DTW9sek11T1hBbFNPNm52NVh5Q0RnZm9FU2JHREVrSkd5SUR3OXhKYURiRnB6UC1mWWtkQTR4VHVsUnp3eVhqVDRJenRZY0JROWFMd1ZqdWNlQmVnTUQ3cHhuTXRwSUFHMjR2NG1zR0ktN1Z5V2hheGZ0em8?oc=5",
+          "pubDate": "2026-12-26T00:09:01+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港で３９００人が一夜 大雪で交通機関乱れ - 琉球新報デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qUXpNS2pkTVRFRGtRUmFaRWJFNndoZFNaNFN5NU5fNUVic2E5UGNPR2pUOGRTa3VVd0l3R0dpWS1wZWxlZGU4VjJOejRGcG0xMENka0gzNV90UGV4?oc=5",
+          "pubDate": "2026-12-27T09:52:03+00:00",
+          "categories": []
+        },
+        {
+          "title": "「規模、技量は世界トップクラス」 新千歳空港除雪隊が訓練を公開 [北海道] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zTGJnUWNrSEl5TVpKUnFxVWI1SjZzRTlFU01lZ2dHSXZOYUVJWTV2UFN1THpNaUlDQ1NuVGdFTVBVdzRGRE5NR04zTjVRMXc4WFNOT2NVX0w4aS1IUlNVdVZ6U0w4MkU?oc=5",
+          "pubDate": "2026-11-24T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【新千歳空港】「ブルーポンド」が北海道本舗総合土産店内に常設展開！限定商品も登場で“北海道土産の新定番”へ - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xcXNBNUFRWGFCQW1McEJBV3oxNGJhN00tdmtsektxWk1WS0xJdWdGUGlndTJoREJyZXBTNWVkdllXUjhhdHNod29JVEJkV2t4YVNDbnp5by13QUZ4Wjdlc1VoV2lRakxKZUlz?oc=5",
+          "pubDate": "2026-12-08T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳、「日本で最も北米に近い国際空港」に…２路線で初の定期直行便が今月就航 - 読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SQmlvd1JFTFc5ZVcyaFVKa095YmE4cnlmMlZSZU95X1JZNzI4ajFzemZTMDRsT3V0U3BHS2o2MjZaeU4tcm4ycTBhaWdKQngxaEM2OWlXcTZVR1dLb3lRdGI0ZXE?oc=5",
+          "pubDate": "2026-12-10T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "北海道：新千歳空港国際線に新ラウンジ開設 空の旅前上質な時間を ：地域ニュース - 読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PSTljaDVqUEM0TVdSRDIzd2VvZ29mcTlQYmJyNTFRNC1pQ041Z0FhOW9McTBYdkUzZ3RMbjcxNmY3LUZYQWNSSEliMDYzNnVzY0IwQ3NVZDNoNmhBcGE1Z2JtRmtJRWUzcFBFX3p4c2lTT1ow?oc=5",
+          "pubDate": "2026-12-11T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【史上初の”北米直行便”で八木キャスターがサンフランシスコへ】新千歳から「片道約9時間5分」は日本最短…現地空港のCEOは「道民がカリフォルニアを発見するきっかけに」〈北海道〉 - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvVGUwbnBNWENlWW8yeTY2NU1CMTliQnZua0JyLXI3aGhZQVh2Z290VHZzaUg1Y2YwOWRHb1ZaeEZyLU5uazA3dmlVUUtkVG41dk0xclNYUXNVOFU3dURWLTFhc1pxSnRjbGNyVUlGX19xU2VQV1dSOExEUU14aEU?oc=5",
+          "pubDate": "2026-12-14T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港節目の日 初飛来から100年、さらなる飛躍誓って式典 [北海道] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vUnlLOWtJMjRrOWtaUDZmUXBMXzNQQlNzQnFyQlhISGlhX1I2dlNIU00ycXhsdjJBZFZ0QV9ta2hRMGh1ekc4Z0RjQ29tQl9uZ21MaUVBdXY0cm8tQjhPLWZSakwwaGM?oc=5",
+          "pubDate": "2026-10-23T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "新千歳空港にオープン『プラザ・プレミアム・ラウンジ』ワインやスープカレーなど“北海道の食”堪能！新千歳～北米路線も就航！ - SASARU",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XY1FtN1BoZ2ZQamNMWWcxQVNtSHdrcGxZSjdjOXFqVG5lT1VEUGxPYlpObm5QTkhOdVNBNzV3azJoeW5EZV9NakVYTld5UjE5WmN6UWlKNW4yTDU1SFIw?oc=5",
+          "pubDate": "2026-12-22T20:02:07+00:00",
+          "categories": []
+        },
+        {
+          "title": "大雪などによる新千歳空港の滞留者を防ぐため関係機関が会議 - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTkI4VmV1RF9VcDMwcVFVSVl6YzJCMHJZTHZVT21KZks5ekwwWHU0TkQ5dzNKa1pkU0ItZm50YnFfUG1WdGo4V2NlSHhiQnk5OV9HbnFxdlJob1UyZXZR?oc=5",
+          "pubDate": "2026-12-10T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "カナダからの直行便、新千歳へ 折り返し便の副操縦士は日本出身 [北海道] - 朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0S0l0OWQ2NW8zRHdHR3Fhd1BYZnpmNnFYVVhkWDAyNFowVFlTTVkyZXF5b1RfQ190QUlBVGpKN0NOOTQzLTA3eXg4WkxPcnJlQWRIMzFlUUdBMjVXb0JPWTM2LVlyRW8?oc=5",
+          "pubDate": "2026-12-22T05:00:00+00:00",
+          "categories": []
         }
       ]
     },
     "https://sapporo.keizai.biz/rss.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
           "title": "サッポロビール園「ポプラ館」が改装オープンへ 大型カウンターを新設",
@@ -1515,9 +1515,20 @@
     },
     "https://tomakomai.goguynet.jp/feed/": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
+        {
+          "title": "【苫小牧市】12月26日にイオンモール苫小牧にオープンした「福恩麻辣湯」へ行ってみました！50種類の食材から自分好みの一杯を。",
+          "link": "https://tomakomai.goguynet.jp/2026/12/30/marratan-aeon-2/",
+          "pubDate": "2026-12-30T10:25:44+00:00",
+          "categories": [
+            "お店みちゃお",
+            "イオンモール苫小牧",
+            "オープン",
+            "福恩麻辣湯"
+          ]
+        },
         {
           "title": "【苫小牧市】お正月にピカチュウがやってくる！1月3日にnepiaアイスアリーナで30周年記念イベント開催！本郷理華さんも登場。",
           "link": "https://tomakomai.goguynet.jp/2026/12/29/nepia-pikachu/",
@@ -1615,24 +1626,14 @@
             "矢代町",
             "開院"
           ]
-        },
-        {
-          "title": "【苫小牧市】イオン苫小牧店は年末年始の営業時間に変更あり！1月8日から「新春 全国うまいもの市」も開催",
-          "link": "https://tomakomai.goguynet.jp/2026/12/20/aeon-eigyo/",
-          "pubDate": "2026-12-19T21:58:12+00:00",
-          "categories": [
-            "話題",
-            "イオン",
-            "営業時間",
-            "柳町"
-          ]
         }
       ]
     },
     "https://hre-net.com/feed/": {
-      "status": "ok",
+      "status": "error",
       "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
+      "error": "timeout",
       "items": [
         {
           "title": "「ハピピランド苫小牧店」出店延期いつまで、オープン越年が確実に",
@@ -1718,219 +1719,221 @@
     },
     "https://biratori-shokokai.com/feed": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
-          "title": "年末年始執務体制について",
-          "link": "https://biratori-shokokai.com/archives/2599",
-          "pubDate": "2026-12-30T00:04:15+00:00",
-          "categories": [
-            "お知らせ"
-          ]
+          "title": "平取町商工会 - 平取町商工会",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wN3R1eHFTU0ZlLUxkTWpjUV90a2IyM2FLMlVUamg5U2w0dVRMdjV6dzA0RGVwMW9KdkM3LXJ5YWVmNzNNUWg3WlJuZmx6bEtlc2E0RjZaeFhTZkoxa3JRcA?oc=5",
+          "pubDate": "2026-12-04T09:25:05+00:00",
+          "categories": []
         },
         {
-          "title": "ニシパの恋人ランチ2026冬スタート",
-          "link": "https://biratori-shokokai.com/archives/2594",
-          "pubDate": "2026-12-17T00:47:35+00:00",
-          "categories": [
-            "お知らせ"
-          ]
+          "title": "平取町商工会 - 平取町商工会",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ybkt1dGVtOEpENnlZdXA1dVRKVC1MSDZFNXhVMEFYSXZ5ekxBbzJ1MlE3UnA0QjBiT1AzYTlkOWRFUXJaVjc3MkppQ1pfbENPcDF5ejJn?oc=5",
+          "pubDate": "2026-12-17T02:02:46+00:00",
+          "categories": []
         },
         {
-          "title": "地元購買年末感謝祭「びらとり宝くじ」スタート",
-          "link": "https://biratori-shokokai.com/archives/2587",
-          "pubDate": "2026-11-30T06:11:06+00:00",
-          "categories": [
-            "お知らせ"
-          ]
+          "title": "平取町商工会 - 平取町商工会",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RS0lMaEdwRm9HdEg4NDhMRFRDNWlKVTBKWVFiajBITTZkVG9rcGZQUmg0aWtxd01wS0ItdjktYVlGbW9zcDNud2N0MzFkc2pqblNGeWR3?oc=5",
+          "pubDate": "2026-11-30T21:12:13+00:00",
+          "categories": []
         },
         {
-          "title": "「事業承継個別相談会」の開催について",
-          "link": "https://biratori-shokokai.com/archives/2582",
-          "pubDate": "2026-11-04T00:08:24+00:00",
-          "categories": [
-            "お知らせ"
-          ]
+          "title": "平取町商工会 - 平取町商工会",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tY1ZNOFJFWWZFNkRsVlFKbDJNcmpISzFFYXJqOWhJVTRoNmhhNDh0NFpyaFVDWUc3dGZfRDc5VzFPUXZwSWl2LVJQR2oyNzJLYzAtTHVn?oc=5",
+          "pubDate": "2026-10-27T15:58:50+00:00",
+          "categories": []
         },
         {
-          "title": "2026年度 第2四半期・中小企業景況調査報告について",
-          "link": "https://biratori-shokokai.com/archives/2573",
-          "pubDate": "2026-10-25T23:39:10+00:00",
-          "categories": [
-            "お知らせ"
-          ]
+          "title": "平取町商工会 - 平取町商工会",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03cHNuc19WY0JSVlV5UGd6WWVUQzZ4SE8wb2hNSXZ0eWRkb3ltcDk2ekVZeW5qLVl3X1E3Nloxb1RDeUxXU3ktcDZPMUpBZXNCWXV6eFVn?oc=5",
+          "pubDate": "2026-10-15T17:31:17+00:00",
+          "categories": []
         },
         {
-          "title": "「創業セミナー」の開催について",
-          "link": "https://biratori-shokokai.com/archives/2565",
-          "pubDate": "2026-10-15T04:55:42+00:00",
-          "categories": [
-            "お知らせ"
-          ]
+          "title": "平取町商工会 - 平取町商工会",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14bW1fN0VReHJ3RjNoRUFQZmMwZXBxRlIxdG0wUm02TVN6elE1eHVrS2N0dkFzRGRUUmNsbjMxcno3ZDNVc0ZyYVJpQjBrSUFyWTBLclhR?oc=5",
+          "pubDate": "2026-11-04T15:24:06+00:00",
+          "categories": []
         },
         {
-          "title": "黒豚どんぶりランチフェア（びらとり地産地消の会）の実施について",
-          "link": "https://biratori-shokokai.com/archives/2562",
-          "pubDate": "2026-10-13T03:19:07+00:00",
-          "categories": [
-            "お知らせ"
-          ]
+          "title": "平取町商工会 - 平取町商工会",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QRVJ1QmZORWM4dkFsTS1oNkotRDdxNER6aElpS0xUQzBnR0tvSkxoS3loVnI5Q3hubG9abm4wNWxlcUdhSy1NYnFua0oxTjdDeV9USi1R?oc=5",
+          "pubDate": "2026-10-13T04:09:20+00:00",
+          "categories": []
         },
         {
-          "title": "「RESAS」による地域経済分析データの情報提供について",
-          "link": "https://biratori-shokokai.com/archives/2552",
-          "pubDate": "2026-08-20T04:02:38+00:00",
-          "categories": [
-            "お知らせ"
-          ]
-        },
-        {
-          "title": "中小企業景況調査報告書（2026年度第1四半期）の情報提供について",
-          "link": "https://biratori-shokokai.com/archives/2549",
-          "pubDate": "2026-07-23T06:48:16+00:00",
-          "categories": [
-            "お知らせ"
-          ]
-        },
-        {
-          "title": "融資相談会（１日公庫）の開催について",
-          "link": "https://biratori-shokokai.com/archives/2546",
-          "pubDate": "2026-07-23T06:19:42+00:00",
-          "categories": [
-            "お知らせ"
-          ]
+          "title": "総額120万円相当、ド−ンとプレゼント！ - 平取町商工会",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbDdrVjZNVjNpeGl3WG5HTGJYTDF2U2R4S0xjckZpSjNvR3FRZWFucWhfbGNCWHNXVGdDWXFHNFBmNU9tNjYzeGYwaUluc2NSWXFKWm1IR3oxTjNmVEJEQ05oS01NanhicHhROVd1QmhxTjI1em5FTENINlZQQTQweWJOQ2dRTjVxb3hvLWtmNnAxalp1TFdzYg?oc=5",
+          "pubDate": "2026-11-30T23:39:30+00:00",
+          "categories": []
         }
-      ]
+      ],
+      "fallback": true,
+      "source": "biratori-shokokai.com（Googleニュース経由・直近90日）",
+      "sourceUrl": "https://news.google.com/rss/search?q=site%3Abiratori-shokokai.com&hl=ja&gl=JP&ceid=JP%3Aja",
+      "primaryError": "timeout"
     },
     "https://www.hi-mag.jp/feed/": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
-          "title": "日高食いだおれ〜日高町編〜⑬いずみ食堂",
-          "link": "https://www.hi-mag.jp/articles/10819/?utm_source=rss&utm_medium=rss&utm_campaign=%25e6%2597%25a5%25e9%25ab%2598%25e9%25a3%259f%25e3%2581%2584%25e3%2581%25a0%25e3%2581%258a%25e3%2582%258c%25e3%2580%259c%25e6%2597%25a5%25e9%25ab%2598%25e7%2594%25ba%25e7%25b7%25a8%25e3%2580%259c%25e2%2591%25ac%25e3%2581%2584%25e3%2581%259a%25e3%2581%25bf%25e9%25a3%259f%25e5%25a0%2582",
-          "pubDate": "2026-12-30T08:00:00+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "もぐもぐ探検隊",
-            "日高くいだおれ",
-            "日高町",
-            "＃日高町"
-          ]
+          "title": "第三回道産詩賞 公募開始。詩で飯が食える！｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tME5UUXVxZ2x6MDI0WUZ2anJ1OWpzS3MwTDlBU1k2UGlreC1TSW5VTE4tOElzbzFlUjRMb3lpSENocHl6ZGtOOGJkMF9WQQ?oc=5",
+          "pubDate": "2026-12-21T08:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "ヒダカミビール「Mark 7」",
-          "link": "https://www.hi-mag.jp/articles/10741/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%2592%25e3%2583%2580%25e3%2582%25ab%25e3%2583%259f%25e3%2583%2593%25e3%2583%25bc%25e3%2583%25ab%25e3%2580%258cmark-7%25e3%2580%258d",
-          "pubDate": "2026-12-30T05:14:30+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "クラフトビール",
-            "ヒダカミビール",
-            "ビール"
-          ]
+          "title": "いま、日高にいます（96）｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2dzBNQnhrbGZ5b3p2MVBDWTV3RzIyM1hNUFNJX1hPWS04WFl5VlFKNXJJT1NFd2hqVUhFc0lwb25EMnZPcW9sWENKMEp0Zw?oc=5",
+          "pubDate": "2026-12-23T10:08:16+00:00",
+          "categories": []
         },
         {
-          "title": "三角の日高の歩き方⑨船越谷水産",
-          "link": "https://www.hi-mag.jp/articles/10603/?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%2589%25e8%25a7%2592%25e3%2581%25ae%25e6%2597%25a5%25e9%25ab%2598%25e3%2581%25ae%25e6%25ad%25a9%25e3%2581%258d%25e6%2596%25b9%25e2%2591%25a8%25e8%2588%25b9%25e8%25b6%258a%25e8%25b0%25b7%25e6%25b0%25b4%25e7%2594%25a3",
-          "pubDate": "2026-12-29T08:00:00+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "三角の日高の歩き方",
-            "浦河町",
-            "滞在記",
-            "詩"
-          ]
+          "title": "三角の日高の歩き方⑤豊巻マルシェ｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uaU5OR2ZwV2Jld0NRckxGRHJfUGlLT2xDb3ExUDUxdGpyeXZtaG5zbmp4N05NVFpHTDA1WDUzZlpEWnBnZlphREFqd0F3UQ?oc=5",
+          "pubDate": "2026-12-02T08:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "いま、日高にいます（98）",
-          "link": "https://www.hi-mag.jp/articles/10866/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2581%2584%25e3%2581%25be%25e3%2580%2581%25e6%2597%25a5%25e9%25ab%2598%25e3%2581%25ab%25e3%2581%2584%25e3%2581%25be%25e3%2581%2599%25ef%25bc%258898%25ef%25bc%2589",
-          "pubDate": "2026-12-25T09:18:29+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "新冠町",
-            "滞在記",
-            "詩"
-          ]
+          "title": "いま、日高にいます（98）｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zd2xRLW1oZVYwS0FMNl94eFByZm93aDdXaXVFWTJUcUlmNDZRdU5EaUc1T0VKTm5ib18xVnJaTmtnbnR4WE1qb0FhbTE0UQ?oc=5",
+          "pubDate": "2026-12-25T09:22:35+00:00",
+          "categories": []
         },
         {
-          "title": "いま、日高にいます（97）",
-          "link": "https://www.hi-mag.jp/articles/10827/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2581%2584%25e3%2581%25be%25e3%2580%2581%25e6%2597%25a5%25e9%25ab%2598%25e3%2581%25ab%25e3%2581%2584%25e3%2581%25be%25e3%2581%2599%25ef%25bc%258897%25ef%25bc%2589",
-          "pubDate": "2026-12-24T10:06:54+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "新冠町",
-            "滞在記",
-            "詩"
-          ]
+          "title": "三角の日高の歩き方⑦丸善河田食品｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DYmVUdGhnb1pxcEdzeHZ3RWFKSjRjQnBSaGxrR1Y4V3hBaHU3M2g0bV9uWDFjREpzS2h6MF9LSHZZZ3duMzk4U3FvRllvdw?oc=5",
+          "pubDate": "2026-12-17T08:52:28+00:00",
+          "categories": []
         },
         {
-          "title": "思い出は日高に⑮ ツリーを見ると",
-          "link": "https://www.hi-mag.jp/articles/10787/?utm_source=rss&utm_medium=rss&utm_campaign=%25e6%2580%259d%25e3%2581%2584%25e5%2587%25ba%25e3%2581%25af%25e6%2597%25a5%25e9%25ab%2598%25e3%2581%25ab%25e2%2591%25ae-%25e3%2583%2584%25e3%2583%25aa%25e3%2583%25bc%25e3%2582%2592%25e8%25a6%258b%25e3%2582%258b%25e3%2581%25a8",
-          "pubDate": "2026-12-24T08:00:00+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "新ひだか町",
-            "詩",
-            "道産詩",
-            "道産詩賞"
-          ]
+          "title": "いま、日高にいます（70）｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3bzd2UnJ2LWIxTEotQ3hZYzh0S3dfMHRCMlVJd2x4eFVGSXEweENnQzEwekVFSkZHWm9vQVZfdTc4bl9BSGZzdjhjbjc?oc=5",
+          "pubDate": "2026-10-19T07:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "いま、日高にいます（96）",
-          "link": "https://www.hi-mag.jp/articles/10797/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2581%2584%25e3%2581%25be%25e3%2580%2581%25e6%2597%25a5%25e9%25ab%2598%25e3%2581%25ab%25e3%2581%2584%25e3%2581%25be%25e3%2581%2599%25ef%25bc%258896%25ef%25bc%2589",
-          "pubDate": "2026-12-23T09:51:36+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "新冠町",
-            "滞在記",
-            "詩"
-          ]
+          "title": "日高食いだおれ〜日高町編〜⑥中華料理 五行山｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tVTEtNUV3cERnUDNnTnhCdWpNcUhHUXZzT19jWkhoTHlCaHNFQnBJVm8wM0Y3S0pBQkppZHJmWllsNGRrd296cWstSW8?oc=5",
+          "pubDate": "2026-10-21T07:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "三角の日高の歩き方⑧門別競馬場",
-          "link": "https://www.hi-mag.jp/articles/10280/?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%2589%25e8%25a7%2592%25e3%2581%25ae%25e6%2597%25a5%25e9%25ab%2598%25e3%2581%25ae%25e6%25ad%25a9%25e3%2581%258d%25e6%2596%25b9%25e2%2591%25a7%25e9%2596%2580%25e5%2588%25a5%25e7%25ab%25b6%25e9%25a6%25ac%25e5%25a0%25b4",
-          "pubDate": "2026-12-23T08:00:00+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "三角の日高の歩き方",
-            "日高町",
-            "滞在記",
-            "詩",
-            "＃日高町"
-          ]
+          "title": "日高食いだおれ～日高町編～⑦一心 門別店｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HV2tHS3ZSLXg3NHgxRnB2XzVBZFF6WTl3dEQtRUtLMTFGTDlQNWZ4bkVhbE00bzRiUXc0dGxmZy1vN0hsV0tkenNHRDc?oc=5",
+          "pubDate": "2026-10-27T07:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "いま、日高にいます（95）",
-          "link": "https://www.hi-mag.jp/articles/10782/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2581%2584%25e3%2581%25be%25e3%2580%2581%25e6%2597%25a5%25e9%25ab%2598%25e3%2581%25ab%25e3%2581%2584%25e3%2581%25be%25e3%2581%2599%25ef%25bc%258895%25ef%25bc%2589",
-          "pubDate": "2026-12-22T09:21:25+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "新冠町",
-            "滞在記",
-            "詩"
-          ]
+          "title": "日高旅行記4｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuMDVGd1IzWXM5RldKOWJfSGZNQm9IbEtPdVM0aHY1WWplei1LLVJhZGg3Q2J0ZVFhdGFjLU9mRUlhTEg2UjZ4bkFGLWw?oc=5",
+          "pubDate": "2026-10-05T12:15:03+00:00",
+          "categories": []
         },
         {
-          "title": "日高食いだおれ〜日高町編〜⑫ルンビニフードカフェ",
-          "link": "https://www.hi-mag.jp/articles/10678/?utm_source=rss&utm_medium=rss&utm_campaign=%25e6%2597%25a5%25e9%25ab%2598%25e9%25a3%259f%25e3%2581%2584%25e3%2581%25a0%25e3%2581%258a%25e3%2582%258c%25e3%2580%259c%25e6%2597%25a5%25e9%25ab%2598%25e7%2594%25ba%25e7%25b7%25a8%25e3%2580%259c%25e2%2591%25ab%25e3%2583%25ab%25e3%2583%25b3%25e3%2583%2593%25e3%2583%258b%25e3%2583%2595%25e3%2583%25bc%25e3%2583%2589%25e3%2582%25ab",
-          "pubDate": "2026-12-22T08:00:00+00:00",
-          "categories": [
-            "日高のお楽しみ",
-            "もぐもぐ探検隊",
-            "日高くいだおれ",
-            "日高町",
-            "＃日高町"
-          ]
+          "title": "日高食いだおれ〜日高町編〜⑧Cafe 315｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmNF9uQlhfRmJQNTd6OHBmVE5QVmd3OXdub2w5RkNpVTBmQmdEZnBSemRaMHJzbWliSE1BdHA1OVZKbFFNdms5bDBGNjM?oc=5",
+          "pubDate": "2026-10-28T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "市民劇団「ど・こーれ新冠」｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NTXdaYlNza1BuOVJKRkluanhvOEFrRGpKSmY5djBPOTEwdWJ1dEJwZHhWNkxvQXNqYWhSSjhyX0V1cFRxT21pNDVKVE4xZw?oc=5",
+          "pubDate": "2026-11-17T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "いま、日高にいます（90）｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jWGVlMlVtY0NOa1MwMmlUa01ITERBSk1PMG95M3ZqV0NlUVROSXQ3cFlXbVI1a3kwVkdzSzd2VUdld3EwNElrLVFINVZiZw?oc=5",
+          "pubDate": "2026-12-07T08:54:50+00:00",
+          "categories": []
+        },
+        {
+          "title": "木村商店さんの話｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vTHJwM0dZZmZwX3ZNT0VLS3hqUWRQdDhkODV4b3lPOUhOaEZNUHlDdk9ZdVpYTldQU21Uc0ZZdC1NRzYxbFpRbEd1aXI3UQ?oc=5",
+          "pubDate": "2026-12-09T08:44:01+00:00",
+          "categories": []
+        },
+        {
+          "title": "三角の日高の歩き方⑥酪農博物館｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Nd2dLbmhtLVppaVlSUFdTVkx4eGt4NklXVFNnVDBnaUNqMzhITEQ3X0lvdm9MYUtvRW41QmpnTFJ3aG1HdXV1c1lGSTZtdw?oc=5",
+          "pubDate": "2026-12-10T09:10:50+00:00",
+          "categories": []
+        },
+        {
+          "title": "日高食いだおれ〜浦河町編〜㉟バハラット｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50ZnppTm04YUoxaHhrQUhVMDdNNTJMZjA5azVQVFNNNzdpb0trN0xOYlpYWkNOWGJ5SDlzdDJGVEM3dVRyTWFtYmJVbmRQdw?oc=5",
+          "pubDate": "2026-12-08T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "いま、日高にいます（89）｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3YTJGb3hvdkVCZ3NqV2dfUklhdHNVRkFRaWdrNXdlZllJYzRTUnFEV3VHOS16cmFGSGJDTGxfMXpWZVNqVmdsb2x0NUUyZw?oc=5",
+          "pubDate": "2026-12-03T10:15:58+00:00",
+          "categories": []
+        },
+        {
+          "title": "思い出は日高に⑮ ツリーを見ると｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RMW9kT1MyZXlRRUp1MUFTVkV0aDdwODZPY3I3VWRUaTE4WGRXdWdvRXFVd1lUalJ1RFhkdk5FdFRKSjhiM2JMaVhvckxHdw?oc=5",
+          "pubDate": "2026-12-24T08:57:47+00:00",
+          "categories": []
+        },
+        {
+          "title": "三角の日高の歩き方⑧門別競馬場｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Yb09ZV21OaUJBaWh3YlVRRnJQNXVtOU9NNTRkeG1aNEp4b0xUUDlBdnBVR3ZxS2h5NzBNOEhEajBTYXljUW1RbERCYjN5QQ?oc=5",
+          "pubDate": "2026-12-23T09:04:10+00:00",
+          "categories": []
+        },
+        {
+          "title": "日高町｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PbW5ncG1Ib0dfVERraVE4LURiTWhkQzB3d1F5NGNJMmVGa29XTEt6YXF2Q0tva1o2ZjY0NU5YZF9EVkluLTJ1QUV3bW9xUDhOSWFRdlVYQjBIX2lvV3Q5bGYtemk?oc=5",
+          "pubDate": "2026-10-13T05:44:51+00:00",
+          "categories": []
+        },
+        {
+          "title": "日高食いだおれ〜新ひだか町編〜（53）インド料理 オディッシャ｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSlNZYk5WdVl0bExXOFJRZmRwbHNLWDhoSnpmTWNtVFpXd3hDeE1LRjRIYXc4Uy01LUMwZU8tUWNkTHpuRlRfWWIyWEZrdw?oc=5",
+          "pubDate": "2026-12-09T05:47:29+00:00",
+          "categories": []
+        },
+        {
+          "title": "思い出は日高に⑩ 「静内っ子」｜日高エリアのウェブマガジン - hi-mag.jp",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lSS1GMlJmNkZvWGZrcms3dGNFYXkwUF9jbmZ6d1I1Q21GVjlNd3JOX2FQMzNyaGF1MW9VdzRqUkk1NVFWOU1JYU5Ob1U?oc=5",
+          "pubDate": "2026-10-13T07:00:00+00:00",
+          "categories": []
         }
-      ]
+      ],
+      "fallback": true,
+      "source": "hi-mag.jp（Googleニュース経由・直近90日）",
+      "sourceUrl": "https://news.google.com/rss/search?q=site%3Ahi-mag.jp&hl=ja&gl=JP&ceid=JP%3Aja",
+      "primaryError": "timeout"
     },
     "https://hokkaidolikers.com/feed/": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
+        {
+          "title": "所要時間120分が約70分に！乗り換えなしで温泉と港町を結ぶ冬季限定直通バス「かっぱリンク号」が2月限定運行。",
+          "link": "https://hokkaidolikers.com/archives/97899",
+          "pubDate": "2026-12-30T11:00:00+00:00",
+          "categories": [
+            "エリア",
+            "出かける／楽しむ",
+            "学ぶ／知る",
+            "小樽・ニセコ・積丹",
+            "札幌",
+            "定山渓温泉",
+            "小樽",
+            "最新の北海道情報",
+            "観光"
+          ]
+        },
         {
           "title": "【札幌】AOAO SAPPOROで12月30日に「愛の大掃除」！全長7mのサッポロカイギュウ骨格標本のすす払いを一般公開",
           "link": "https://hokkaidolikers.com/archives/98226",
@@ -2046,232 +2049,97 @@
             "最新の北海道情報",
             "道民割"
           ]
-        },
-        {
-          "title": "【釧路市】8月の平均気温20.4℃の涼しさと新設「天然芝クロスカントリーコース」で夏合宿の聖地へ",
-          "link": "https://hokkaidolikers.com/archives/97751",
-          "pubDate": "2026-12-12T11:00:00+00:00",
-          "categories": [
-            "エリア",
-            "学ぶ／知る",
-            "広がる、北海道",
-            "釧路・根室・阿寒・摩周・羅臼",
-            "最新の北海道情報",
-            "釧路"
-          ]
         }
       ]
     },
     "https://meshitabi-hokkaido.com/feed/": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
-          "title": "炭火の香りが堪らない！大きくてジューシーな焼き鳥のお店『恵庭やきとり ぶるちゃん』/恵庭市",
-          "link": "https://meshitabi-hokkaido.com/buruchan/",
-          "pubDate": "2026-12-25T08:00:00+00:00",
-          "categories": [
-            "お弁当・お惣菜",
-            "グルメ",
-            "恵庭市",
-            "焼肉",
-            "道央",
-            "ご当地グルメ",
-            "ドライブ",
-            "ランチ",
-            "北海道",
-            "北海道旅行",
-            "恵庭",
-            "焼き鳥"
-          ]
+          "title": "ちょっと特別な日に食べたい、素材にこだわった絶品釜めしのお店『旬のお料理・釜めし いちえ』/恵庭市 - メシ旅ほっかいどう",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZU1NtMzlIdkNUOGNIMkZpRHB1MnFkQ1J0dnRta01OeDJucHV5ME1VM0lucVF2akpYampOTVZ5NWZEVTlvY09Zd0JydUQ3dw?oc=5",
+          "pubDate": "2026-12-23T08:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "ちょっと特別な日に食べたい、素材にこだわった絶品釜めしのお店『旬のお料理・釜めし いちえ』/恵庭市",
-          "link": "https://meshitabi-hokkaido.com/ichie/",
-          "pubDate": "2026-12-24T23:00:00+00:00",
-          "categories": [
-            "お弁当・お惣菜",
-            "グルメ",
-            "レストラン",
-            "恵庭市",
-            "道央",
-            "食堂",
-            "ご当地グルメ",
-            "ドライブ",
-            "ランチ",
-            "北海道",
-            "北海道旅行",
-            "恵庭",
-            "釜めし",
-            "食べ歩き"
-          ]
-        },
-        {
-          "title": "創業100年を超える恵庭の老舗お蕎麦屋さん『思君楼』/恵庭市",
-          "link": "https://meshitabi-hokkaido.com/shikunrou/",
-          "pubDate": "2026-12-23T23:00:00+00:00",
-          "categories": [
-            "お蕎麦・うどん",
-            "グルメ",
-            "恵庭市",
-            "道央",
-            "ご当地グルメ",
-            "ドライブ",
-            "ランチ",
-            "北海道",
-            "北海道旅行",
-            "恵庭"
-          ]
-        },
-        {
-          "title": "美唄のソウルフード「角屋のやきそば」を堪能『彩食俱楽部 かどや』/美唄市",
-          "link": "https://meshitabi-hokkaido.com/kadoya/",
-          "pubDate": "2026-12-19T08:00:00+00:00",
-          "categories": [
-            "お弁当・お惣菜",
-            "グルメ",
-            "美唄市",
-            "道央",
-            "ご当地グルメ",
-            "ドライブ",
-            "北海道",
-            "北海道旅行",
-            "焼きそば",
-            "美唄"
-          ]
-        },
-        {
-          "title": "日本7大焼き鳥の一つ！美唄ご当地グルメがいただける『やき鳥 たつみ』/美唄市",
-          "link": "https://meshitabi-hokkaido.com/tatsumi/",
+          "title": "日本7大焼き鳥の一つ！美唄ご当地グルメがいただける『やき鳥 たつみ』/美唄市 - メシ旅ほっかいどう",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kbWdIYjIyZDFpSndSbEtYeXZVU2pMSWwtVm90YmsyVGoxNTdtZnAxNmpmMTJmdTNncHRyZEFBTFJwZjE2STZwckVhRUxhajQ2?oc=5",
           "pubDate": "2026-12-18T23:00:00+00:00",
-          "categories": [
-            "お弁当・お惣菜",
-            "グルメ",
-            "レストラン",
-            "美唄市",
-            "道央",
-            "食堂",
-            "ご当地グルメ",
-            "ドライブ",
-            "ランチ",
-            "北海道",
-            "北海道旅行",
-            "焼鳥",
-            "美唄",
-            "食べ歩き"
-          ]
+          "categories": []
         },
         {
-          "title": "自家焙煎珈琲と絶品焼き菓子をいただける癒しのカフェ『焼菓子と珈琲 Tomarigi』/美唄市",
-          "link": "https://meshitabi-hokkaido.com/tomarigi/",
-          "pubDate": "2026-12-18T08:00:00+00:00",
-          "categories": [
-            "グルメ",
-            "デザート",
-            "美唄市",
-            "道央",
-            "ご当地グルメ",
-            "スイーツ",
-            "ドライブ",
-            "北海道",
-            "北海道旅行",
-            "食べ歩き"
-          ]
+          "title": "創業100年を超える恵庭の老舗お蕎麦屋さん『思君楼』/恵庭市 - メシ旅ほっかいどう",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xTThDSjZ6QWZpcGJnbFFMWnRjWTlxMEZoNkh2d1IwY0ZwZkxLNkdXQ3E5TV8ybEhhMUt0Zjg1ajg3dzRITWFtVVlJSG02T015U2NB?oc=5",
+          "pubDate": "2026-12-23T23:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "美唄で食べる！ご当地グルメ「とりめし」と絶品ラーメン『しらかば茶屋』/美唄市",
-          "link": "https://meshitabi-hokkaido.com/shirakabachaya-2/",
-          "pubDate": "2026-12-17T23:00:00+00:00",
-          "categories": [
-            "お弁当・お惣菜",
-            "お蕎麦・うどん",
-            "グルメ",
-            "ラーメン",
-            "レストラン",
-            "美唄市",
-            "道央",
-            "食堂",
-            "ご当地グルメ",
-            "ドライブ",
-            "ランチ",
-            "北海道",
-            "北海道旅行",
-            "美唄",
-            "蕎麦",
-            "食べ歩き"
-          ]
+          "title": "美唄で食べる！ご当地グルメ「とりめし」と絶品ラーメン『しらかば茶屋』/美唄市 - メシ旅ほっかいどう",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NQlM5SDVFZzNqRXliNVNobXBoOUEyTzBkVUEwRG5hZk5zdGlUa2ZKX0QteThlVG8zOWRfZjZ5TEt6Ym1TejBteE1jU1pRSmNTSlE2a1lfVHhuRWpf?oc=5",
+          "pubDate": "2026-12-16T08:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "ちょっと特別な日に食べたい銭函の有名餃子店のお弁当『あおぞら銭函3丁め』/小樽市銭函",
-          "link": "https://meshitabi-hokkaido.com/aozora3choume-2/",
-          "pubDate": "2026-12-12T08:00:00+00:00",
-          "categories": [
-            "お弁当・お惣菜",
-            "グルメ",
-            "小樽市",
-            "道央",
-            "食堂",
-            "ご当地グルメ",
-            "ドライブ",
-            "北海道",
-            "北海道旅行",
-            "小樽",
-            "銭函",
-            "食べ歩き",
-            "餃子"
-          ]
+          "title": "美唄のソウルフード「角屋のやきそば」を堪能『彩食俱楽部 かどや』/美唄市 - メシ旅ほっかいどう",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qcUlSNXpNSVctbVE3bHduOGZvRVRfSmJjSHFGbXJ4QktHczRPYnZjVVR6aFVGcEo2TWc5V2NiQmR1blRlR24xb2ZTREd6MFE?oc=5",
+          "pubDate": "2026-12-19T08:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "可愛くて美味しい！道産生乳100％の生クリームを使用したクレープとミルクレープのお店『ぜにふわぁクレープ』/小樽市銭函",
-          "link": "https://meshitabi-hokkaido.com/zenifuwacrape/",
-          "pubDate": "2026-12-11T23:00:00+00:00",
-          "categories": [
-            "グルメ",
-            "デザート",
-            "小樽市",
-            "道央",
-            "ご当地グルメ",
-            "クレープ",
-            "ドライブ",
-            "ランチ",
-            "北海道",
-            "北海道旅行",
-            "小樽",
-            "銭函",
-            "食べ歩き"
-          ]
+          "title": "炭火の香りが堪らない！大きくてジューシーな焼き鳥のお店『恵庭やきとり ぶるちゃん』/恵庭市 - メシ旅ほっかいどう",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Td2E4d1JCc2NzMlgzZmRUUnlZdklaUE9SV216LW1lODQzT1VVQm1XR0RtS3JrX092UXpybFkzZWxhbUYzbVZ6bzZZUjdSZHJsbUE?oc=5",
+          "pubDate": "2026-12-23T08:00:00+00:00",
+          "categories": []
         },
         {
-          "title": "お好み焼き専門店『銭函かるた』でもちもち太麺の「旨辛ホルモン焼きそば」/小樽市銭函",
-          "link": "https://meshitabi-hokkaido.com/zenibakokaruta/",
-          "pubDate": "2026-12-10T23:00:00+00:00",
-          "categories": [
-            "グルメ",
-            "ファーストフード",
-            "レストラン",
-            "小樽市",
-            "道央",
-            "食堂",
-            "お好み焼き",
-            "ご当地グルメ",
-            "ドライブ",
-            "ランチ",
-            "北海道",
-            "北海道旅行",
-            "小樽",
-            "焼きそば",
-            "銭函",
-            "食べ歩き"
-          ]
+          "title": "仁木町– category – - メシ旅ほっかいどう",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBncE1zdzhNd3U4UEpKSUJYWnNuMzV0dmtXMElwd2ZtcEtsR1VUeklLMnZBSms3bjlWbUwxbllZbHYtSGxtUVB1LTZsYmh6akJzU0ZhdlpVMDh2NUlHZ0tpeExpcnFsdURjUnowdi1pcS05VkQzZHQ4Wi1WdktRTk0?oc=5",
+          "pubDate": "2026-10-22T07:00:00+00:00",
+          "categories": []
         }
-      ]
+      ],
+      "fallback": true,
+      "source": "meshitabi-hokkaido.com（Googleニュース経由・直近90日）",
+      "sourceUrl": "https://news.google.com/rss/search?q=site%3Ameshitabi-hokkaido.com&hl=ja&gl=JP&ceid=JP%3Aja",
+      "primaryError": "timeout"
     },
     "https://gourmet.watch.impress.co.jp/data/rss/1.0/grw/feed.rdf": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
+        {
+          "title": "韓国発ドーナツカフェ「BONTEMPS」神戸に初上陸。華やかなねじりドーナツを毎朝手作り",
+          "link": "https://gourmet.watch.impress.co.jp/docs/news/2168780.html",
+          "pubDate": "2026-12-30T19:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "ウイスキー「シングルモルト余市」がAmazonで送料無料の“6503円”から。抽選なしで買える",
+          "link": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2168752.html",
+          "pubDate": "2026-12-30T15:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "「サッポロ 超・濃いめのオレンジサワー」発売。丸ごとオレンジを搾ったような濃厚な甘みと爽やかな酸味",
+          "link": "https://gourmet.watch.impress.co.jp/docs/news/2166135.html",
+          "pubDate": "2026-12-30T15:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "やよい軒、ソニーのワイヤレスイヤホンや食事券5000円分がSNSで当たるキャンペーンを実施",
+          "link": "https://gourmet.watch.impress.co.jp/docs/news/2168776.html",
+          "pubDate": "2026-12-30T12:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "鳥貴族、キッチンカーが誕生！ 1月5日に初お披露目。名物もも貴族焼や焼鳥丼を販売",
+          "link": "https://gourmet.watch.impress.co.jp/docs/news/2168775.html",
+          "pubDate": "2026-12-30T11:00:00+00:00",
+          "categories": []
+        },
         {
           "title": "ほっともっと、電子マネー1万円分やBRUNOのホットプレートが当たるお年玉キャンペーンを実施",
           "link": "https://gourmet.watch.impress.co.jp/docs/news/2168760.html",
@@ -2421,44 +2289,20 @@
           "link": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2168702.html",
           "pubDate": "2026-12-29T03:00:00+00:00",
           "categories": []
-        },
-        {
-          "title": "サントリー、クラフトジン「ROKU〈六〉」から桜香る「SAKURA BLOOM EDITION」を発売",
-          "link": "https://gourmet.watch.impress.co.jp/docs/news/2167235.html",
-          "pubDate": "2026-12-29T02:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "フジパン、受験応援パッケージの「スナックサンド」発売。お守りになった「んーぱ」の応援で具材も受験も落ちない！",
-          "link": "https://gourmet.watch.impress.co.jp/docs/news/2166920.html",
-          "pubDate": "2026-12-28T22:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "春日井製菓、粒を小さくし2倍量にした「モチラJr. ラムネ味」発売。“もっちり＆ほろ”食感がさらに楽しめる",
-          "link": "https://gourmet.watch.impress.co.jp/docs/news/2166898.html",
-          "pubDate": "2026-12-28T15:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "フジパン「アンパンマンのミニスナック」が袋どめシール付きにリニューアル。新たに鉄分入りのりんご味も",
-          "link": "https://gourmet.watch.impress.co.jp/docs/news/2167077.html",
-          "pubDate": "2026-12-28T09:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "バーミヤン、最大44％オフ！「年末年始おこさまクーポン」8日間限定配信。対象メニュー4品が220円引き",
-          "link": "https://gourmet.watch.impress.co.jp/docs/news/2167962.html",
-          "pubDate": "2026-12-28T08:00:00+00:00",
-          "categories": []
         }
       ]
     },
     "https://hokkaido-nl.jp/index.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
+        {
+          "title": "自由な芸術に触れて 来月２４日 「アール・ブリュットｉｎ苫小牧」",
+          "link": "https://hokkaido-nl.jp/article/45159",
+          "pubDate": "2026-12-30T07:00:00+00:00",
+          "categories": []
+        },
         {
           "title": "糠平湖ワカサギ２日に解禁 低水位で「三の沢」限定【上士幌】",
           "link": "https://hokkaido-nl.jp/article/45158",
@@ -2512,24 +2356,162 @@
           "link": "https://hokkaido-nl.jp/article/45145",
           "pubDate": "2026-12-28T15:00:00+00:00",
           "categories": []
-        },
-        {
-          "title": "帯広かわにし最高位 生産者と「一体感」評価 ＪＡインスタコン動画【十勝】",
-          "link": "https://hokkaido-nl.jp/article/45150",
-          "pubDate": "2026-12-28T15:00:00+00:00",
-          "categories": []
         }
       ]
     },
     "https://www.hokkaido-np.co.jp/output/7/free/index.ad.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
+        {
+          "title": "【独自】立民、知事選で道議4期の松山氏擁立へ 道連調整、鈴木氏と与野党対決",
+          "link": "https://www.hokkaido-np.co.jp/article/1435575/",
+          "pubDate": "2026-12-30T19:00:06+00:00",
+          "categories": [
+            "主要ニュース"
+          ]
+        },
+        {
+          "title": "米ロ首脳、ウクライナ協議 捕虜交換の成果アピール",
+          "link": "https://www.hokkaido-np.co.jp/article/1435591/",
+          "pubDate": "2026-12-30T15:07:42+00:00",
+          "categories": [
+            "全国・海外"
+          ]
+        },
+        {
+          "title": "【更新】札幌・宮の沢で住宅火災 けが人なし 日中も同じ住宅で発生",
+          "link": "https://www.hokkaido-np.co.jp/article/1435588/",
+          "pubDate": "2026-12-30T16:36:15+00:00",
+          "categories": [
+            "北海道新着"
+          ]
+        },
+        {
+          "title": "爆発物装い脅迫か邦人逮捕 香港、地下鉄駅に不審物",
+          "link": "https://www.hokkaido-np.co.jp/article/1435587/",
+          "pubDate": "2026-12-30T14:13:32+00:00",
+          "categories": [
+            "全国・海外"
+          ]
+        },
+        {
+          "title": "レバンガ、ボールデンのブロックで勢い付く（30日）",
+          "link": "https://www.hokkaido-np.co.jp/article/1435582/",
+          "pubDate": "2026-12-30T13:51:54+00:00",
+          "categories": [
+            "川崎博之"
+          ]
+        },
+        {
+          "title": "ばんえい競馬、1日当たり売り上げ初の10億円突破 年末更新は7年連続",
+          "link": "https://www.hokkaido-np.co.jp/article/1435581/",
+          "pubDate": "2026-12-30T13:56:53+00:00",
+          "categories": [
+            "主要ニュース"
+          ]
+        },
+        {
+          "title": "キオクシア筆頭に株価乱高下の1年 27年の予想・リスクは",
+          "link": "https://www.hokkaido-np.co.jp/article/1435580/",
+          "pubDate": "2026-12-30T13:32:54+00:00",
+          "categories": [
+            "主要ニュース"
+          ]
+        },
+        {
+          "title": "札証大納会 年間売買14％減 ライザップ取引低調響く",
+          "link": "https://www.hokkaido-np.co.jp/article/1435579/",
+          "pubDate": "2026-12-30T13:17:33+00:00",
+          "categories": [
+            "市川友香"
+          ]
+        },
+        {
+          "title": "帯広のカプセルトイ専門店運営・トーシン、オリックスが完全子会社化",
+          "link": "https://www.hokkaido-np.co.jp/article/1435577/",
+          "pubDate": "2026-12-30T14:21:43+00:00",
+          "categories": [
+            "中秋良太"
+          ]
+        },
+        {
+          "title": "機長襲撃の副操縦士起訴 UAE検察、イスラエル便",
+          "link": "https://www.hokkaido-np.co.jp/article/1435576/",
+          "pubDate": "2026-12-30T12:43:31+00:00",
+          "categories": [
+            "全国・海外"
+          ]
+        },
+        {
+          "title": "タラソワさん、お別れの会 教え子浅田さんとの写真も",
+          "link": "https://www.hokkaido-np.co.jp/article/1435574/",
+          "pubDate": "2026-12-30T12:25:42+00:00",
+          "categories": [
+            "全国・海外"
+          ]
+        },
+        {
+          "title": "体操・杉野正尭が結婚発表 パリ五輪団体総合金メダル",
+          "link": "https://www.hokkaido-np.co.jp/article/1435572/",
+          "pubDate": "2026-12-30T12:01:42+00:00",
+          "categories": [
+            "全国・海外"
+          ]
+        },
+        {
+          "title": "【Uターンに注意】年始の北海道内「数年に一度の猛吹雪」恐れ 1日から2日",
+          "link": "https://www.hokkaido-np.co.jp/article/1435569/",
+          "pubDate": "2026-12-30T12:01:04+00:00",
+          "categories": [
+            "和泉優大"
+          ]
+        },
+        {
+          "title": "赤い羽根募金、釧路・根室で大幅減 使途不明金発覚響く",
+          "link": "https://www.hokkaido-np.co.jp/article/1435567/",
+          "pubDate": "2026-12-30T11:28:53+00:00",
+          "categories": [
+            "津野慶"
+          ]
+        },
+        {
+          "title": "函館も新年の準備進む 餅作り大詰め 市場も買い物客で盛況",
+          "link": "https://www.hokkaido-np.co.jp/article/1435565/",
+          "pubDate": "2026-12-30T11:05:14+00:00",
+          "categories": [
+            "鈴木理詞"
+          ]
+        },
+        {
+          "title": "＜社説＞回顧2026 外れたたがを締め直す時だ",
+          "link": "https://www.hokkaido-np.co.jp/article/1435497/",
+          "pubDate": "2026-12-30T11:00:03+00:00",
+          "categories": [
+            "オピニオン"
+          ]
+        },
+        {
+          "title": "スパカツ 釧路のソウルフード 湯気の向こうに広がる笑顔",
+          "link": "https://www.hokkaido-np.co.jp/article/1435563/",
+          "pubDate": "2026-12-30T10:41:47+00:00",
+          "categories": [
+            "釧路根室"
+          ]
+        },
+        {
+          "title": "道南いさりび鉄道、倒木で送電線切断し終日運休 31日も一部運休",
+          "link": "https://www.hokkaido-np.co.jp/article/1435559/",
+          "pubDate": "2026-12-30T11:03:04+00:00",
+          "categories": [
+            "主要ニュース"
+          ]
+        },
         {
           "title": "年越し準備ＯＫ？ 室蘭のスーパー、買い物客でにぎわう",
           "link": "https://www.hokkaido-np.co.jp/article/1435555/",
-          "pubDate": "2026-12-30T09:50:06+00:00",
+          "pubDate": "2026-12-30T09:50:24+00:00",
           "categories": [
             "岸歩果"
           ]
@@ -2537,25 +2519,9 @@
         {
           "title": "砂川で年越しそば打ち講座 親子ら52人が新十津川産そば粉で体験",
           "link": "https://www.hokkaido-np.co.jp/article/1435552/",
-          "pubDate": "2026-12-30T09:40:52+00:00",
+          "pubDate": "2026-12-30T09:41:04+00:00",
           "categories": [
             "上村衛"
-          ]
-        },
-        {
-          "title": "岩見沢のスーパー正月準備 物価高でも肉やカニ購入 大雪で早め買いだめ",
-          "link": "https://www.hokkaido-np.co.jp/article/1435549/",
-          "pubDate": "2026-12-30T09:39:13+00:00",
-          "categories": [
-            "山田繁耀"
-          ]
-        },
-        {
-          "title": "トルコ、ロシア製ミサイルを搬出 米国製F35調達に向け第三国へ",
-          "link": "https://www.hokkaido-np.co.jp/article/1435540/",
-          "pubDate": "2026-12-30T09:43:42+00:00",
-          "categories": [
-            "全国・海外"
           ]
         },
         {
@@ -2564,30 +2530,6 @@
           "pubDate": "2026-12-30T09:04:42+00:00",
           "categories": [
             "全国・海外"
-          ]
-        },
-        {
-          "title": "【独自】五輪サーフィン、存続に黄信号 32年競技選定、サメ襲撃懸念も",
-          "link": "https://www.hokkaido-np.co.jp/article/1435536/",
-          "pubDate": "2026-12-30T08:59:23+00:00",
-          "categories": [
-            "全国・海外"
-          ]
-        },
-        {
-          "title": "競輪GP、犬伏湧也が初優勝 トップ9選手の争い、初出場で",
-          "link": "https://www.hokkaido-np.co.jp/article/1435530/",
-          "pubDate": "2026-12-30T09:53:03+00:00",
-          "categories": [
-            "全国・海外"
-          ]
-        },
-        {
-          "title": "幕別清陵高光画部の写真展開幕 忠類ナウマン象記念館 十勝の風景31点",
-          "link": "https://www.hokkaido-np.co.jp/article/1435527/",
-          "pubDate": "2026-12-30T08:34:43+00:00",
-          "categories": [
-            "幸坂浩"
           ]
         },
         {
@@ -2607,94 +2549,6 @@
           ]
         },
         {
-          "title": "根室で震度3 マグニチュード4.1",
-          "link": "https://www.hokkaido-np.co.jp/article/1435517/",
-          "pubDate": "2026-12-30T08:12:33+00:00",
-          "categories": [
-            "北海道新着"
-          ]
-        },
-        {
-          "title": "レバンガ北海道、年内最終戦で快勝 大阪に96ー67",
-          "link": "https://www.hokkaido-np.co.jp/article/1435516/",
-          "pubDate": "2026-12-30T09:20:46+00:00",
-          "categories": [
-            "吉川幹弘"
-          ]
-        },
-        {
-          "title": "ロケット高頻度打ち上げへ 宇宙港の国際協力10港に 十勝・スペースコタン、欧米など",
-          "link": "https://www.hokkaido-np.co.jp/article/1435509/",
-          "pubDate": "2026-12-30T07:00:03+00:00",
-          "categories": [
-            "幸坂浩"
-          ]
-        },
-        {
-          "title": "中国の核弾頭増産ペースが鈍化 米報告書、腐敗摘発に警戒",
-          "link": "https://www.hokkaido-np.co.jp/article/1435513/",
-          "pubDate": "2026-12-30T06:43:52+00:00",
-          "categories": [
-            "全国・海外"
-          ]
-        },
-        {
-          "title": "米、キューバ脅威の証拠手に強弁 国連大使、写真や地図を次々提示",
-          "link": "https://www.hokkaido-np.co.jp/article/1435511/",
-          "pubDate": "2026-12-30T06:35:03+00:00",
-          "categories": [
-            "全国・海外"
-          ]
-        },
-        {
-          "title": "年の瀬の釧路和商市場にぎわう マグロやサーモンが人気",
-          "link": "https://www.hokkaido-np.co.jp/article/1435507/",
-          "pubDate": "2026-12-30T06:13:03+00:00",
-          "categories": [
-            "千鳥綾香"
-          ]
-        },
-        {
-          "title": "OMO7旭川で地元の寒酒飲み比べ 5酒造10種を楽しめるガチャ登場 おつまみガチャも",
-          "link": "https://www.hokkaido-np.co.jp/article/1435504/",
-          "pubDate": "2026-12-30T05:49:23+00:00",
-          "categories": [
-            "足立結"
-          ]
-        },
-        {
-          "title": "道央道で15台絡む多重事故 3人軽傷",
-          "link": "https://www.hokkaido-np.co.jp/article/1435496/",
-          "pubDate": "2026-12-30T06:27:44+00:00",
-          "categories": [
-            "北海道新着"
-          ]
-        },
-        {
-          "title": "【名簿あり】脚本家・倉本聰さん、元北海道知事・堀さんら鬼籍に 26年死去の各界功労者をしのぶ",
-          "link": "https://www.hokkaido-np.co.jp/article/1435492/",
-          "pubDate": "2026-12-30T04:57:00+00:00",
-          "categories": [
-            "北海道新着"
-          ]
-        },
-        {
-          "title": "白老日台親善協会が2027年春から新体制へ 経済交流も視野に活動本格化",
-          "link": "https://www.hokkaido-np.co.jp/article/1435491/",
-          "pubDate": "2026-12-30T04:15:33+00:00",
-          "categories": [
-            "小野聡子"
-          ]
-        },
-        {
-          "title": "松前町中心部の住宅街でクマとみられる2頭目撃",
-          "link": "https://www.hokkaido-np.co.jp/article/1435490/",
-          "pubDate": "2026-12-30T03:54:12+00:00",
-          "categories": [
-            "安藤徹"
-          ]
-        },
-        {
           "title": "小樽に縁の文学者なぜ多い？ 直木賞・芥川賞３人ずつ受賞 ルーツの多様性背景",
           "link": "https://www.hokkaido-np.co.jp/article/1435478/",
           "pubDate": "2026-12-30T01:33:14+00:00",
@@ -2711,22 +2565,6 @@
           ]
         },
         {
-          "title": "居酒屋で心温まる一人飲み 五つの物語 札幌の実在店舗が舞台の漫画出版",
-          "link": "https://www.hokkaido-np.co.jp/article/1435473/",
-          "pubDate": "2026-12-30T01:10:13+00:00",
-          "categories": [
-            "主要ニュース"
-          ]
-        },
-        {
-          "title": "夜景の名所・函館山から消えた長蛇の列 観光公害にAIで挑む 混雑予測が効果",
-          "link": "https://www.hokkaido-np.co.jp/article/1435043/",
-          "pubDate": "2026-12-30T01:00:05+00:00",
-          "categories": [
-            "山岸章利"
-          ]
-        },
-        {
           "title": "三笠ドームに子どもと保護者計175人 岩見沢スターキッズのサッカー交流 15歳以下世界王者の技に歓声",
           "link": "https://www.hokkaido-np.co.jp/article/1435335/",
           "pubDate": "2026-12-29T13:24:07+00:00",
@@ -2735,27 +2573,11 @@
           ]
         },
         {
-          "title": "札幌・中央卸売市場で競り納め 活気に満ちた新年願い三本締め",
-          "link": "https://www.hokkaido-np.co.jp/article/1435324/",
-          "pubDate": "2026-12-29T11:32:22+00:00",
-          "categories": [
-            "主要ニュース"
-          ]
-        },
-        {
           "title": "「ホラ同然の夢」追った半生を一冊に 元札幌監督の岡田武史さんが自伝出版",
           "link": "https://www.hokkaido-np.co.jp/article/1435320/",
           "pubDate": "2026-12-29T13:11:33+00:00",
           "categories": [
             "後藤耕作"
-          ]
-        },
-        {
-          "title": "＜社説＞マイナ情報流出 デジタル一辺倒改めよ",
-          "link": "https://www.hokkaido-np.co.jp/article/1435279/",
-          "pubDate": "2026-12-29T11:00:04+00:00",
-          "categories": [
-            "オピニオン"
           ]
         },
         {
@@ -2855,51 +2677,11 @@
           ]
         },
         {
-          "title": "室蘭市長選 青山氏、5選出馬を正式表明 「市政の難局に責任持つ」",
-          "link": "https://www.hokkaido-np.co.jp/article/1435032/",
-          "pubDate": "2026-12-28T13:03:23+00:00",
-          "categories": [
-            "三浦高志"
-          ]
-        },
-        {
-          "title": "釧路港、水揚げ最低2.5万トン 26年 マイワシゼロ響き8割減、3万トン割れ初",
-          "link": "https://www.hokkaido-np.co.jp/article/1435027/",
-          "pubDate": "2026-12-28T14:17:04+00:00",
-          "categories": [
-            "主要ニュース"
-          ]
-        },
-        {
-          "title": "定期預金キャンペーン続々 金利上昇で道内金融機関も競争激化",
-          "link": "https://www.hokkaido-np.co.jp/article/1434948/",
-          "pubDate": "2026-12-28T09:30:04+00:00",
-          "categories": [
-            "有田麻子"
-          ]
-        },
-        {
-          "title": "札幌市長選 会社社長の五嶋氏出馬意向",
-          "link": "https://www.hokkaido-np.co.jp/article/1434968/",
-          "pubDate": "2026-12-28T13:51:04+00:00",
-          "categories": [
-            "主要ニュース"
-          ]
-        },
-        {
           "title": "日本語指導必要な子4倍に 57市町村に「散在」 事例の共有、支援強化急務",
           "link": "https://www.hokkaido-np.co.jp/article/1434892/",
           "pubDate": "2026-12-28T10:27:53+00:00",
           "categories": [
             "長堀笙乃"
-          ]
-        },
-        {
-          "title": "株価乱高下の1年、北海道の時価総額上昇率トップは? 2026年ランキング",
-          "link": "https://www.hokkaido-np.co.jp/article/1434873/",
-          "pubDate": "2026-12-28T06:48:51+00:00",
-          "categories": [
-            "宇野沢晋一郎"
           ]
         },
         {
@@ -2954,8 +2736,8 @@
     },
     "https://kyoko-np.net/index.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
           "title": "サンタ支持率３％ 一夜で歴史的急落 本紙世論調査",
@@ -3117,8 +2899,8 @@
     },
     "https://valorantnews.jp/feed": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
           "title": "「QT DIG∞」がVALORANT部門の練習生を募集、17歳以上でフルタイム活動可能なレディアント経験者が対象",
@@ -3220,8 +3002,8 @@
     },
     "https://www.valorant4jp.com/rss.xml": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
           "title": "QT DIG∞、VALORANT部門練習生の募集を開始",
@@ -3427,15 +3209,9 @@
     },
     "https://news.google.com/rss/search?q=%E6%A0%AA%E4%B8%BB%E5%84%AA%E5%BE%85&hl=ja&gl=JP&ceid=JP:ja": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
-        {
-          "title": "駅探（3646）、デジタルギフトの株主優待を拡充して配当＋優待利回り＝11％超に！ 3月末と9月末に500株を1年以上継続保有すると、年1.5万円分もらえる！ - ダイヤモンド・オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqRDZEMEpvS1dWOF8xT3NaZmtwVnlZX1M0LXIySzlyMkxjQWlRSS16dzIyaFhnYl9SdXo5YzcyUERmZUxOZDc5cVdMUG5LdmFKdkdR?oc=5",
-          "pubDate": "2026-12-28T10:34:00+00:00",
-          "categories": []
-        },
         {
           "title": "【2月株主優待】配当利回り4.62%の銘柄も…約154社から厳選！優待マニアまる子さんの「お宝6銘柄」 - トウシル",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YM29TaHRweXVTajJMUzVOc1I1LVUtZ01JUTlIVFJrbktqbmNWNWNMUkhMRXBWbUxPSTZjUkVSM0NFSVJlZVg0UkZSWTVMZjNXMDVONy1iSDJoQQ?oc=5",
@@ -3443,15 +3219,21 @@
           "categories": []
         },
         {
-          "title": "大丸・松坂屋と高島屋の株主優待、同じ10%割引でも上限は年50万円と30万円 - 財経新聞",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12MDZmRGFuWnJFWmp1WHRRcmgyYzVZYXhDZnliU0JLdlNHdnJtYnAwa3hCZzNaVHdnRzhiV2dHTWZwbFJqN1JnRWNXb2RjazlQV0NuUkt1SnZDMDMwdXdNRGQwb9IBaEFVX3lxTE1QdURwemE5VzUzT0xJQ3hYemdlUXVEcWkyVWYxenoyMGdkdTJIZy00VEdURjFZOGpMVTVKbDhUcFN4eGN5cXU2NGwxTGZJbGpxYnQybS02ZERldlY4ZHdFU2VCbFhpaTVj?oc=5",
-          "pubDate": "2026-12-29T14:47:09+00:00",
+          "title": "駅探（3646）、デジタルギフトの株主優待を拡充して配当＋優待利回り＝11％超に！ 3月末と9月末に500株を1年以上継続保有すると、年1.5万円分もらえる！ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqRDZEMEpvS1dWOF8xT3NaZmtwVnlZX1M0LXIySzlyMkxjQWlRSS16dzIyaFhnYl9SdXo5YzcyUERmZUxOZDc5cVdMUG5LdmFKdkdR?oc=5",
+          "pubDate": "2026-12-28T10:34:00+00:00",
           "categories": []
         },
         {
-          "title": "優待が変わった「餃子の王将」100株の食事券は1回2000円分→2500円分に。株主になるにはいくら必要？（LIMO） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51cXcwNENqSTM1dE5qS1NiYzBOWmluOEpqWkxZOUFQY3JpUWpkVmVscXd2eEpIcG5JWDZZRXJtUmg2Rlh4TjVYRnJaekZaTHpDQ0xQVHd4Q3I5ekttZVBoT2FzbUZseXZSYXY5QXdQZEtleEpXWHV6YlFmaFRJX2s?oc=5",
-          "pubDate": "2026-12-29T10:49:00+00:00",
+          "title": "「携帯代が月1000円ちょっとに。毎月約2000円節約できている」48歳男性の通信系株主優待(あるじゃん（All About マネー）) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM0h2MU8zTWxvWnlGb0lGRDJkcWNrbUhtRTE5dWN3R3hRSzJHbVdxZjA4S2w5Y1dLWHJ4NHlQM0Fsa3FOeGUySm94dlFvMHhLVWJLX0RKdlJoRVZiLXhrMmdSZ2FtdUR1dzdvX242RGsySzhYTWVhTkxlOWFkSWN5VHBjTmo4NHM?oc=5",
+          "pubDate": "2026-12-30T13:20:01+00:00",
+          "categories": []
+        },
+        {
+          "title": "大丸・松坂屋と高島屋の株主優待、同じ10%割引でも上限は年50万円と30万円 - 財経新聞",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12MDZmRGFuWnJFWmp1WHRRcmgyYzVZYXhDZnliU0JLdlNHdnJtYnAwa3hCZzNaVHdnRzhiV2dHTWZwbFJqN1JnRWNXb2RjazlQV0NuUkt1SnZDMDMwdXdNRGQwb9IBaEFVX3lxTE1QdURwemE5VzUzT0xJQ3hYemdlUXVEcWkyVWYxenoyMGdkdTJIZy00VEdURjFZOGpMVTVKbDhUcFN4eGN5cXU2NGwxTGZJbGpxYnQybS02ZERldlY4ZHdFU2VCbFhpaTVj?oc=5",
+          "pubDate": "2026-12-29T14:47:09+00:00",
           "categories": []
         },
         {
@@ -3473,21 +3255,21 @@
           "categories": []
         },
         {
+          "title": "「年4万円分の食事券で、月末は晦日そば食べ放題を楽しむ」63歳男性が約5年持つ外食系株主優待 - All About（オールアバウト）",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1kVHNHX3R4UDFtZ2pSMnNHYTNMZzNKN3ZiZUdTZFhDT2ZoQlRrREJaX3ZvN3VqZ1RuaUE0ZWtiWVFpb3VnempzOU5wVHc?oc=5",
+          "pubDate": "2026-12-30T10:30:05+00:00",
+          "categories": []
+        },
+        {
+          "title": "48歳男性 楽天グループの株主優待で携帯代が月1000円ほどに (2026年12月30日掲載) - ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zUF9SS0ZaeG9YcFNoZS14X0RNWUJiV3U0U0ZTVU9DMGtDS0Mwd1cxODM0NFRNSFRGb2x1VFEyS0pFZ3FPYTI1QlZ5NXVTWVdaMzFtNnNDWG9DaWlVeEE?oc=5",
+          "pubDate": "2026-12-30T13:20:01+00:00",
+          "categories": []
+        },
+        {
           "title": "【ライオンの株主優待】100株で自社の日用品のセット。株主になるにはいくら必要？12月28日までに買うと最初に届くのはいつか - LIMO | くらしとお金の経済メディア",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hdDBROGJfQkdleFRHakhyaktRLWhjRzRfek1mWjVIYjBoZ05HZ2FUMXpJY0Z6eUFmTkhORVJWVjljTkxlWUhha0NDZXlqUFIxRnc?oc=5",
           "pubDate": "2026-12-27T10:19:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "『会社四季報プロ500』注目テーマ④:｢人気の株主優待｣ - 四季報オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwT1J4Q3ZBSXFQMlcwbDRISXQ4b0hsdmQ3ZzRybWJoTjNMS0s1cG9tTWV6a3hfOVFWQXN0TE11X2hZeWswUzVTR1ZMYjBEcmZjeF9aQnRiOA?oc=5",
-          "pubDate": "2026-12-27T22:35:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "【東京海上HD株】10月「1株→15株」に分割！ 100株購入が「81万円→5万5000円」になり、さらに「優待で電子マネー7500円分」が開始…筆者が実際に購入してみてどうだった？【2026年買って良かった株】（ファイナンシャルフィールド） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43R20zeUl0THEtUk5aY1o0c2Vaa0kxNzhMbkFnRWNuNWIyQ3JlZ2RJRW9mbndCb3Zablhid2hTMGlGRHJWYUxKdXlOeWNDaGI3WG5QV0ZxcG1qTDRDMGFZN0I4Qk1Wb3U4Y1lMUlhGYjlobng4WnlHMVlmUnZRZFU?oc=5",
-          "pubDate": "2026-12-29T04:40:09+00:00",
           "categories": []
         },
         {
@@ -3509,15 +3291,21 @@
           "categories": []
         },
         {
-          "title": "駅探が急反発､株主優待制度拡充を好感 - 四季報オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jRTB0X1VBQjhvQm5aQlVCUXRDN1VsSTFPQTlELS1INzRyVU1mZE5aWFQ3TTJCSHBKbENCMmF1UGxLT0hHTWc4bE5wQ3hnTWRFUU5UNEd2WQ?oc=5",
-          "pubDate": "2026-12-29T03:47:37+00:00",
+          "title": "株主優待制度の導入に関するお知らせ 投稿日時： 2026/12/14 10:00[適時開示] - みんかぶ",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WNXB6ZUMwWGdSUVk4M3U0VXdHMDRnZVFtcUNRdXJTczlOeHJHNjZwVHhJUk0wNkFIX3BYMXpVcG4tTEpoU3c?oc=5",
+          "pubDate": "2026-12-14T08:00:00+00:00",
           "categories": []
         },
         {
-          "title": "株主優待制度の申込方法及び発送時期の変更に関するお知らせ 投稿日時： 2026/12/15 15:30[適時開示] - みんかぶ",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEQmRPcFprWlNIWXFyeW53c0RheG5rZ3k4ZVMydWJIVDloS3B1WmoxWTdVOVVDWlBrVHBxWFVMTVBYT3k5SWc?oc=5",
-          "pubDate": "2026-12-15T08:00:00+00:00",
+          "title": "設立70周年記念の株主優待制度を導入 - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91Nnp0Sk5kZEVoUTIyX3V4UXNZQzlTbFZSVUd3RktOUDF3YjU1MDFKNWV0a0V4UllCYnVvNVFLRXlnY1JUOUdKc0JTSGZvaHB4ZVBCVTFVTWVXbk5RWm5oNW1ObmpWdkZkOHJz?oc=5",
+          "pubDate": "2026-12-28T04:25:44+00:00",
+          "categories": []
+        },
+        {
+          "title": "駅探が急反発､株主優待制度拡充を好感 - 四季報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jRTB0X1VBQjhvQm5aQlVCUXRDN1VsSTFPQTlELS1INzRyVU1mZE5aWFQ3TTJCSHBKbENCMmF1UGxLT0hHTWc4bE5wQ3hnTWRFUU5UNEd2WQ?oc=5",
+          "pubDate": "2026-12-29T03:47:37+00:00",
           "categories": []
         },
         {
@@ -3530,12 +3318,6 @@
           "title": "【実例】1月・2月の株主優待：個人投資家小坊主さんセレクト5銘柄 - マネクリ",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UUE1ENGxWVmFENmVZNkwtdzdtMVBiUVU0Q0RaLWNuVVpZTmRnUDZSM2p3R1JfWmdGcVlnVkMzRXkySjVMb1FuNm5uUE5KMW10Z1ZDbdIBV0FVX3lxTE5ja1RIc3RROEF4bjRKU2Fvakg1OHZKazFVSUVNekVkWExKUjNVMXhFOUxMVUpqTGJhOWdaVDFuUDFQYlJkeHJHLVMxNHAwenRwQzVZcG9vYw?oc=5",
           "pubDate": "2026-12-15T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "ピックルスＨＤ---株主優待制度の内容決定、自己株式処分も(フィスコ) - Yahoo!ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNEhLYU5ncWZVWGJGdUQwSlIxSkV5LWdneXZaUzVGMVBwRmh4elE4MHhyb015ZDNxZm82dndfOE4yNnpPVnoyNGtJV2pkSnozNVdmQjN2aXpuWk81d0xaYlF3YkFkcGdYT0pzeWlqWm4ySktNU0M2cXgxT3hucWdzZUR2b05CaWs?oc=5",
-          "pubDate": "2026-12-29T23:00:00+00:00",
           "categories": []
         },
         {
@@ -3557,9 +3339,21 @@
           "categories": []
         },
         {
+          "title": "ムラキ（7477）、設立70周年の記念株主優待の実施を発表！ 2027年3月末に100株保有で、設立50周年時にも好評だった｢ミニカー｣が1台もらえることに！ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHa2JzZW4yY24wVVFWWUVOZVRCQVpHRnRLUWV5YmZMS19yZXZaYklDdTQ0bmU3MUFseGZJMzVMV1ZIaGhtUkhBM3pLTkxpZjhoLTlj?oc=5",
+          "pubDate": "2026-12-27T08:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "東武鉄道、株主優待を拡充！ 3月末に200株以上を保有すると新たに｢TOBU POINT｣300～2万ポイントがもらえるほか、｢東武カード｣の年会費ポイント還元も - ダイヤモンド・オンライン",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SUGgxdVdrUjFBdDdhdFQzQlFTQVgwTlliOFB6WjFYN0lXdEZ1Z1V3REJTVUxsRk5peXVEcDlhc0d4T3ZrT3ljeFVPZUhmbTkyOVBN?oc=5",
           "pubDate": "2026-12-27T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【日本株】2027年･新春の｢おすすめ大型株｣2銘柄！ 株価下落で割安になったフィジカルAIの本命株｢ファナック｣、ゲーム事業が好調な｢ソニーグループ｣に注目！ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WOW1LQ3g5LU00Qlg4YmlpeGhhd3NqYjJzZDJtSUxKLWFhQzJKWUNkN0ZkSTlDRjQ3d3p4MFBsLTIzdFR6Nm1RSGhNNDFYeDJadEZr?oc=5",
+          "pubDate": "2026-12-30T18:32:31+00:00",
           "categories": []
         },
         {
@@ -3572,12 +3366,6 @@
           "title": "ポールトゥウィンHD（3657）、｢デジタル優待倶楽部｣の特別株主優待を拡充！ 2027年1月末に1000株以上の保有で1万2000～7万ポイントがもらえる！ - ダイヤモンド・オンライン",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBONXZPUV9ud3liX0h6NERVaFFaNEowWFJSZ0xPVFI5Y0puZFp4czYwNW0wYkUzeW5McW5fSU1QMlc0VWJhQ1Z5X2hfYzlUaFJWZklR?oc=5",
           "pubDate": "2026-12-28T14:15:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "【日本株】2027年･新春の｢おすすめ大型株｣2銘柄！ 株価下落で割安になったフィジカルAIの本命株｢ファナック｣、ゲーム事業が好調な｢ソニーグループ｣に注目！ - ダイヤモンド・オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WOW1LQ3g5LU00Qlg4YmlpeGhhd3NqYjJzZDJtSUxKLWFhQzJKWUNkN0ZkSTlDRjQ3d3p4MFBsLTIzdFR6Nm1RSGhNNDFYeDJadEZr?oc=5",
-          "pubDate": "2026-12-30T09:27:50+00:00",
           "categories": []
         },
         {
@@ -3599,27 +3387,9 @@
           "categories": []
         },
         {
-          "title": "野村不動産HD、株主優待を新設し、配当＋優待利回り＝7％超に！ 3月末に500株保有でホテル優待券7500円分、飲食店優待券3000円分などがもらえることに！ - ダイヤモンド・オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdFZ4OU5CV3pxOTlpVXNLbTdOZnl1YVFFRmpqeGFRTmtSMU96TTQ2QXk5S3dFanlzUDZqc3JUNm5WcDQtMndXd2xuSkw3LUU2a2Fn?oc=5",
-          "pubDate": "2026-12-21T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "【日本株】2027年･新春の｢おすすめ新興株｣2銘柄！ オンライン本人確認システムの｢ELEMENTS｣、バイオベンチャーの｢スリー･ディー･マトリックス｣に注目！ - ダイヤモンド・オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXQXJkTXdZX2t5T3dvaWxIUVFtR2FudUNCblo5VE9uZkNVN0tMUlJQU2thX1Y3WVVRd2h4MFlUOTBzWklrLVVVaHotUXlzOEwteW1v?oc=5",
-          "pubDate": "2026-12-29T23:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "東京海上ホールディングス[8766]：株主優待制度の詳細に関するお知らせ 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTmpoMTFqOUZLaVNKa2dSUi12Z01FV2drRWRUbVJydUlCbGw4ajl5TmROOEVSeEctZzhjVEdiWEJOOTVITWdjRnpfcmZ0ek5xTTJUVTlnbzFfX00tZGVrdWRvUVpFbXpHcGc?oc=5",
           "pubDate": "2026-12-09T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "ムラキ（7477）、設立70周年の記念株主優待の実施を発表！ 2027年3月末に100株保有で、設立50周年時にも好評だった｢ミニカー｣が1台もらえることに！ - ダイヤモンド・オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHa2JzZW4yY24wVVFWWUVOZVRCQVpHRnRLUWV5YmZMS19yZXZaYklDdTQ0bmU3MUFseGZJMzVMV1ZIaGhtUkhBM3pLTkxpZjhoLTlj?oc=5",
-          "pubDate": "2026-12-23T10:21:00+00:00",
           "categories": []
         },
         {
@@ -3629,9 +3399,21 @@
           "categories": []
         },
         {
+          "title": "『会社四季報プロ500』注目テーマ④:｢人気の株主優待｣ - 四季報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwT1J4Q3ZBSXFQMlcwbDRISXQ4b0hsdmQ3ZzRybWJoTjNMS0s1cG9tTWV6a3hfOVFWQXN0TE11X2hZeWswUzVTR1ZMYjBEcmZjeF9aQnRiOA?oc=5",
+          "pubDate": "2026-12-27T22:35:00+00:00",
+          "categories": []
+        },
+        {
           "title": "吉野家ホールディングス（9861）の株主優待｜国内株式 - SBI証券",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZmR1VE9XMnp6TkhIZmpoNGVMT2NXRTFRTW1ma1VNczRoMy1qTjFYTTF0ODhOR3IydVczallLMllIZnFFR3hzVnRoRjMxTjRSWWNON2NEaTR5a01xLXhxdndJNXFyNUI3RVc0R1dYeUM3SHpFUi1iZjRZZFFudnp4c2pEZjlmRG5VRWdfN09walJBT09SZXpoWGdTMDFHUllyU2N1U0tjSGwtQXZ5RmRBOG50RjE0TU9aSkVTamlTNjlQZnV0bDBmTXktY21Jb1FxRENYcE5tU2ROejJKYjVDWEJ6NEJ1OF8zakRr?oc=5",
           "pubDate": "2026-12-21T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "ピックルスＨＤ---株主優待制度の内容決定、自己株式処分も(フィスコ) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNEhLYU5ncWZVWGJGdUQwSlIxSkV5LWdneXZaUzVGMVBwRmh4elE4MHhyb015ZDNxZm82dndfOE4yNnpPVnoyNGtJV2pkSnozNVdmQjN2aXpuWk81d0xaYlF3YkFkcGdYT0pzeWlqWm4ySktNU0M2cXgxT3hucWdzZUR2b05CaWs?oc=5",
+          "pubDate": "2026-12-29T23:00:00+00:00",
           "categories": []
         },
         {
@@ -3641,27 +3423,27 @@
           "categories": []
         },
         {
-          "title": "ツカダ･グローバルホールディング、株主優待を拡充！2026年12月以降は1万株以上を3年以上保有した場合のホテル利用券の額面が｢年2万円⇒年4万円｣と2倍に - ダイヤモンド・オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOMUVZUkRZZjFOS0t3YnQtX0I4eEtVbjdzOUl5NGVabXN3MjZfZG9UNzhHd2tyWVI5MHFyZVNEZ2Q2QTZuanRlN0E4S1pyODNrYmln?oc=5",
-          "pubDate": "2026-12-22T14:51:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "米国人の新年の抱負、「痩せる」が首位陥落 痩せ薬株とジム株の明暗 - トウシル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQTlNRkE5LXNmU2pZbVBsR2RVdkFBZ2dSMDItaGZrOTlXQm9fVXdSNVBRYUdOVUFaYWdjcTRnUEJGcjFuVmRPaFVfTnJaYUdibldUMndXNW0yQQ?oc=5",
-          "pubDate": "2026-12-30T02:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "イシン(143A)、株主優待を新設して配当＋優待利回り＝7％超に！ 初回(2027年3月)は保有期間にかかわらず、200株で｢デジタルギフト｣3000円分がもらえる！ - ダイヤモンド・オンライン",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wd09KclBOS0RjWWxIZ0NCeWhnRE1xMVBMUm1JbkZGOVNMZ0ZYanJhdFNmbEtNOC1ZbWQtVkhjRG9wOVBHdGI4bW5zSDZvSy1Sb2xN?oc=5",
           "pubDate": "2026-12-16T08:00:00+00:00",
           "categories": []
         },
         {
+          "title": "ツカダ･グローバルホールディング、株主優待を拡充！2026年12月以降は1万株以上を3年以上保有した場合のホテル利用券の額面が｢年2万円⇒年4万円｣と2倍に - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOMUVZUkRZZjFOS0t3YnQtX0I4eEtVbjdzOUl5NGVabXN3MjZfZG9UNzhHd2tyWVI5MHFyZVNEZ2Q2QTZuanRlN0E4S1pyODNrYmln?oc=5",
+          "pubDate": "2026-12-22T08:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "〈2026年11月前半〉株主優待 新設・拡充29社！すかいらーくとスズケンを解説 - SBI証券",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGduZHBOOUlIZUJ6R2VuTzdUY2dqbk9nWFB6d0NuSUxaRjhtXzhHRG5fc3JEb3FuRjJIR2pNRTNVTzl0UjJMLUNqeVdkdkp0eHB1NFlsVHdibDRYNUdma0dFYS1lSkFISGhmM2xVWGd3VmJjQWE1aUhRcURWaVVDd3g5M3U?oc=5",
           "pubDate": "2026-12-04T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "インソース(6200)、株主優待を新設！ 3月末と9月末の年2回、100株以上で指定の公開講座(AI研修)の割引券1枚、1000株以上で割引券2枚もらえることに！ - ダイヤモンド・オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OYUNGVjBjaDdVYko3dTNxMzNhbUNjQlJVMGFoSWVhYjlmZkl6bGVzemhCY3pvVExhSUVaNzhqU2d3NkJSVVVMX19JWTI5ZXcybWRZ?oc=5",
+          "pubDate": "2026-12-14T08:00:00+00:00",
           "categories": []
         },
         {
@@ -3683,21 +3465,27 @@
           "categories": []
         },
         {
+          "title": "2026年振り返り、日経平均は4年連続上昇で21％高 AI関連の上げ目立つ、一部の小売り自動車株が下落 - トウシル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sRURkV2d1WWJvWDkwbnVkNVlJMGh3YWlpQ19BYmFpOVQzWG12a3d3b092MXhzTlRrN3g2aWtaTktDZ2NRc1A4dFVCMDBwaUpfSlhSQmM3YmwyQQ?oc=5",
+          "pubDate": "2026-12-30T10:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "ジェイック、株主優待を拡充し、配当＋優待利回り＝5.9％にアップ！ 1月末と7月末の年2回、100株保有で4000円分の「デジタルギフト」がもらえることに！ - ダイヤモンド・オンライン",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UMktBQ1h3eU9zcnB5NktMbHV0UXNxcEFBbFBhOW5xbnRJZ2RMRUZ4dklvVzhLWmwyWm5oNVlZb2FKVzk4SXBQcEl3bU5CSFRma1JR?oc=5",
           "pubDate": "2026-12-17T08:00:00+00:00",
           "categories": []
         },
         {
-          "title": "〈2026年9月後半〉株主優待 新設･拡充は12社！meito･T&Gニーズを解説 - SBI証券",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd0NvN1M4bnRlSWxjLXB3bXBUZWY3YXZuV1FyMzRyOW5RZTRydG5NWGdlV0NoMi1nS01GT1FWSXdzczFpOEpGMllHU2hVRXhSMW5EaUZFc21VdkdVLXlfUUYtZm01SjFDVkJ1c3VuQXFCWjlPYnpYa01RcFlLN09SM09WdXM?oc=5",
-          "pubDate": "2026-10-23T07:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "ギフトホールディングス（9279）の株主優待｜国内株式 - SBI証券",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaGJmUFR5eVhsZEJ0VW45WHV5U3pzZWtGU2FRN3lQRHB0aHhoS0hramQybTItT0c0VEIxbkhPc2pFcksxNExhRTlxaVZ5LTRjbXctUVY4NDhOQmNMNnZVaFBUV2RaeUdwM2RYcGNKV2p6VVhkUXpzTDlNSG9SZXR0WjBZdE92eUpTRElmWjc0TDN2VFdhMUg3SEppQ2xJWnFLd0VTUlhPWlJWQURRclBTNzNrTUdUS0JBNHNTRlBqVkJsa2ZDY3ZrMncxb1VOVVRBZnZTbW5zelJJX2RxYUVTakVZYzN6UWVxYm80?oc=5",
           "pubDate": "2026-12-21T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "〈2026年9月後半〉株主優待 新設･拡充は12社！meito･T&Gニーズを解説 - SBI証券",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd0NvN1M4bnRlSWxjLXB3bXBUZWY3YXZuV1FyMzRyOW5RZTRydG5NWGdlV0NoMi1nS01GT1FWSXdzczFpOEpGMllHU2hVRXhSMW5EaUZFc21VdkdVLXlfUUYtZm01SjFDVkJ1c3VuQXFCWjlPYnpYa01RcFlLN09SM09WdXM?oc=5",
+          "pubDate": "2026-10-23T07:00:00+00:00",
           "categories": []
         },
         {
@@ -3713,15 +3501,9 @@
           "categories": []
         },
         {
-          "title": "東日本旅客鉄道（9020）の株主優待｜国内株式 - SBI証券",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTWE3U29zb0RrRW5IaGRBX0dHLVU5SmNRZkM4a1pPYU51S0RTaktmamtDb000ME5IUjZ5M2VXMk8ycXg4TUE2dkoxVTNndm5sbk9wc1h6b1cxdzNDMlJjc3N3SWFyTGZFM0RHUFBXQ3lldWVSdDRIYUthYnM5eVg2cnJwdE0waEFNd3llWXl5R2toOUt3a25IYm9aSFNDWjc3MENvbHZHN1VIUEduTi1hTTVSdDFPaDRIWHdmUzhpaVA0UExuWkZlcXJOMGlKMXhodGI4OVlEdTEzN2ZjdjdhalZHamFkSFllSE1N?oc=5",
-          "pubDate": "2026-12-21T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "優待が変わる【モロゾフ】100株で「20％割引の優待券」か「1000円相当の自社商品」いくら必要？1月27日までに買うと最初はいつ届くのか（LIMO） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qWVVTbDA5RGxzMjQ5U29zbVAxQ3JuSEZuek5sbnRYRWlpYWJDTGRWY0xfZUI5ZVFGb0VGUEh0SVlrdW94RDFhbHFBcGdxcDBPUkhyazByR2ROb2hsUVhsbEpyQ3FDQXFhUE9YVW9neGgya3BFSlJvcDBfVHFkOGM?oc=5",
-          "pubDate": "2026-12-29T12:19:00+00:00",
+          "title": "本日注目の【株主優待】情報 (25日引け後 発表分)(株探ニュース) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZF8tQmdGUWpsX2F3REJ0bmpEU1VQQ0NES0ZPaF9aZ1hFM0FFNVF6YW1kc1lYdXJENDJyaU5qOV96S3lZeUwtcHlHWHlwdjJKUE9nSjcweEpoSWtXVFhYbDJ4QldoSFhYbHNUek9MWUl5T2NyNkpLWHpPdW9fMnFVajBla0pMbEE?oc=5",
+          "pubDate": "2026-12-27T21:30:33+00:00",
           "categories": []
         },
         {
@@ -3731,8 +3513,20 @@
           "categories": []
         },
         {
-          "title": "ブロンコビリー（3091）の株主優待｜国内株式 - SBI証券",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWEJsT2lxTTlyNVltTHJheVNQUGNJUy1hdExLRFY1NnFpOERIY18xRmpqT1JFXzYzQ1hxMUxqSVAyQUhHTld1S3hLaEh4VDhybjFVdUQtTjh5R0lndzVZNFNkaDZNb1ExNWszNEk3T3FkU2JHM0pac0drOXg4U1FlWXNCaG5UMm8waWpoeDlkMXEzVDFLT3J1dmw3M3FJajVlcjAxRFlWYW1MZXNEc3dSMkFXWW15WkVaVzM3aXFrMS1vZFhtNEZMUGRRWFRaM2s3UnkxQThFWGhmeG1rTmpTSU9yYU1jS2xnOUlv?oc=5",
+          "title": "優待が変わった「餃子の王将」100株の食事券は1回2000円分→2500円分に。株主になるにはいくら必要？（LIMO） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51cXcwNENqSTM1dE5qS1NiYzBOWmluOEpqWkxZOUFQY3JpUWpkVmVscXd2eEpIcG5JWDZZRXJtUmg2Rlh4TjVYRnJaekZaTHpDQ0xQVHd4Q3I5ekttZVBoT2FzbUZseXZSYXY5QXdQZEtleEpXWHV6YlFmaFRJX2s?oc=5",
+          "pubDate": "2026-12-29T10:49:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "米国人の新年の抱負、「痩せる」が首位陥落 痩せ薬株とジム株の明暗 - トウシル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQTlNRkE5LXNmU2pZbVBsR2RVdkFBZ2dSMDItaGZrOTlXQm9fVXdSNVBRYUdOVUFaYWdjcTRnUEJGcjFuVmRPaFVfTnJaYUdibldUMndXNW0yQQ?oc=5",
+          "pubDate": "2026-12-30T02:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "東日本旅客鉄道（9020）の株主優待｜国内株式 - SBI証券",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTWE3U29zb0RrRW5IaGRBX0dHLVU5SmNRZkM4a1pPYU51S0RTaktmamtDb000ME5IUjZ5M2VXMk8ycXg4TUE2dkoxVTNndm5sbk9wc1h6b1cxdzNDMlJjc3N3SWFyTGZFM0RHUFBXQ3lldWVSdDRIYUthYnM5eVg2cnJwdE0waEFNd3llWXl5R2toOUt3a25IYm9aSFNDWjc3MENvbHZHN1VIUEduTi1hTTVSdDFPaDRIWHdmUzhpaVA0UExuWkZlcXJOMGlKMXhodGI4OVlEdTEzN2ZjdjdhalZHamFkSFllSE1N?oc=5",
           "pubDate": "2026-12-21T08:00:00+00:00",
           "categories": []
         },
@@ -3743,15 +3537,27 @@
           "categories": []
         },
         {
-          "title": "動いた株・出来た株（前場）part3：駅探、アズジェントなど12社(フィスコ) - Yahoo!ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHhKRDRYWW9VTjM1ZVFoaXBUS2R0bTRudjFHMWdYVVpXTlNWVm93MFdlSHIxZ2lpTFBmc0JHaldIci0wd3F2MkpPZlM4MXUwQWlTVVl2aHlxWWZkYVNDRVQyQ0dGZ2hSZlVnWmZmQ3JzODBPWkZsYXBDZ00zNFpIenJNeVU5T0U?oc=5",
-          "pubDate": "2026-12-30T05:10:28+00:00",
+          "title": "ブロンコビリー（3091）の株主優待｜国内株式 - SBI証券",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWEJsT2lxTTlyNVltTHJheVNQUGNJUy1hdExLRFY1NnFpOERIY18xRmpqT1JFXzYzQ1hxMUxqSVAyQUhHTld1S3hLaEh4VDhybjFVdUQtTjh5R0lndzVZNFNkaDZNb1ExNWszNEk3T3FkU2JHM0pac0drOXg4U1FlWXNCaG5UMm8waWpoeDlkMXEzVDFLT3J1dmw3M3FJajVlcjAxRFlWYW1MZXNEc3dSMkFXWW15WkVaVzM3aXFrMS1vZFhtNEZMUGRRWFRaM2s3UnkxQThFWGhmeG1rTmpTSU9yYU1jS2xnOUlv?oc=5",
+          "pubDate": "2026-12-21T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "東武鉄道、株主優待を拡充 長期保有でポイント付与 - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42WC01VF93WndOVFhPYjNLMmpFMXdvc2VyZ0dTTDc1R1VDejVEeTBLY3RnVkZKR3djZE5mTHN5UWVmVW1qYkNNY1EyY3NTYUZ3LUYzQ1JVcjA5V2YxQmIzQTB0Z1JSODdtMlVCMA?oc=5",
+          "pubDate": "2026-12-23T08:14:58+00:00",
           "categories": []
         },
         {
           "title": "｢12月優待｣の権利取りへ投資家の人気が殺到し始めた20銘柄 - 四季報オンライン",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85RDJoODFHZHlWUjlWSExfNHJSQ0VpdXpyNUU0SC1OMkJ3RDZLbmtTbUxTdEd3QmF1M0NJUmk5cHJtY1NleVlGVFVDUzY5eFdzdDVSZ0JFQQ?oc=5",
           "pubDate": "2026-12-10T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "〈2026年9月前半〉株主優待 新設・拡充は22社！京成電鉄など拡充 - SBI証券",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2ZnNDV4c0hCOXYzN1pFUkhHanlkTGk4UGN5REc1UkI5MVdhcGdyQ0pOd05wZDZ4QkhxLTltNjR5T0szcTZ2Y1JQMDBYODFXSmswd281TlE1TUJuNUdPRUxmclRTYkF3TEIzaUtKMlJ1Rzk5S05aazRCbnRBR1hwWER4WHg?oc=5",
+          "pubDate": "2026-10-09T07:00:00+00:00",
           "categories": []
         },
         {
@@ -3773,27 +3579,9 @@
           "categories": []
         },
         {
-          "title": "〈2026年9月前半〉株主優待 新設・拡充は22社！京成電鉄など拡充 - SBI証券",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2ZnNDV4c0hCOXYzN1pFUkhHanlkTGk4UGN5REc1UkI5MVdhcGdyQ0pOd05wZDZ4QkhxLTltNjR5T0szcTZ2Y1JQMDBYODFXSmswd281TlE1TUJuNUdPRUxmclRTYkF3TEIzaUtKMlJ1Rzk5S05aazRCbnRBR1hwWER4WHg?oc=5",
-          "pubDate": "2026-10-09T07:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "駅探がストップ高、株主優待拡充で買い人気(ウエルスアドバイザー) - Yahoo!ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzgzUmg1elNPOWhqUUZaVF96ak5kT1VCc05ySW9wOVBoV2VTVTg1dFlCNXlIYlc2VkpCLUJqNEJHVWdBXzdXOFVURTdXSkUyN3dYRGZBVVJ5MVh3V3kwaF9hN2NwWnVkMkZUa0pZQlRGQnd2cUdCMmFBSVlCVjdmMjlYZTZfSUk?oc=5",
           "pubDate": "2026-12-29T01:19:41+00:00",
-          "categories": []
-        },
-        {
-          "title": "東武鉄道、株主優待を拡充 長期保有でポイント付与 - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42WC01VF93WndOVFhPYjNLMmpFMXdvc2VyZ0dTTDc1R1VDejVEeTBLY3RnVkZKR3djZE5mTHN5UWVmVW1qYkNNY1EyY3NTYUZ3LUYzQ1JVcjA5V2YxQmIzQTB0Z1JSODdtMlVCMA?oc=5",
-          "pubDate": "2026-12-23T08:14:58+00:00",
-          "categories": []
-        },
-        {
-          "title": "山忠が後場に上げ幅急拡大、株主優待制度の新設を発表 - みんかぶ",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5FUjBXRllFTEdGdUpTVFNaYUlpdndneXJOUUt3RU83bU9YQ0VLbzdyWjNNMHFMRk9oQ0RwVW9QVmtYWXJzMWc?oc=5",
-          "pubDate": "2026-12-03T08:00:00+00:00",
           "categories": []
         },
         {
@@ -3803,15 +3591,39 @@
           "categories": []
         },
         {
+          "title": "株価急落を乗り越え最高値 NISAが使える株主優待銘柄 日清オイリオ、アルペンなど - SBI証券",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFpiVXFiaGtrUkZ3LXcwWjNDeU9IZzVZUHJVbnU3djNuTUdreGprNWtzNG1LVWdvaVJjUV9ORUpCMFRDeDdRZktXSHpBcHF5ZGM1dEs1M1otOGFqWEFaY1VuVy1nUjJhU0J5MzFyS2lwT3FTbm5sVnRTdlNGQXgyRVln?oc=5",
+          "pubDate": "2026-11-11T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "山忠が後場に上げ幅急拡大、株主優待制度の新設を発表 - みんかぶ",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5FUjBXRllFTEdGdUpTVFNaYUlpdndneXJOUUt3RU83bU9YQ0VLbzdyWjNNMHFMRk9oQ0RwVW9QVmtYWXJzMWc?oc=5",
+          "pubDate": "2026-12-03T08:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "【株主優待】桐谷さんおすすめの｢3月･4月の株主優待株｣2銘柄！ デジタルギフトがもらえる｢ビーアンドピー｣、配当＋優待利回り約10％の｢PEGASUS｣に注目 - ダイヤモンド・オンライン",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zclJqWmh1TnVkQnpYZnlFbzd4bEFvVS1FbHdUWnlfeGhCM3h0QkFoQXZ5bnpYRTBYVkdRNm9CemRodVphc0pxaFMxUFN5RmJ1NEVv?oc=5",
           "pubDate": "2026-12-07T08:00:00+00:00",
           "categories": []
         },
         {
-          "title": "株価急落を乗り越え最高値 NISAが使える株主優待銘柄 日清オイリオ、アルペンなど - SBI証券",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFpiVXFiaGtrUkZ3LXcwWjNDeU9IZzVZUHJVbnU3djNuTUdreGprNWtzNG1LVWdvaVJjUV9ORUpCMFRDeDdRZktXSHpBcHF5ZGM1dEs1M1otOGFqWEFaY1VuVy1nUjJhU0J5MzFyS2lwT3FTbm5sVnRTdlNGQXgyRVln?oc=5",
-          "pubDate": "2026-11-11T08:00:00+00:00",
+          "title": "優待が変わる【モロゾフ】100株で「20％割引の優待券」か「1000円相当の自社商品」いくら必要？1月27日までに買うと最初はいつ届くのか（LIMO） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qWVVTbDA5RGxzMjQ5U29zbVAxQ3JuSEZuek5sbnRYRWlpYWJDTGRWY0xfZUI5ZVFGb0VGUEh0SVlrdW94RDFhbHFBcGdxcDBPUkhyazByR2ROb2hsUVhsbEpyQ3FDQXFhUE9YVW9neGgya3BFSlJvcDBfVHFkOGM?oc=5",
+          "pubDate": "2026-12-29T12:19:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "「携帯代が月1000円ちょっとに。毎月約2000円節約できている」48歳男性の通信系株主優待 - ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Gb19pSm9FNnZmOGRCM1NPVUJxQ1BIWlZydE02QUc4TUZsOERuM2N0cmZHV0prZTBBS0s0cXRXNGtycFJmOW1TSG0zb0Q2MEw5aEJ1d1J2X085RGcwQXZlWTA1MWtTTmVVRHd2QTBsbWNhdzlQTHd5RNIBfkFVX3lxTE1laWlINXY4Rk8xUDg5d0FheWxraUdMMUFiVm50cmh3WUgweEwxWlhxTmhuY1dmWmVGTU05aExXaUR1QUFXVklHdmwwV29yc3hlLUl0V09yTUFzR2dzcjRqRWkzYko0VHN1NjVHTjRIbzJxa05wRG1TcEh6bUJOdw?oc=5",
+          "pubDate": "2026-12-30T13:20:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "日宣が株主優待としてデジタルギフト®を採用 - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxQkU5U2lhODJDQndZMjh2N0hQLU5FRlZMS3NhNGdrbkNtQVhzUW0wWjJjUTVDcEVFcVNkdVo0eVV1R0U0ZGtGUHJFMkkzZC0xX2FneHpKMU9DLUFab0o2M0NUVnVlSU01UWhr?oc=5",
+          "pubDate": "2026-11-26T08:00:00+00:00",
           "categories": []
         },
         {
@@ -3821,9 +3633,21 @@
           "categories": []
         },
         {
+          "title": "大阪油化工業[4124]：株主優待制度の変更に関するお知らせ 2026年11月20日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91Z1BUa3JnSzFOZWQ5bnd5TEg2cFBxZTViN3l2SThkZ1J4aExIS09KRzUwTlVCRFNwVktBbl9OWlNBTjdiNEQwRGx2NHQ4WmxjTzZEY2JUMXpScndxMkJRVGNwRjZETlVRUWc?oc=5",
+          "pubDate": "2026-11-20T08:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "第30期 株主優待制度に関するお知らせ - 楽天グループ株式会社",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sM0hCa3lwMk1CQk84OFVKa0htbXFzSTc4TUxieWVDRmtzbHRqSVpfN3N5a2ZvTnNENThrU3lRZ1YwMlByVURGc1RGVUpkY1JhZmtNVkI0SVYtbDREQXgyQnBsbW9iQQ?oc=5",
           "pubDate": "2026-12-11T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "マーケットエンタープライズ－反発 株主優待の交換先に楽天ポイントギフトなど追加(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVWl5OVRmVUFaSjRSWVZPdGU2bTUzYnNpNVRmYlJJSElXVDltZFJfeC1vNUZoWGFuZXdFWkd2ZWNHVFFXcXBhblQ1cy0zRmIyMFR5TW5KeEtGT05xOEpsYXFpamVvT2pXVno2Njg4ZUtLUmFiUjhDRzZ2cTFyRTQ5NDUwWXo0VU0?oc=5",
+          "pubDate": "2026-12-28T04:03:02+00:00",
           "categories": []
         },
         {
@@ -3833,27 +3657,21 @@
           "categories": []
         },
         {
-          "title": "野村不ＨＤが堅調推移、株主優待制度の新設を好感 - 株探",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95ckVqQ0hNaEZyUEpaOGkybDVIRlY3QnI3d2pnWDRlNFNHU0NiM2x0S3Q0QlNkcHU4b2xKVEdqT0tJSmdtU3k5b1ZlTDhOYUN2NC0xOHdxQ3JoREw3TGNwNw?oc=5",
-          "pubDate": "2026-12-21T00:37:00+00:00",
-          "categories": []
-        },
-        {
           "title": "【12月の株主優待の内容＆利回り調査(2026年版)】すかいらーく、ドンキ運営のパンパシHD、サッポロビールなどの人気銘柄や利回り10％超の金券優待に注目 - ダイヤモンド・オンライン",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4eUZvdUN5aDVYdXhTYzVPTHc5bmhMYng4cWt5aWc4eVpXdEwxaktnV0c3dVZpdVllQVk3SFU0dU5xVE52NEt0c21DOEJtNWJJSDJr?oc=5",
           "pubDate": "2026-11-26T08:00:00+00:00",
           "categories": []
         },
         {
-          "title": "株主優待制度の再導入に関するお知らせ | 株式会社ADワークスグループのプレスリリース - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50OXdUa2tqYm1WcEFiWHZXTXFqOHpRbTZtYkNoYS1UOXdqRjBzUDdvTk5zcEJwY0h5ZXkxYnhmVDl6b040RnIxbEdYdFkyOHF4MDQ4Q0JiNUVjRVdvWkdvajVPTG4zRGh1M1Vr?oc=5",
-          "pubDate": "2026-11-12T08:00:00+00:00",
+          "title": "日本株：2027年成長テーマ！AI銘柄の影響で電力エネルギー3社にも要注目（窪田真之） - トウシル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZWxReVloUm1zM2hLMUI5aGtTN2l0eVdyblpHeFFMZWZMeDVBRFBIM2M4djhraUpveTA3MC0wS3FOcVY4em9kTndEeUVfUDcyZGhIRzF1ZnRPUQ?oc=5",
+          "pubDate": "2026-12-28T23:00:00+00:00",
           "categories": []
         },
         {
-          "title": "12月の株主優待で「総額500万円を山分け」！対象となる銘柄と1人当たりの金額は？(あるじゃん（All About マネー）) - Yahoo!ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnRkcTN4a01BeEhlUXBGTGQ5Vm41cjRPNml2QVRJbjh3RWoxZmdqckJQNFBzcnZsOUxMYnpkUU5lWEJNUmdrZUJDZ3l0bmRLbF9XM25EWFpXd2VXa3NNeEZrNzFuVlFON0VXbzFnQk0yWGRudl9vT1NtUEhyYW8wN1hhcWxDeTg?oc=5",
-          "pubDate": "2026-12-08T08:00:00+00:00",
+          "title": "株主優待制度の再導入に関するお知らせ | 株式会社ADワークスグループのプレスリリース - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50OXdUa2tqYm1WcEFiWHZXTXFqOHpRbTZtYkNoYS1UOXdqRjBzUDdvTk5zcEJwY0h5ZXkxYnhmVDl6b040RnIxbEdYdFkyOHF4MDQ4Q0JiNUVjRVdvWkdvajVPTG4zRGh1M1Vr?oc=5",
+          "pubDate": "2026-11-12T08:00:00+00:00",
           "categories": []
         },
         {
@@ -3869,9 +3687,15 @@
           "categories": []
         },
         {
-          "title": "2026年自社株買い決議27兆円超で需給の支え、TOPIX改革の新規採用組は「材料出尽くし」の動き ニッセイ基礎研究所 森下氏インタビュー - トウシル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IRXY1UWpteHVNNlpqbEQwMkxxSkgxUUp1VUVId1BPOVZTdUdKb0NGbmpUMGdma0JNVTNLWncydjBmbDUwajJDRjdJM2ctWXlXc0MwV1JVWHZSUQ?oc=5",
-          "pubDate": "2026-12-29T07:30:00+00:00",
+          "title": "話題株ピックアップ【夕刊】（3）：ＩＮＰＥＸ、フィスコ、インテＧ - 株探",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wU1NyMGE3ZFp1blROdFhfaUtULXM4RE9TZmRVeWRJVzF5cXd2MjdtN1lBWWl5ZklXOHVHakIzOXRwcS1aVWNrRjhINkhxWDVYMFI0NFhicmVPR0g2Wnhxag?oc=5",
+          "pubDate": "2026-12-29T06:53:21+00:00",
+          "categories": []
+        },
+        {
+          "title": "12月の株主優待で「総額500万円を山分け」！対象となる銘柄と1人当たりの金額は？(あるじゃん（All About マネー）) - Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnRkcTN4a01BeEhlUXBGTGQ5Vm41cjRPNml2QVRJbjh3RWoxZmdqckJQNFBzcnZsOUxMYnpkUU5lWEJNUmdrZUJDZ3l0bmRLbF9XM25EWFpXd2VXa3NNeEZrNzFuVlFON0VXbzFnQk0yWGRudl9vT1NtUEhyYW8wN1hhcWxDeTg?oc=5",
+          "pubDate": "2026-12-08T08:00:00+00:00",
           "categories": []
         },
         {
@@ -3881,9 +3705,21 @@
           "categories": []
         },
         {
-          "title": "話題株ピックアップ【夕刊】（3）：ＩＮＰＥＸ、フィスコ、インテＧ - 株探",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wU1NyMGE3ZFp1blROdFhfaUtULXM4RE9TZmRVeWRJVzF5cXd2MjdtN1lBWWl5ZklXOHVHakIzOXRwcS1aVWNrRjhINkhxWDVYMFI0NFhicmVPR0g2Wnhxag?oc=5",
-          "pubDate": "2026-12-29T06:53:21+00:00",
+          "title": "純金を活用した株主優待制度の導入検討開始に関するお知らせ - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3TGRUYnppYVhoRFZaaEl4bXREbW1pTHhjTzhYUWpBdC1vU0FfRkpXQTZVZGFpUF9YSXpERWJwTkk4eFFyeTRPT0NnOGdhUC01NFFDaDhfaFlZZ3hLR0VRMjVQQXZqRjNObEhj?oc=5",
+          "pubDate": "2026-10-07T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【東京海上HD株】10月「1株→15株」に分割！ 100株購入が「81万円→5万5000円」になり、さらに「優待で電子マネー7500円分」が開始…筆者が実際に購入してみてどうだった？【2026年買って良かった株】（ファイナンシャルフィールド） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43R20zeUl0THEtUk5aY1o0c2Vaa0kxNzhMbkFnRWNuNWIyQ3JlZ2RJRW9mbndCb3Zablhid2hTMGlGRHJWYUxKdXlOeWNDaGI3WG5QV0ZxcG1qTDRDMGFZN0I4Qk1Wb3U4Y1lMUlhGYjlobng4WnlHMVlmUnZRZFU?oc=5",
+          "pubDate": "2026-12-29T04:40:09+00:00",
+          "categories": []
+        },
+        {
+          "title": "2026年自社株買い決議27兆円超で需給の支え、TOPIX改革の新規採用組は「材料出尽くし」の動き ニッセイ基礎研究所 森下氏インタビュー - トウシル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IRXY1UWpteHVNNlpqbEQwMkxxSkgxUUp1VUVId1BPOVZTdUdKb0NGbmpUMGdma0JNVTNLWncydjBmbDUwajJDRjdJM2ctWXlXc0MwV1JVWHZSUQ?oc=5",
+          "pubDate": "2026-12-29T07:30:00+00:00",
           "categories": []
         },
         {
@@ -3923,9 +3759,9 @@
           "categories": []
         },
         {
-          "title": "2026年、「日本買い」だった海外勢 株も債券も歴史的ペース - トウシル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUT25qbWRXRlltMlQ3Ulo1NllTSk8yanMzejJpdzBQMU5hTkpfaFJlNGZQSWZfUkNZTkpaVEZmenlCci1UXzE2UXVPMXZwUEc4QkJnVWJ3YkRXdw?oc=5",
-          "pubDate": "2026-12-28T07:00:00+00:00",
+          "title": "船井総研ホールディングス[9757]：株主優待制度の変更及び新制度導入に関するお知らせ 2026年10月23日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FREVSYmJpZWNFZ0lmd2dNeThwNVdnVjJ3N3lHT2JMdEhkU1ZuNmwzYUdOSmM3bHg4a0hsQ25FYV9qemxPR3FvZTBZVVVNRm1HeE5pbjA4bGFISmdhT2lPakdRcjhqVkdsTVE?oc=5",
+          "pubDate": "2026-10-23T07:00:00+00:00",
           "categories": []
         },
         {
@@ -3941,21 +3777,21 @@
           "categories": []
         },
         {
-          "title": "船井総研ホールディングス[9757]：株主優待制度の変更及び新制度導入に関するお知らせ 2026年10月23日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FREVSYmJpZWNFZ0lmd2dNeThwNVdnVjJ3N3lHT2JMdEhkU1ZuNmwzYUdOSmM3bHg4a0hsQ25FYV9qemxPR3FvZTBZVVVNRm1HeE5pbjA4bGFISmdhT2lPakdRcjhqVkdsTVE?oc=5",
-          "pubDate": "2026-10-23T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "ＳＡＮＫＯ ＭＡＲＫＥＴＩＮＧ ＦＯＯＤＳ[2762]：株主優待品決定に関するお知らせ（2026年12月末基準） 2026年12月3日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wSlBQaG1QN1c0aF9BcTM2eGY4eDRiRU1YVmVVVDQ0RVN1UG53QnhkRjVkV0Z2U3pCakJ1QUdJUEhEZExqR1pyeFhJemI4c0hDS1NaUUEtY0FVTVRzLUFrM0ZEOFktMWRiMWc?oc=5",
-          "pubDate": "2026-12-03T08:00:00+00:00",
+          "title": "2026年、「日本買い」だった海外勢 株も債券も歴史的ペース - トウシル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUT25qbWRXRlltMlQ3Ulo1NllTSk8yanMzejJpdzBQMU5hTkpfaFJlNGZQSWZfUkNZTkpaVEZmenlCci1UXzE2UXVPMXZwUEc4QkJnVWJ3YkRXdw?oc=5",
+          "pubDate": "2026-12-28T07:00:00+00:00",
           "categories": []
         },
         {
           "title": "ロゴスホールディングス[205A]：「多階建てシェア型株主優待」の特別基準日（2026年11月30日）における 対象株主数確定に関するお知らせ 2026年12月8日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oR0hBUHZpbmZ3NThpbXR3eUhrR3ZfSVhFT0FaTkJzSHJpczlLN1lRYU1wc2JjdVRSeWVvWVZWUjhlWlJid3cwNzZkd0lsamZwMGdRbXd5Z0hHdkFoUFFEZkFWMXA2LUpnS3c?oc=5",
           "pubDate": "2026-12-08T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "ＳＡＮＫＯ ＭＡＲＫＥＴＩＮＧ ＦＯＯＤＳ[2762]：株主優待品決定に関するお知らせ（2026年12月末基準） 2026年12月3日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wSlBQaG1QN1c0aF9BcTM2eGY4eDRiRU1YVmVVVDQ0RVN1UG53QnhkRjVkV0Z2U3pCakJ1QUdJUEhEZExqR1pyeFhJemI4c0hDS1NaUUEtY0FVTVRzLUFrM0ZEOFktMWRiMWc?oc=5",
+          "pubDate": "2026-12-03T08:00:00+00:00",
           "categories": []
         },
         {
@@ -3971,71 +3807,17 @@
           "categories": []
         },
         {
-          "title": "【日本株】2026年の｢大型株の株価上昇率ランキング｣ベスト10！ AI株だけでなく消費や人材関連なども上位にランクインし、投資判断が“強気”の銘柄も多数！ - ダイヤモンド・オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IaUdYUnFOMndwa0l2WmlQZmktQTYtNl80RldmVmNXVEJTX0xZSjJKeGhDZVViblNlUjN0aG1iLVd5dlNWc0xyU3FjeEVrX0xZYTMw?oc=5",
-          "pubDate": "2026-12-27T23:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "株主優待、1年以上保有で優待利回り最大6％・最大35,000円へ。「いきなり！ステーキ」など130店舗で利用可能に - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04LUJkcXRId3MtQ1BMM2haTWlnR3ktSXg4MlVlUTYxNW5EZUZhWE8ta3lnTTFialVkNWJXUVVmWFVaM2ZYZk5sM2xTV1NxazhIbUNhVmY2NFdsamlxNFZTYmFhSWFGM2ctdUZ3?oc=5",
-          "pubDate": "2026-11-17T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "【株主優待】桐谷さんおすすめの｢1月･2月の株主優待株｣2銘柄！ 配当＋優待利回り＝5％超の｢トーホー｣、長期保有で優待券の額面が2倍になる｢コシダカ｣に注目 - ダイヤモンド・オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55ZDVFZUJ6YzM0WkFjTzlIbWVVUWdUMXRsQmpqSTZDREJjR1F0bDNlUGJocU53MDNXRi0tOUJYUTA3c01fVGtXOGNYZm8yaG84QjhV?oc=5",
-          "pubDate": "2026-12-06T08:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "〈2026年5月〉株主優待 新設・拡充61社！銘柄表と注目2銘柄 - SBI証券",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvMFZOMUpmSTJLTFZLdm8waFp5VjgzaEREc0ZjLVFZVHl4VlBUdF9TZm9tUy02WTlMX1pJUGFlSjVDRzBRdlhIZV9WSDBBMXBqcGR0clNNZnctS1VkMXZzVWJreG11ekFaamR5ZlNXcVhKemFvYzkzbWFQcDNvUDA?oc=5",
           "pubDate": "2026-06-26T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "〈2026年6月〉株主優待 新設・拡充27社！注目銘柄をご紹介 - SBI証券",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtdlZ1SU8yRC1VV3RTWVFhdTM4LWZGWWxPb2UySFE0aVRyM0J6ck9WRkplRzRsLTZxZFIwU0ZkV2NxSGVGYkVXay1HcUMtTTNoVjAyX2lTeE1nVHVidUdCZnhGNGduX2JnVXQzbzVURjh4YXRrSUZpYVdvM1c0Rzg?oc=5",
-          "pubDate": "2026-07-24T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "2027年の日本株はどうなる？2026年相場の振り返りと2027年の上値見通し - トウシル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HUnRJd0h0c3FwZE9Ed0wzTDNkYTVqRnVTZGlycHVyWmFFZGN2NUlXTlhxOXc5UEhzcC00Ylg3SFZENG5FOU1CaWs3dUEwc3I0MnNvSi0wZ3Rldw?oc=5",
-          "pubDate": "2026-12-28T03:10:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "【1月株主優待】高配当や少額銘柄など…優待マニアまる子さん厳選、2027年最初の「お宝6銘柄」 - トウシル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51RHc4ZzBLOU1sSjByMVRhSlJpa0E2WWwtRlVnRTRkMlptWm11NDZOWGktbnp2aWIyQjhkQWl4Rkp3OTJvVFdQQ1Bvc2p2NXBCYlhyN2ZzNDZyQQ?oc=5",
-          "pubDate": "2026-11-26T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "2026年8月期株主優待の内容決定に関するお知らせ | 霞ヶ関キャピタル株式会社のプレスリリース - PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nOVZBYk1XN0dEOVJ1emRZVnNsUXE1Tnk2ZmcwWnFLYUhkN0p4aGlGUzhFRWE3aThUSDlhN3FRM2psQVgwbWVlbDQwNUVHSjdQanF3cndTdmd0ZjFvbWVXTTdzT2gzcVlvR25N?oc=5",
-          "pubDate": "2026-10-05T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "日本株：2027年成長テーマ！AI銘柄の影響で電力エネルギー3社にも要注目（窪田真之） - トウシル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZWxReVloUm1zM2hLMUI5aGtTN2l0eVdyblpHeFFMZWZMeDVBRFBIM2M4djhraUpveTA3MC0wS3FOcVY4em9kTndEeUVfUDcyZGhIRzF1ZnRPUQ?oc=5",
-          "pubDate": "2026-12-28T23:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "コパ･コーポレーション、株主優待を新設して優待利回り＝9.6％に！ 300株で｢QUOカードPay｣9000円分のがもらえることになり、夜間取引でストップ高に！ - ダイヤモンド・オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nSHJVVkp0UG1aRS1vSjkyajhZWFVyMDhVSDV0U0oxM3kwWExWcWYyZWpzM0h0SFZXWE44VnNzYzVjb1lkUENxbHhqQU1UczhoeXNn?oc=5",
-          "pubDate": "2026-11-29T08:00:00+00:00",
           "categories": []
         }
       ]
     },
     "https://news.google.com/rss/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%20%E9%81%93%E3%81%AE%E9%A7%85&hl=ja&gl=JP&ceid=JP:ja": {
       "status": "ok",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
           "title": "年末年始営業のお知らせ - 北の道の駅",
@@ -4086,12 +3868,6 @@
           "categories": []
         },
         {
-          "title": "道の駅あっさぶの指定管理者が、1日から「素敵な過疎づくり」に変更 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vbERwTHhqNDlKVnRSZ0dETVAxT1JfWkRYSTBPaTdyVkMyMlEtSllpYWo4MnRSMW54by1lbTI1VWR1eFRtRi1uaHp2bFFHWkwxdjZoR195Zjk5Zw?oc=5",
-          "pubDate": "2026-12-02T08:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "スタンプラリー2025の結果概要を発表します - 北の道の駅",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yemN2bmNmQUtySkJScE9hR1VLZzRYV2RCVHZlanF0VHJXWWI1dHpDVEplX29LWVFHMkhNbW8xWWhLS1FHWFo1VWRDMGdjRC00TzhvY1NfOA?oc=5",
           "pubDate": "2026-08-18T07:00:00+00:00",
@@ -4134,6 +3910,12 @@
           "categories": []
         },
         {
+          "title": "期間限定販売「ラスク」も好評です - 北の道の駅",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FdHlwbEZFal9wMnh1dHVqODFnbEdUbVZhVWR2VlRiV3EtdlJ4dWVnb0NYeTdhTHhsUHhUS1VIRHB5cjIzRE9rRVpMMEJ5QXM5LVZSUXVoUWpsY0dfaHdMY21FRzhWajFJSW8zQw?oc=5",
+          "pubDate": "2026-11-22T08:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "ソフトクリーム価格改定のおしらせ - 北の道の駅",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kMENqRHdUOU1sallwQUlTbVNEMHBhcE9yMk9aR2psUU9DaUUtRF9LMnd6RUI1aGQ3bUg5Uk00dEpmMWU5OWp4b0poeUJseTBCU3FXeWZDeWtNQlpfWFBJcFFDM1k5Rmp0elBQUFptV3Q?oc=5",
           "pubDate": "2026-06-15T07:00:00+00:00",
@@ -4152,9 +3934,9 @@
           "categories": []
         },
         {
-          "title": "海の幸がふんだんに！大北海道展 道の駅やまがた蔵王 - YTS山形テレビ",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGVGN1aGlpZzdzblhRSEgyejRISVhYLTZ2NWVSc3RhdWtPMHNJcExOaWZLc1U4SG4xWFBXaHE3ckJ4bERpZ3dBTGVlWEZYRWJI?oc=5",
-          "pubDate": "2026-12-01T08:00:00+00:00",
+          "title": "道の駅あっさぶの指定管理者が、1日から「素敵な過疎づくり」に変更 - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vbERwTHhqNDlKVnRSZ0dETVAxT1JfWkRYSTBPaTdyVkMyMlEtSllpYWo4MnRSMW54by1lbTI1VWR1eFRtRi1uaHp2bFFHWkwxdjZoR195Zjk5Zw?oc=5",
+          "pubDate": "2026-12-02T08:00:00+00:00",
           "categories": []
         },
         {
@@ -4164,27 +3946,21 @@
           "categories": []
         },
         {
-          "title": "根室道の駅 駐車場ごみ箱撤去へ ヒグマ誘引、マナー違反も 北海道根室市（釧路新聞電子版） - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NWXgxM3FnVmp3enEyRXN6WWZ6ZmJGRHZDVlRFWWlPdG13Z1l1cXcxWHJocVpGSlpJYll4QjhfdmswcENCWEx6Rm1IT0hzc05RbS1DeUkzNktlTnpOb3lRaVViYjJwSktFUF9mS21kVWV2WkRNLTM4eUZtZFhRbWM?oc=5",
-          "pubDate": "2026-12-24T23:30:00+00:00",
-          "categories": []
-        },
-        {
           "title": "ソフトクリームのキャンペーンが大変好評です - 北の道の駅",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3TG5rcmt0SU52NUEzYzJoMGE5czRIU1JMekdmZUU4QTlLZ1hQU1pWLWY1azl1WjNub2dyakJWbDl3M2xVQ1hRMTYxVXY1UmZSNXd1QVJ5TktLV18xRFk2V0lpWVlGaTBuQmxyYw?oc=5",
           "pubDate": "2026-10-13T07:00:00+00:00",
           "categories": []
         },
         {
-          "title": "期間限定販売「ラスク」も好評です - 北の道の駅",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FdHlwbEZFal9wMnh1dHVqODFnbEdUbVZhVWR2VlRiV3EtdlJ4dWVnb0NYeTdhTHhsUHhUS1VIRHB5cjIzRE9rRVpMMEJ5QXM5LVZSUXVoUWpsY0dfaHdMY21FRzhWajFJSW8zQw?oc=5",
-          "pubDate": "2026-11-22T08:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "滝川らんフェスタを10/3(土)、10/4(日)に開催します！ - 北の道の駅",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NVk5UaWpJWmNFWWVVV0F4VEtJLVVvUEwtUmRERVY4Q0E3UTRRN1VFOHpteU5rdHZFNVV1MUNKYnZfYWVLZWFMYjcxb3NhSVllSHA3UGl6bWYzbDUxSy1UNWlRZXVuNE5nem1jVWY3WGU?oc=5",
           "pubDate": "2026-09-28T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "海の幸がふんだんに！大北海道展 道の駅やまがた蔵王 - YTS山形テレビ",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGVGN1aGlpZzdzblhRSEgyejRISVhYLTZ2NWVSc3RhdWtPMHNJcExOaWZLc1U4SG4xWFBXaHE3ckJ4bERpZ3dBTGVlWEZYRWJI?oc=5",
+          "pubDate": "2026-12-01T08:00:00+00:00",
           "categories": []
         },
         {
@@ -4212,14 +3988,8 @@
           "categories": []
         },
         {
-          "title": "【北海道・千歳】年末はお米10kgが当たる「11.11秒」の運試し、 年始は新年早々鮭が2倍！？丼もパンもラーメンも“鮭増し”に！ 道の駅サーモンパーク千歳で新春イベント... - アットプレス",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sUV96OWlNU2NfSl9Nb29QM1dqQ2VxZUN1T0p3eFZITVJ2Z2VIZWVWWVAyRU5nOU5wd29rTzVJeHp1cHNrZ2k5N3BUdHBMZw?oc=5",
-          "pubDate": "2026-12-28T06:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "根室道の駅 駐車場ごみ箱撤去へ ヒグマ誘引、マナー違反も 北海道根室市 (釧路新聞電子版) - Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYS1KbXJVOEFma1hYMjRYalk2OHp5bjVTYkRwR3psOE1ldThUWXNQempvQnZzQVZOYTRkMHVmaDFfY0xwZTU1aTVhN0w2Q0ZySEY3QndvZ2lPaDlFWFFEREtQSkxUQWVGUFY2Uk1FbmJfbXhSUWF2SHNqSWs3d0wzSGhmVmhILUdyQnByOWRB?oc=5",
+          "title": "根室道の駅 駐車場ごみ箱撤去へ ヒグマ誘引、マナー違反も 北海道根室市（釧路新聞電子版） - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NWXgxM3FnVmp3enEyRXN6WWZ6ZmJGRHZDVlRFWWlPdG13Z1l1cXcxWHJocVpGSlpJYll4QjhfdmswcENCWEx6Rm1IT0hzc05RbS1DeUkzNktlTnpOb3lRaVViYjJwSktFUF9mS21kVWV2WkRNLTM4eUZtZFhRbWM?oc=5",
           "pubDate": "2026-12-24T23:30:00+00:00",
           "categories": []
         },
@@ -4236,21 +4006,9 @@
           "categories": []
         },
         {
-          "title": "【画像】開発に1年以上！ 北海道「道の駅あいおい」に地元食材を使ったご当地ラーメンが登場 2/4 - ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fWWlRUklBYk1mamtOOTJBQ2JoT2ZVQ1gzSkhSWGphLWUtZjk2cW5ZTkxxWWFxbjYwVV9WRkZ2VTZ5VDYtMzhxZmdGMmMta3hvVkgtM19Yd2IxeU9fTWZIMGkzMll6T1AyZzM0YjRJVDEzNHFDY1o4bC1wbGw?oc=5",
-          "pubDate": "2026-12-25T03:30:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "【画像】開発に1年以上！ 北海道「道の駅あいおい」に地元食材を使ったご当地ラーメンが登場 4/4 - ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kd2NkZ2w3N1VlREluSDV4dm1UV2RyMlBVQzBiMG91a20tVTBSNVpjQW9oQ0h1OGpiejE4cVYtNzNHZ1NxTVpsNlV1TlBNQVNlM1Q3bWtERHkxMGpwcU1PaE5EdHNtWmJmVC00b0FjaFFydFFsZjRzdU4xX0Q?oc=5",
-          "pubDate": "2026-12-25T03:30:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "北海道・陸別町で記録された「マイナス32.1度」 公式Xアカウントで公開された道の駅の温度計に1万“いいね” - au Webポータル",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41ZE5nRld2RjEwamd4dG5kWjlUc19WSDdjTS1XeWxKQUdrdmVKNi1LLXpDRDAtUDZhbkJRQkZPZmJwU2xzVWFKakhtUWl4ajhlVUxqSmRMU0Q0SkRIWVpVSHp0NmhkckN2MU5lYlVn?oc=5",
-          "pubDate": "2026-12-28T08:22:25+00:00",
+          "title": "【北海道・千歳】年末はお米10kgが当たる「11.11秒」の運試し、 年始は新年早々鮭が2倍！？丼もパンもラーメンも“鮭増し”に！ 道の駅サーモンパーク千歳で新春イベント... - アットプレス",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sUV96OWlNU2NfSl9Nb29QM1dqQ2VxZUN1T0p3eFZITVJ2Z2VIZWVWWVAyRU5nOU5wd29rTzVJeHp1cHNrZ2k5N3BUdHBMZw?oc=5",
+          "pubDate": "2026-12-28T06:00:00+00:00",
           "categories": []
         },
         {
@@ -4290,9 +4048,9 @@
           "categories": []
         },
         {
-          "title": "道の駅「江差かもめ島」 地元海産物と体験観光で差異化目指す 27年6月開業 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4aHptUTB6T2lxb2R3Wk1JbjkxVy1jLUw2QzN2Z05NRDhyVWFBa3ZsVGdKaDU3dWNFOHBIWk9ZeGZ0b1pGRlVjUU1XV29ITHRuOW9oTFQ2X3J3dw?oc=5",
-          "pubDate": "2026-09-28T07:00:00+00:00",
+          "title": "北海道・陸別町で記録された「マイナス32.1度」 公式Xアカウントで公開された道の駅の温度計に1万“いいね” - au Webポータル",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41ZE5nRld2RjEwamd4dG5kWjlUc19WSDdjTS1XeWxKQUdrdmVKNi1LLXpDRDAtUDZhbkJRQkZPZmJwU2xzVWFKakhtUWl4ajhlVUxqSmRMU0Q0SkRIWVpVSHp0NmhkckN2MU5lYlVn?oc=5",
+          "pubDate": "2026-12-28T08:22:25+00:00",
           "categories": []
         },
         {
@@ -4302,9 +4060,21 @@
           "categories": []
         },
         {
+          "title": "根室道の駅 駐車場ごみ箱撤去へ ヒグマ誘引、マナー違反も 北海道根室市 (釧路新聞電子版) - Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYS1KbXJVOEFma1hYMjRYalk2OHp5bjVTYkRwR3psOE1ldThUWXNQempvQnZzQVZOYTRkMHVmaDFfY0xwZTU1aTVhN0w2Q0ZySEY3QndvZ2lPaDlFWFFEREtQSkxUQWVGUFY2Uk1FbmJfbXhSUWF2SHNqSWs3d0wzSGhmVmhILUdyQnByOWRB?oc=5",
+          "pubDate": "2026-12-24T23:30:00+00:00",
+          "categories": []
+        },
+        {
           "title": "大収穫祭開催のお知らせ🌾 - 北の道の駅",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uU000MXRhUWRvZ1czSjcxSXRjSEZfNXFjVnlMUk9lUXplUFNSOGxaVHRROWdjWVB2WUNYb1Z2Y25DaGxuX0ZFM0Q5VDNDdThka25BcEpub2FzUVFFeEpiU2k1aGZxWG52NHNKTzRWVHY?oc=5",
           "pubDate": "2026-09-23T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "【画像】開発に1年以上！ 北海道「道の駅あいおい」に地元食材を使ったご当地ラーメンが登場 2/4 - ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fWWlRUklBYk1mamtOOTJBQ2JoT2ZVQ1gzSkhSWGphLWUtZjk2cW5ZTkxxWWFxbjYwVV9WRkZ2VTZ5VDYtMzhxZmdGMmMta3hvVkgtM19Yd2IxeU9fTWZIMGkzMll6T1AyZzM0YjRJVDEzNHFDY1o4bC1wbGw?oc=5",
+          "pubDate": "2026-12-25T03:30:00+00:00",
           "categories": []
         },
         {
@@ -4326,15 +4096,21 @@
           "categories": []
         },
         {
-          "title": "本日から３日間20周年記念切符配布 - 北の道の駅",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uNjcxTjlKX1VOVEVjS3l6cm14bjZqVG5XWFRuQ2FieEJSbGJaQUlub1c0RERVellzWHZEZ19BU3FsRkFqUUJHQnFWUUlxeHA1T3hTaWNtaG5Hd1I2aEZjdkU1MW1JUUszTzJnZA?oc=5",
-          "pubDate": "2026-08-07T07:00:00+00:00",
+          "title": "【画像】開発に1年以上！ 北海道「道の駅あいおい」に地元食材を使ったご当地ラーメンが登場 4/4 - ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kd2NkZ2w3N1VlREluSDV4dm1UV2RyMlBVQzBiMG91a20tVTBSNVpjQW9oQ0h1OGpiejE4cVYtNzNHZ1NxTVpsNlV1TlBNQVNlM1Q3bWtERHkxMGpwcU1PaE5EdHNtWmJmVC00b0FjaFFydFFsZjRzdU4xX0Q?oc=5",
+          "pubDate": "2026-12-25T03:30:00+00:00",
           "categories": []
         },
         {
-          "title": "寒空に咲く温かな光輪 道の駅おとふけ 「冬華火」1500発 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9POVVSQ0NreHktM1loei1helRwcThqUlBQWUhIejh3Y0x3MHlJdDJFc2tFOWxWS1lNS2pwNUtkMmtjVEZrTDR6NHhJN3RnQTNNY1Nta2lkQy1vZw?oc=5",
-          "pubDate": "2026-12-12T08:00:00+00:00",
+          "title": "道の駅「江差かもめ島」 地元海産物と体験観光で差異化目指す 27年6月開業 - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4aHptUTB6T2lxb2R3Wk1JbjkxVy1jLUw2QzN2Z05NRDhyVWFBa3ZsVGdKaDU3dWNFOHBIWk9ZeGZ0b1pGRlVjUU1XV29ITHRuOW9oTFQ2X3J3dw?oc=5",
+          "pubDate": "2026-09-28T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "本日から３日間20周年記念切符配布 - 北の道の駅",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uNjcxTjlKX1VOVEVjS3l6cm14bjZqVG5XWFRuQ2FieEJSbGJaQUlub1c0RERVellzWHZEZ19BU3FsRkFqUUJHQnFWUUlxeHA1T3hTaWNtaG5Hd1I2aEZjdkU1MW1JUUszTzJnZA?oc=5",
+          "pubDate": "2026-08-07T07:00:00+00:00",
           "categories": []
         },
         {
@@ -4362,12 +4138,6 @@
           "categories": []
         },
         {
-          "title": "【北海道・千歳】年末はお米10kgが当たる「11.11秒」の運試し、年始は新年早々鮭が2倍！？丼もパンもラーメンも“鮭増し”に！道の駅サーモンパーク千歳で新春イベント「しゃけましておめでとう2027」開催！ - 千葉テレビ放送株式会社",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiU2haWGhJcHdzUUlmSjlRVVI2X21uX2lIdm83RjkxRHdiN181WTEydXBydTdEdVV3cThXQWNIczkwd3ZQejloYTI4blZmbThCWTBYR1hDX3BJdlV2S21N?oc=5",
-          "pubDate": "2026-12-28T06:02:31+00:00",
-          "categories": []
-        },
-        {
           "title": "道の駅「スワン44ねむろ」休館日増 人手不足が理由 市議会で氏が説明 - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hdVctbmh3MWVVdGFkOWdVMTE2dzZYTG83bGJXd3BJNGFBZEJmc0FTUEl6S2dxM0tUUXBkQW15TWZHdmR5VHlhZ05HZ1NNTzRLLTNSd05hbTcwdw?oc=5",
           "pubDate": "2026-12-18T08:00:00+00:00",
@@ -4386,9 +4156,9 @@
           "categories": []
         },
         {
-          "title": "【アイドルマスターシリーズ】北海道鹿追町「ふたマス!!!!!!」倉本千奈のグッズが1月9日(土)から道の駅しかおいで販売開始！ふるさと納税の返礼品にも登場！ - アイドルマスター",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OZ1RxcjI3LUY4cWVrX0ZVVkgwdHc1eTdlLWJUYUl0M3JwYWtuQnlDd0FzZG40VDZEa3ZqVU03OGNqdzFfOXpxblVBdHFtNnd4Z01ROS0wUQ?oc=5",
-          "pubDate": "2026-12-25T02:39:29+00:00",
+          "title": "【北海道・千歳】年末はお米10kgが当たる「11.11秒」の運試し、年始は新年早々鮭が2倍！？丼もパンもラーメンも“鮭増し”に！道の駅サーモンパーク千歳で新春イベント「しゃけましておめでとう2027」開催！ - 千葉テレビ放送株式会社",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiU2haWGhJcHdzUUlmSjlRVVI2X21uX2lIdm83RjkxRHdiN181WTEydXBydTdEdVV3cThXQWNIczkwd3ZQejloYTI4blZmbThCWTBYR1hDX3BJdlV2S21N?oc=5",
+          "pubDate": "2026-12-28T06:02:31+00:00",
           "categories": []
         },
         {
@@ -4440,6 +4210,12 @@
           "categories": []
         },
         {
+          "title": "【アイドルマスターシリーズ】北海道鹿追町「ふたマス!!!!!!」倉本千奈のグッズが1月9日(土)から道の駅しかおいで販売開始！ふるさと納税の返礼品にも登場！ - アイドルマスター",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OZ1RxcjI3LUY4cWVrX0ZVVkgwdHc1eTdlLWJUYUl0M3JwYWtuQnlDd0FzZG40VDZEa3ZqVU03OGNqdzFfOXpxblVBdHFtNnd4Z01ROS0wUQ?oc=5",
+          "pubDate": "2026-12-25T02:39:29+00:00",
+          "categories": []
+        },
+        {
           "title": "道の駅「阿寒丹頂の里」収益化を要望 釧路・木村市議 - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGZjBCVHVYM2dDYTNkVzhCWW11UUU1ZlVpTk5md3FFTVhaYkpDWlRSaXktTS1vNzEybUF1ck9sS1NjbmZPN196X3A4MVNzMUlMMDlfZ0NIYW9DZw?oc=5",
           "pubDate": "2026-11-27T08:00:00+00:00",
@@ -4449,18 +4225,6 @@
           "title": "【山形】海の幸がふんだんに！大北海道展 道の駅やまがた蔵王（YTS山形テレビ） - Yahoo!ニュース",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pb2dxTGV3X2ZrZDhJY2NyODZrNGQtUnhlVHpFbTlROVdoTE96eVZrWC1NcWUzWlplNTdya3p3WmloVVd2V21tV1Y4S1hfQ2RTV0I5UGw2ZTFsaDZmbnhzTG9YelpZeHZabFc3YUZtUU16aUQyWWJpTkdMTGtQZEU?oc=5",
           "pubDate": "2026-12-02T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "北海道・陸別町で記録された「マイナス32.1度」 公式Xアカウントで公開された道の駅の温度計に1万“いいね” - 千葉テレビ放送株式会社",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OZFo0UHdTZkZibGx4SXF0Q1pmeHFXR214amtkdUVVSE5uRnVLNTBJN1dIMk0wOEpidmdyQXpfbXEtNDVNcXgtYTN2aHZleTcyZEZ5XzRsNkpFd0doMHU0?oc=5",
-          "pubDate": "2026-12-28T08:22:26+00:00",
-          "categories": []
-        },
-        {
-          "title": "道の駅、手稲山口地区の活性化期待 札幌市に要望 新幹線要対策土受け入れ - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZFJZNXNsWVo4WWRCSTlxTnpNVVBMZGdxM25ZMmhaRm81VWs2bkhPZFNtZjJTOWtvS242UmcwcU9EV0RJdkNsd081SWZrZk01S0ZucjIwSnhTdw?oc=5",
-          "pubDate": "2026-12-01T08:00:00+00:00",
           "categories": []
         },
         {
@@ -4476,6 +4240,24 @@
           "categories": []
         },
         {
+          "title": "北海道・陸別町で記録された「マイナス32.1度」 公式Xアカウントで公開された道の駅の温度計に1万“いいね” - 千葉テレビ放送株式会社",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OZFo0UHdTZkZibGx4SXF0Q1pmeHFXR214amtkdUVVSE5uRnVLNTBJN1dIMk0wOEpidmdyQXpfbXEtNDVNcXgtYTN2aHZleTcyZEZ5XzRsNkpFd0doMHU0?oc=5",
+          "pubDate": "2026-12-28T08:22:26+00:00",
+          "categories": []
+        },
+        {
+          "title": "北海道：赤井川村の道の駅「あかいがわ」管理者不在で閉鎖、来月以降で村議会が議案否決：地域ニュース - 読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56R1R6R2Vyc2dPZEJIeGMxY1R3RkpOTXd0VGJkVW41TFoyUWZsSld4MG5oRUhyQmNweXZXYWp0QVVMX0ZuUkdMQnVaMW03c1BsNnd1VEJnUjdmQVpMNE1ENlY5Y2tQdjAyNFNfdFN6YXVMWVdN?oc=5",
+          "pubDate": "2026-03-18T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "道の駅、手稲山口地区の活性化期待 札幌市に要望 新幹線要対策土受け入れ - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZFJZNXNsWVo4WWRCSTlxTnpNVVBMZGdxM25ZMmhaRm81VWs2bkhPZFNtZjJTOWtvS242UmcwcU9EV0RJdkNsd081SWZrZk01S0ZucjIwSnhTdw?oc=5",
+          "pubDate": "2026-12-01T08:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "「道の駅 275つきがた」温泉とご当地グルメを楽しむ｜北海道｜るるぶ&more. - るるぶWeb",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sbHJIQmRhUU1JaWVkRlJqdjAxOWtxcXExQWU4Tl9rd0xnUERRVW1NWmJDS0w1dEtIS3I1d0hwb0JmSlZmZjBBb050M2dzZURV?oc=5",
           "pubDate": "2026-06-24T07:00:00+00:00",
@@ -4485,18 +4267,6 @@
           "title": "RSC(上川北部道の駅連携）新ピンズ発売！ - 北の道の駅",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCTkRoMVdnRDF0bVFpSFVfd0xtZ0xSOUlNU0FXSlVYTmhSYkJBb0pGUlQtbmh6Sjk4V01fQ19hc3pEREtCdXJzNDlKcWNYaE5YUVlqd25OdVUxU3BtVGZWbG5WdEpoMmFfN0hfckN3?oc=5",
           "pubDate": "2026-04-22T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "北海道の旬の味覚を集めた物産展はじまる 道の駅やまがた蔵王で今月8日まで開催（山形市） - TBS NEWS DIG",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fdkc0Sjh1VGMydGFwRG85Y1FON3c4NU83aHdUVG5qTTVxc2p3TDBmeWtOMmYxVE5SZ2RrUnpDajNDWkJvSmRzeDg4SkJMRHpybUczM29rRQ?oc=5",
-          "pubDate": "2026-12-01T08:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "道の駅を物流拠点に、北海道が地域配送実証 - LOGISTICS TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZzY5M1BQXy1DNjFGcWlTTFpwTjBoNUtIVmZYeU1HcVhLalVxUXg1TWFMLV9NR3dUdnV0VlpQR2J0SzBUVk5nTkVR?oc=5",
-          "pubDate": "2026-12-01T08:00:00+00:00",
           "categories": []
         },
         {
@@ -4518,15 +4288,27 @@
           "categories": []
         },
         {
-          "title": "北海道：赤井川村の道の駅「あかいがわ」管理者不在で閉鎖、来月以降で村議会が議案否決：地域ニュース - 読売新聞",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56R1R6R2Vyc2dPZEJIeGMxY1R3RkpOTXd0VGJkVW41TFoyUWZsSld4MG5oRUhyQmNweXZXYWp0QVVMX0ZuUkdMQnVaMW03c1BsNnd1VEJnUjdmQVpMNE1ENlY5Y2tQdjAyNFNfdFN6YXVMWVdN?oc=5",
-          "pubDate": "2026-03-18T07:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "道の駅おとふけ なつぞらのふる里の移転開業後の来場者数が700万人を達成しました - 音更町",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZE1ITlR1MW9mZUtWaFdBZkNMS0Nnd2JSNFZzMl9TRUluZ2c0dmo1MnU1UWJUaWtDX0FhR1pQYmdfbmFIcTEyeHk3RWtCRUVLMWl2M2VTTDlfejRyYU5Jcmd1OTNOU0p2Y2JTV2NvSVlyVjBGdHQxSUgweDRpbG5LN0lvN18?oc=5",
           "pubDate": "2026-10-22T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "北海道の旬の味覚を集めた物産展はじまる 道の駅やまがた蔵王で今月8日まで開催（山形市） - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fdkc0Sjh1VGMydGFwRG85Y1FON3c4NU83aHdUVG5qTTVxc2p3TDBmeWtOMmYxVE5SZ2RrUnpDajNDWkJvSmRzeDg4SkJMRHpybUczM29rRQ?oc=5",
+          "pubDate": "2026-12-01T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "「道の駅あいおい」フードコートメニュー大幅リニューアルのお知らせ - PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14cFFHZ3dZT1BWODJWZk84SXg0SkUxU3liQ2l4dFJLMDJaVFlScFN3TFJHcXVtVW1CZmZtX0JYakJoQU81YlRZT3JWTnVFajQwWnVQNzdSTWsxSUwtQW4zNjUyNGE2WmJDYV8w?oc=5",
+          "pubDate": "2026-07-01T07:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "道の駅を物流拠点に、北海道が地域配送実証 - LOGISTICS TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZzY5M1BQXy1DNjFGcWlTTFpwTjBoNUtIVmZYeU1HcVhLalVxUXg1TWFMLV9NR3dUdnV0VlpQR2J0SzBUVk5nTkVR?oc=5",
+          "pubDate": "2026-12-01T08:00:00+00:00",
           "categories": []
         },
         {
@@ -4542,9 +4324,9 @@
           "categories": []
         },
         {
-          "title": "厚田名物たこ飯、冷凍でもどうぞ 道の駅で販売開始 - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hLVRlaDlCWnllZEFLSGhRbWJubDkwQ2NLVlk4Smg0b0JTeUp4UFYwQkpRMjhRVFI5STM5ckgxUmR6OXMxeTFSaDl4Q1VtSmV5bzdiMS01SjRaUQ?oc=5",
-          "pubDate": "2026-12-01T08:00:00+00:00",
+          "title": "北海道の“うまい！”が二子玉川に！ 道の駅自慢のご当地グルメが集結 「道の駅フェス in TOKYO」12月9日(水)まで開催！ - アットプレス",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYaWpyeFNybV9IcEc0NktVbUtHWWhlSDBVODB4Q3hKMDhZUi1fdE8zX0V5aXdvSkFlbXl2eXo4VGgyRXVtc2U5NmNVd2FiQQ?oc=5",
+          "pubDate": "2026-11-25T08:00:00+00:00",
           "categories": []
         },
         {
@@ -4554,15 +4336,21 @@
           "categories": []
         },
         {
+          "title": "【目撃】「道の駅ピンネシリ」の目前で親子とみられるクマ2頭 国道を横断 北海道中頓別町 - 日テレNEWS NNN",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcktKbkplbHl3WXV2bzczRlE0d2hHc1hYc0RlMXM3czVnNG40OEFQRDMyQXYyMWpRdGwyV1hiSXdMbXFmWlFETnFTMEZ3YlRxbVdfZXhfeTdPb2ZITUZNUHRxcUZFaUxxWmNRNmZianZXWmxfYUxwaHo4aXZ6UE8xYnJKU216NDA?oc=5",
+          "pubDate": "2026-10-18T07:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "「道の駅遠軽森のオホーツク」で気になった！お土産２選 - 北海道Likers",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1udmxjU0pJQ1RXbUNqWWx6OHUySlVGMkZ0V2RFVHdSX0hxYTZ0Mzd5Q0dsMHM0MnBJYXRJM2VTMHhLdzRiQWNMa3FLemxQLTJhUnVF?oc=5",
           "pubDate": "2026-11-05T08:00:00+00:00",
           "categories": []
         },
         {
-          "title": "北海道の“うまい！”が二子玉川に！ 道の駅自慢のご当地グルメが集結 「道の駅フェス in TOKYO」12月9日(水)まで開催！ - アットプレス",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYaWpyeFNybV9IcEc0NktVbUtHWWhlSDBVODB4Q3hKMDhZUi1fdE8zX0V5aXdvSkFlbXl2eXo4VGgyRXVtc2U5NmNVd2FiQQ?oc=5",
-          "pubDate": "2026-11-25T08:00:00+00:00",
+          "title": "厚田名物たこ飯、冷凍でもどうぞ 道の駅で販売開始 - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hLVRlaDlCWnllZEFLSGhRbWJubDkwQ2NLVlk4Smg0b0JTeUp4UFYwQkpRMjhRVFI5STM5ckgxUmR6OXMxeTFSaDl4Q1VtSmV5bzdiMS01SjRaUQ?oc=5",
+          "pubDate": "2026-12-01T08:00:00+00:00",
           "categories": []
         },
         {
@@ -4572,21 +4360,9 @@
           "categories": []
         },
         {
-          "title": "北海道の旬の味覚を集めた物産展はじまる 道の駅やまがた蔵王で今月8日まで開催（山形市） - TBS NEWS DIG",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zbWJsNndqUU9ZdWx4SEZjbXBzcHFwekNXajVmOTZ6UXUtUHQwZ3JHNnBSZGxKQVp5SGNNTEVCZGlFNFFZMGE4aXhUbW9saVV2LWRra0tFNWZabFJ4YTkzcExsTWpHU0U?oc=5",
-          "pubDate": "2026-12-01T08:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "浦臼 道の駅つるぬま新装開業延期 2028年春から遅れる見通し - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JaE9IZlhFNmQtZmlzaDNDdURIaElTcF9ZX1FLb3NiOGZ0dEN5UU9xTTNCM3NRNk53Mk95SmR0Um12MUJ5Tlc1RXNCNE9GX0tjdjFqSUFRUllIdw?oc=5",
           "pubDate": "2026-09-04T07:00:00+00:00",
-          "categories": []
-        },
-        {
-          "title": "赤井川「道の駅」次の管理者がやっと見つかる 8月から営業再開へ - 北海道新聞デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wM0lIcFJPaHJ1ZWVNdTNjaVVvU09NcmZnWTFUbTF3bHY4WUF1WkFCNG12cWhFdVczaFNKNDA0MnJVZnpvalpMbi1Oc1pKSWdrbERndFhMeVVhUQ?oc=5",
-          "pubDate": "2026-07-08T07:00:00+00:00",
           "categories": []
         },
         {
@@ -4608,6 +4384,18 @@
           "categories": []
         },
         {
+          "title": "北海道の旬の味覚を集めた物産展はじまる 道の駅やまがた蔵王で今月8日まで開催（山形市） - TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zbWJsNndqUU9ZdWx4SEZjbXBzcHFwekNXajVmOTZ6UXUtUHQwZ3JHNnBSZGxKQVp5SGNNTEVCZGlFNFFZMGE4aXhUbW9saVV2LWRra0tFNWZabFJ4YTkzcExsTWpHU0U?oc=5",
+          "pubDate": "2026-12-01T08:00:00+00:00",
+          "categories": []
+        },
+        {
+          "title": "赤井川「道の駅」次の管理者がやっと見つかる 8月から営業再開へ - 北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wM0lIcFJPaHJ1ZWVNdTNjaVVvU09NcmZnWTFUbTF3bHY4WUF1WkFCNG12cWhFdVczaFNKNDA0MnJVZnpvalpMbi1Oc1pKSWdrbERndFhMeVVhUQ?oc=5",
+          "pubDate": "2026-07-08T07:00:00+00:00",
+          "categories": []
+        },
+        {
           "title": "道の駅ひがしかわ「道草館」４月カレンダー - 北の道の駅",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94dVRFa2MteDZHYzEyNHM1TE44SEZsMDdIR2RzdUZrVjV1WjBoRWpVZWZVcWFhN1B0b0hkVzhabURNWms0aFF4UHBEWTNlTkFTN0lsenQ3eE9kM0k?oc=5",
           "pubDate": "2026-04-12T07:00:00+00:00",
@@ -4626,12 +4414,6 @@
           "categories": []
         },
         {
-          "title": "「第14回全国「道の駅」シンポジウムが北海道留萌市にて開催決定！」 - 北の道の駅",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GUmp6d3FQaEdNanpRUkhvSTRaSVVfQmUtTTIyenB3WmxrdjJNUjBkeHFselU1VUJ1alhNNWNaSFlZMmNyUlpMOTF3bWZhMzlYNVRZYlNjQQ?oc=5",
-          "pubDate": "2026-05-29T07:00:00+00:00",
-          "categories": []
-        },
-        {
           "title": "札幌に道の駅がないワケは 定山渓の計画は白紙、手稲住民から新たな要望 - 北海道新聞デジタル",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SN3p1dXVlTGMzZ2xXT203Zks4R2hMMWR5Q0RVQlZqOG9UZDZpTU9IaXZVWHFnZkhYb1FNWll3U04zRko3a0J2aWZRSzZRYjBZVVFqM1NzdVljUQ?oc=5",
           "pubDate": "2026-05-22T07:00:00+00:00",
@@ -4644,29 +4426,30 @@
     "bear": {
       "status": "ok",
       "latest": "2026-10-29",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00"
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00"
     },
     "okuyami": {
-      "status": "ok",
+      "status": "error",
       "latest": "zenkoku-okuyami:ab60755b9b115d1f52ec88586eb4e16bcc672dcaec28af1df5a573b930cf144e",
       "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "source": "全国お悔やみ欄（平取町）",
-      "sourceUrl": "https://zenkoku-okuyami.com/obituary/hokkaido/biratoricho/"
+      "sourceUrl": "https://zenkoku-okuyami.com/obituary/hokkaido/biratoricho/",
+      "error": "timeout"
     }
   },
   "videos": {
     "btn-v1": {
       "status": "ok",
       "videoId": "tvgbZZYS4Nk",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "sourceUrl": "https://www.htb.co.jp/",
       "verification": "official_live_listing"
     },
     "btn-local": {
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "items": [
         {
           "id": "I98jiLnvedg",
@@ -4676,22 +4459,22 @@
         {
           "id": "QiBiXznHnXY",
           "title": "昆布漁師が作る「ヒラメ＆サメガレイの昆布締め」が旨すぎた！お刺身好きの贅沢な昼ごはん｜北海道新ひだか町・海空水産",
-          "expiresAt": 1798798050000
+          "expiresAt": 1798833568000
         },
         {
           "id": "S3yTrLkTSEQ",
           "title": "【タイムラプス】北海道日高郡　静内緑町 ライブカメラ",
-          "expiresAt": 1798854265000
+          "expiresAt": 1798833568000
         },
         {
           "id": "_Ym8MgpVooI",
           "title": "【タイムラプス】北海道日高郡新ひだか町静内御幸町ライブカメラ",
-          "expiresAt": 1798884450000
+          "expiresAt": 1798919968000
         },
         {
           "id": "AmbnFF6EeJI",
           "title": "V2公開 BVE5 日高本線 苫小牧→静内",
-          "expiresAt": 1798970850000
+          "expiresAt": 1798919968000
         },
         {
           "id": "_Hzjq9u9BjE",
@@ -4701,7 +4484,7 @@
         {
           "id": "6LUqKh0FsHg",
           "title": "「瓶二本包み」風呂敷の包み方　（「二風谷FUROSHIKI」使い方ガイド）",
-          "expiresAt": 1798712163000
+          "expiresAt": 1798660768000
         },
         {
           "id": "17EEJ2zpNN8",
@@ -4716,17 +4499,17 @@
         {
           "id": "4gfAfML9p8I",
           "title": "「四つ結び」風呂敷の包み方　（「二風谷FUROSHIKI」使い方ガイド）",
-          "expiresAt": 1798712163000
+          "expiresAt": 1798660768000
         },
         {
           "id": "OXGfLNgz8L0",
           "title": "【消えた観光地】高速で車が消えた町 北海道日高町の衰退した観光地15選｜日勝峠・ケンタッキーファームの今  セコマも閉店",
-          "expiresAt": 1798798050000
+          "expiresAt": 1798747168000
         },
         {
           "id": "0lah6kzFc-8",
           "title": "「国道237号全線・その4/4」(等速) 新冠町－新ひだか町－浦河町",
-          "expiresAt": 1798711650000
+          "expiresAt": 1798747168000
         },
         {
           "id": "2J7XHBkTGnk",
@@ -4754,11 +4537,6 @@
           "expiresAt": 1799057250000
         },
         {
-          "id": "DNMKaXTBIIk",
-          "title": "イザベラ・バードが見た1878年のアイヌの暮らし｜平取の炉端と当事者の記録",
-          "expiresAt": 1798625250000
-        },
-        {
           "id": "26dqU7Mu6U0",
           "title": "北海道の歴史は「開拓」から始まったのではない｜沙流川とアイヌの人々の暮らし【北海道地形紀行 開拓の記憶 第2回】",
           "expiresAt": 1798798050000
@@ -4766,15 +4544,25 @@
         {
           "id": "mTEbP8CWCiE",
           "title": "道南バス平取営業所所属室蘭200か12-43     静内行",
-          "expiresAt": 1798798050000
+          "expiresAt": 1798833568000
+        },
+        {
+          "id": "P3DEl0r3vBc",
+          "title": "幌尻岳～平取コース（アーカイブシリーズ）",
+          "expiresAt": 1798833568000
+        },
+        {
+          "id": "Vtqwb9hk7sk",
+          "title": "「おでかけバッグ」を風呂敷で作る作り方　（「二風谷FUROSHIKI」使い方ガイド）",
+          "expiresAt": 1798660768000
         }
       ]
     },
     "btn-custom-video": {
       "status": "ok",
       "videoId": "Y1uNv-JTJKg",
-      "generatedAt": "2026-12-30T10:07:30.288362+00:00",
-      "checkedAt": "2026-12-30T10:07:30.288362+00:00",
+      "generatedAt": "2026-12-30T19:59:28.042154+00:00",
+      "checkedAt": "2026-12-30T19:59:28.042154+00:00",
       "sourceUrl": "https://www.stv.jp/tv/dosanko_eve/index.html",
       "verification": "official_live_listing"
     }
