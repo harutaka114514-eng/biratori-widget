@@ -1,10 +1,19 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-01T03:23:29.674Z",
-  "month": "2026-12",
+  "generatedAt": "2026-12-31T20:20:28.971Z",
+  "month": "2027-01",
   "source": "ぐうたび北海道",
   "sourceUrl": "https://www.gutabi.jp/event/area?w%5Bsp_i__a%5D%5B%5D=5&w%5Bsp_i__a%5D%5B%5D=9&button=",
   "items": [
+    {
+      "title": "襟裳岬 初日の出",
+      "link": "https://www.gutabi.jp/event/detail/1750",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "location": "えりも町",
+      "dateLabel": "1月1日",
+      "source": "ぐうたび北海道"
+    },
     {
       "title": "2027 千歳・支笏湖氷濤まつり 〜氷の美術館〜",
       "link": "https://www.gutabi.jp/event/detail/1744",
@@ -30,6 +39,33 @@
       "endDate": "2027-01-24",
       "location": "厚真町",
       "dateLabel": "1月24日",
+      "source": "ぐうたび北海道"
+    },
+    {
+      "title": "第61回とまこまいスケートまつり",
+      "link": "https://www.gutabi.jp/event/detail/2146",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "location": "苫小牧市",
+      "dateLabel": "1月30日~1月31日",
+      "source": "ぐうたび北海道"
+    },
+    {
+      "title": "第39回北広島ふれあい雪まつり",
+      "link": "https://www.gutabi.jp/event/detail/2758",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-07",
+      "location": "北広島市",
+      "dateLabel": "2月6日~2月7日",
+      "source": "ぐうたび北海道"
+    },
+    {
+      "title": "第29回 全道PKグランプリ",
+      "link": "https://www.gutabi.jp/event/detail/1453",
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "location": "平取町",
+      "dateLabel": "2月7日",
       "source": "ぐうたび北海道"
     }
   ]
